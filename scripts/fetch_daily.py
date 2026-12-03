@@ -276,13 +276,60 @@ INSTITUTIONS = [
 NOISE_WORDS = [
     "基金份额净值", "暂停大额申购", "恢复大额申购", "分红公告",
     "招募说明书更新", "基金产品资料概要", "开放日常申购", "清算报告",
-    "declares monthly distribution", "declares quarterly dividend", "net asset value"
+    "declares monthly distribution", "declares quarterly dividend", "net asset value",
+    "form 8.3", "form 8.5", "form 13f", "schedule 13g", "schedule 13d", "reg -", "tr-1:"
 ]
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
+
+
+def is_mostly_english(text: str) -> bool:
+    """判断文本是否为英文主导（用于自动触发英译中）"""
+    if not text:
+        return False
+    zh_chars = len(re.findall(r"[\u4e00-\u9fff]", text))
+    en_chars = len(re.findall(r"[A-Za-z]", text))
+    return en_chars >= 8 and zh_chars < 4
+
+
+def translate_to_zh(text: str, timeout: int = 10) -> str:
+    """零成本英译中：优先调用 Google 免费翻译接口，失败时备用 MyMemory，异常时静默回退"""
+    cleaned = (text or "").strip()
+    if not cleaned or not is_mostly_english(cleaned):
+        return ""
+
+    snippet = cleaned[:450]
+    # 1. Google Translate 公开接口（速度快、质量稳定）
+    try:
+        q = urllib.parse.quote(snippet)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        if isinstance(data, list) and data and isinstance(data[0], list):
+            translated = "".join(seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]).strip()
+            if translated and translated.lower() != snippet.lower():
+                return translated
+    except Exception as exc:
+        print(f"[WARN] Google 翻译失败，尝试备用接口: {exc}")
+
+    # 2. 备用：MyMemory 免费接口
+    try:
+        q = urllib.parse.quote(snippet[:350])
+        url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN"
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        translated = (data.get("responseData", {}).get("translatedText") or "").strip()
+        if translated and translated.lower() != snippet.lower() and "MYMEMORY WARNING" not in translated.upper():
+            return translated
+    except Exception as exc:
+        print(f"[WARN] 备用翻译接口失败: {exc}")
+
+    return ""
 
 
 def clean_html(raw_text: str) -> str:
@@ -408,14 +455,32 @@ def extract_signal_and_entities(org: dict, title: str, desc: str, action_type: s
 
 
 def build_rule_based_points(org_name: str, title: str, desc: str, source_name: str, action_type: str, is_overseas: bool = False) -> dict:
-    clean_desc = desc.replace(title, "").strip(" -—|：:")
-    if len(clean_desc) < 20:
-        if is_overseas:
-            clean_desc = f"海外品宣动态：围绕「{title}」，{org_name}通过海外媒体/官方渠道（{source_name}）对外发声。"
-        else:
-            clean_desc = f"围绕「{title}」，{org_name}通过{source_name}释放最新品牌与投研动向。"
+    # 清理与标题/信源高度重复的简介，避免摘要和标题一模一样
+    clean_desc = desc.replace(title, "").replace(source_name, "").strip(" -—|：:·")
+    norm_t = re.sub(r"[\W_]+", "", title.lower())
+    norm_d = re.sub(r"[\W_]+", "", clean_desc.lower())
+    if len(clean_desc) < 20 or (norm_t and norm_d and (norm_d in norm_t or norm_t in norm_d)):
+        clean_desc = ""
 
-    summary = clean_desc[:130] + ("..." if len(clean_desc) > 130 else "")
+    is_en_title = is_mostly_english(title)
+    title_zh = translate_to_zh(title) if is_en_title else ""
+    desc_zh = translate_to_zh(clean_desc) if (clean_desc and is_mostly_english(clean_desc)) else ""
+
+    display_title = f"{title}｜{title_zh}" if title_zh else title
+
+    if desc_zh:
+        summary = f"【中文摘要】{desc_zh}"
+    elif title_zh:
+        summary = f"【中文译文】{title_zh}（信源：{source_name}）"
+    elif clean_desc:
+        summary = clean_desc
+    else:
+        if is_overseas:
+            summary = f"海外品宣动态：围绕「{title}」，{org_name}通过海外媒体/官方渠道（{source_name}）对外发声。"
+        else:
+            summary = f"围绕「{title}」，{org_name}通过{source_name}释放最新品牌与投研动向。"
+
+    summary = summary[:150] + ("..." if len(summary) > 150 else "")
     action_desc = {
         "opinion": "通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
         "av": "借助音视频/播客/财经电视访谈触达更广泛的全球投资受众。",
@@ -423,15 +488,17 @@ def build_rule_based_points(org_name: str, title: str, desc: str, source_name: s
         "media": "借助主流财经媒体报道扩大品牌声量与专业观点传播。"
     }.get(action_type, "持续释放机构品牌与市场声音。")
 
+    topic_line = f"{title_zh}（原文：{title}）" if title_zh else title
     key_points = [
-        f"核心议题：{title}",
+        f"核心议题：{topic_line}",
         f"传播路径：{org_name}经由「{source_name}」发声，{action_desc}",
         f"内容要点：{summary}"
     ]
-    quote = f"“{title}” —— 摘自 {source_name}"
+    quote = f"“{title_zh}” / “{title}” —— 摘自 {source_name}" if title_zh else f"“{title}” —— 摘自 {source_name}"
 
     context_prefix = "监测到海外机构" if is_overseas else "监测到"
     return {
+        "displayTitle": display_title,
         "summary": summary,
         "context": f"{context_prefix}{org_name}在「{source_name}」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
         "keyPoints": key_points,
@@ -451,7 +518,7 @@ def enrich_with_llm_if_configured(org_name: str, title: str, desc: str, source_n
         f"你是资管行业品牌与投研情报编辑。请根据以下公开线索，输出严格 JSON（不要 Markdown 代码块）：\n"
         f"机构：{org_name}\n信源：{source_name}\n标题：{title}\n简介：{desc}\n\n"
         f"JSON 字段要求：\n"
-        f'{{"summary":"不超过75字的中文核心摘要","context":"不超过80字的传播语境说明",'
+        f'{{"titleZh":"若原标题为英文则给出简洁中文译文，否则留空字符串","summary":"不超过75字的中文核心摘要","context":"不超过80字的传播语境说明",'
         f'"signalTag":"不超过12字的短信号标签","keyPoints":["要点1","要点2","要点3"],'
         f'"quote":"提炼一句适合引用的核心观点金句"}}'
     )
@@ -532,6 +599,8 @@ def collect_for_institution(org: dict, seen_hashes: set) -> list:
 
         llm_data = enrich_with_llm_if_configured(org["name"], title, raw["description"], raw["source_name"])
         if llm_data:
+            llm_title_zh = (llm_data.get("titleZh") or "").strip()
+            display_title = f"{title}｜{llm_title_zh}" if (llm_title_zh and is_mostly_english(title)) else title
             summary = llm_data.get("summary") or title
             context = llm_data.get("context") or ""
             key_points = llm_data.get("keyPoints", [])[:3]
@@ -541,6 +610,7 @@ def collect_for_institution(org: dict, seen_hashes: set) -> list:
             rule_data = build_rule_based_points(
                 org["name"], title, raw["description"], raw["source_name"], action_type, is_overseas=is_overseas
             )
+            display_title = rule_data["displayTitle"]
             summary = rule_data["summary"]
             context = rule_data["context"]
             key_points = rule_data["keyPoints"]
@@ -554,7 +624,7 @@ def collect_for_institution(org: dict, seen_hashes: set) -> list:
             "actionType": action_type,
             "sourceName": raw["source_name"],
             "sourceUrl": raw["link"] or "https://news.google.com",
-            "title": title,
+            "title": display_title,
             "summary": summary,
             "signalTag": signal_tag,
             "entities": entities,
