@@ -1,5 +1,29 @@
 [
   {
+    "id": "20261203-829aae88",
+    "date": "2026-12-03",
+    "timeSlot": "17:19",
+    "orgId": "bosera",
+    "actionType": "media",
+    "sourceName": "中国基金报",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Yb2lpbXU0ZFlQN3ZFUU1xeUdTTExyZ3J1dHAwYUE2Nl8zQnN4V3RpdEFITEZZS3ZDWnV4WWM2bW0wNGNIanlDQzQtTk1ENmtQNjYtRVg2QnZTRlk3T014NTlCTW1ibFZJS1VTWFFlQWdCc1J3c080VThR?oc=5",
+    "title": "博时基金出资4000万元投资旗下权益基金 - 中国基金报",
+    "summary": "围绕「博时基金出资4000万元投资旗下权益基金 - 中国基金报」，博时基金通过中国基金报释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·博时基金",
+    "entities": [
+      "博时基金"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到博时基金在「中国基金报」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：博时基金出资4000万元投资旗下权益基金 - 中国基金报",
+      "传播路径：博时基金经由「中国基金报」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「博时基金出资4000万元投资旗下权益基金 - 中国基金报」，博时基金通过中国基金报释放最新品牌与投研动向。"
+    ],
+    "quote": "“博时基金出资4000万元投资旗下权益基金 - 中国基金报” —— 摘自 中国基金报",
+    "isDispatchKey": false
+  },
+  {
     "id": "20261203-8cf89009",
     "date": "2026-12-03",
     "timeSlot": "17:02",
@@ -8,7 +32,7 @@
     "sourceName": "手机新浪网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckRHLUJkejhncXoxTEFPNUhiZGVONTdTcjkwSXBNcC0wSXY1U3lWWlY5QXVCOERCaXNzbGI5cG9ia3lHTTNFaDZGRW03OS1CcGhnbjFfbHNuV1dyZ1FpZngxN3lsbWpUdDNJNWFUUG0ybU9RT1JoV3ZVUUtVRnVrMnRB?oc=5",
     "title": "12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 手机新浪网",
-    "summary": "12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 手机新浪网",
+    "summary": "围绕「12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 手机新浪网」，嘉实基金通过手机新浪网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "嘉实基金",
@@ -19,7 +43,7 @@
     "keyPoints": [
       "核心议题：12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 手机新浪网",
       "传播路径：嘉实基金经由「手机新浪网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 手机新浪网"
+      "内容要点：围绕「12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 手机新浪网」，嘉实基金通过手机新浪网释放最新品牌与投研动向。"
     ],
     "quote": "“12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 手机新浪网” —— 摘自 手机新浪网",
     "isDispatchKey": true
@@ -33,7 +57,7 @@
     "sourceName": "证券之星",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTkJhUWpwYWlTQmpMbklDVXVpaW00V0VteDhxR2FHeEdObXdQV0pqUmI4eDQ3emp2aEJPSHJJT3pCSlJWcnBDRFM1N2dLaDlIZVlrcFJpZmYteUxnajFEag?oc=5",
     "title": "富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 - 证券之星",
-    "summary": "富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 证券之星",
+    "summary": "围绕「富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·富国基金",
     "entities": [
       "富国基金"
@@ -43,7 +67,7 @@
     "keyPoints": [
       "核心议题：富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 - 证券之星",
       "传播路径：富国基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 证券之星"
+      "内容要点：围绕「富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。"
     ],
     "quote": "“富国基金旗下富国智丰稳健3个月持有FOF将于12月4日结束募集_公司新闻_财经 - 证券之星” —— 摘自 证券之星",
     "isDispatchKey": true
@@ -57,7 +81,7 @@
     "sourceName": "中国经营网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsNFlaY0pTVkw4RmhVdklDV281eVJlWjQ1TkstZUZDRlZBVk54Wk1TdmUxcWdvSHZaakQ3anVpUmVJeEdFQm5nbDNnOWRyWTNLdFhVVnA2dmFfVldNTDZ3Q0xn?oc=5",
     "title": "博时基金宣布自购4000万元旗下权益类基金 - 中国经营网",
-    "summary": "博时基金宣布自购4000万元旗下权益类基金 中国经营网",
+    "summary": "围绕「博时基金宣布自购4000万元旗下权益类基金 - 中国经营网」，博时基金通过中国经营网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·博时基金",
     "entities": [
       "博时基金"
@@ -67,35 +91,9 @@
     "keyPoints": [
       "核心议题：博时基金宣布自购4000万元旗下权益类基金 - 中国经营网",
       "传播路径：博时基金经由「中国经营网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：博时基金宣布自购4000万元旗下权益类基金 中国经营网"
+      "内容要点：围绕「博时基金宣布自购4000万元旗下权益类基金 - 中国经营网」，博时基金通过中国经营网释放最新品牌与投研动向。"
     ],
     "quote": "“博时基金宣布自购4000万元旗下权益类基金 - 中国经营网” —— 摘自 中国经营网",
-    "isDispatchKey": true
-  },
-  {
-    "id": "20261203-4cff4a26",
-    "date": "2026-12-03",
-    "timeSlot": "13:12",
-    "orgId": "bridgewater",
-    "actionType": "media",
-    "sourceName": "WAFB",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnB2VXI0ZTFCUkRxM2dqSnJNLWxuWndsYVNCc2l6NHZGdlF4WFpiMjVFT1pVbnNQX3RXak5ORzhlUTVUUkJNZ3FhbTFsaDJyVUdvQ2Mta29XdzdUZS15bDl0YndBMG5xMG91SGVMeTUwcTlMTjRtU2VZeGpOa2lJVTNhRXMzMk5CYlRidFFVaE5wczVtbDNBelQ0di1leTc2V0U4X2E4dFl0VWlZV1g5RQ?oc=5",
-    "title": "EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WAFB",
-    "summary": "EMU women's basketball ends drought against Bridgewater behind Osborne, Smith WAFB",
-    "signalTag": "媒体聚焦·AI算力与应用",
-    "entities": [
-      "桥水基金",
-      "Bridgewater",
-      "AI算力与应用"
-    ],
-    "formatMeta": "海外品宣 · 核心财经媒体报道",
-    "context": "监测到海外机构桥水基金在「WAFB」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WAFB",
-      "传播路径：桥水基金经由「WAFB」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：EMU women's basketball ends drought against Bridgewater behind Osborne, Smith WAFB"
-    ],
-    "quote": "“EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WAFB” —— 摘自 WAFB",
     "isDispatchKey": true
   },
   {
@@ -106,8 +104,8 @@
     "actionType": "media",
     "sourceName": "WTOC",
     "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzVDYThJaXhDeGxfeEFsakRxZGdlVEpoMFNBMkNYRWNGdVdYazBnanRSdTkyRnY5aDkxN3NDRVlLbFVIYUl6cjYtQXB1OVVmeHNFZ1dWRXYzVWNEZXpFeTNKaW9SUjYxaG1hZ2xtMFBfSmNJOHhuOThUODQ0a0NxakRVakxLd0FYbXNzQnZCZ29Gb2VEUE42VHp2blU?oc=5",
-    "title": "EMU ends drought against Bridgewater behind Osborne, Smith - WTOC",
-    "summary": "EMU ends drought against Bridgewater behind Osborne, Smith WTOC",
+    "title": "EMU ends drought against Bridgewater behind Osborne, Smith - WTOC｜在奥斯本和史密斯的带领下，EMU 终结了对布里奇沃特的连败纪录 - WTOC",
+    "summary": "【中文译文】在奥斯本和史密斯的带领下，EMU 终结了对布里奇沃特的连败纪录 - WTOC（信源：WTOC）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "桥水基金",
@@ -117,11 +115,37 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构桥水基金在「WTOC」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：EMU ends drought against Bridgewater behind Osborne, Smith - WTOC",
+      "核心议题：在奥斯本和史密斯的带领下，EMU 终结了对布里奇沃特的连败纪录 - WTOC（原文：EMU ends drought against Bridgewater behind Osborne, Smith - WTOC）",
       "传播路径：桥水基金经由「WTOC」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：EMU ends drought against Bridgewater behind Osborne, Smith WTOC"
+      "内容要点：【中文译文】在奥斯本和史密斯的带领下，EMU 终结了对布里奇沃特的连败纪录 - WTOC（信源：WTOC）"
     ],
-    "quote": "“EMU ends drought against Bridgewater behind Osborne, Smith - WTOC” —— 摘自 WTOC",
+    "quote": "“在奥斯本和史密斯的带领下，EMU 终结了对布里奇沃特的连败纪录 - WTOC” / “EMU ends drought against Bridgewater behind Osborne, Smith - WTOC” —— 摘自 WTOC",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261203-4cff4a26",
+    "date": "2026-12-03",
+    "timeSlot": "13:05",
+    "orgId": "bridgewater",
+    "actionType": "media",
+    "sourceName": "WCAX",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXdncExHTk84cjhZdUhXT0hOblZ1ODlmTzQ4eUxFUERUN2hZbzgzNkdmSFp1TjMyRldEUDVfWDBUTGphMlgwZnE5LVpNRzUxZEJpbkJ1OXRBX2VLd0swbmhXaDdaX0RjZzJkR282aHBhY2l6QWdtdENTeWRYNGtpVnZHM1d0cFc4cks2OFgxZVlWdEx6ZkJVQW9fR2RzbzVmTHI3TXJLd1NrT1ZkaWtlZmoxS1Y?oc=5",
+    "title": "EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WCAX｜在奥斯本和史密斯的带领下，EMU女子篮球队终结了对阵布里奇沃特的连败纪录 - WCAX",
+    "summary": "【中文译文】在奥斯本和史密斯的带领下，EMU女子篮球队终结了对阵布里奇沃特的连败纪录 - WCAX（信源：WCAX）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "桥水基金",
+      "Bridgewater",
+      "AI算力与应用"
+    ],
+    "formatMeta": "海外品宣 · 核心财经媒体报道",
+    "context": "监测到海外机构桥水基金在「WCAX」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：在奥斯本和史密斯的带领下，EMU女子篮球队终结了对阵布里奇沃特的连败纪录 - WCAX（原文：EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WCAX）",
+      "传播路径：桥水基金经由「WCAX」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】在奥斯本和史密斯的带领下，EMU女子篮球队终结了对阵布里奇沃特的连败纪录 - WCAX（信源：WCAX）"
+    ],
+    "quote": "“在奥斯本和史密斯的带领下，EMU女子篮球队终结了对阵布里奇沃特的连败纪录 - WCAX” / “EMU women's basketball ends drought against Bridgewater behind Osborne, Smith - WCAX” —— 摘自 WCAX",
     "isDispatchKey": true
   },
   {
@@ -132,8 +156,8 @@
     "actionType": "opinion",
     "sourceName": "BigGo Finance",
     "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5",
-    "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
-    "summary": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine BigGo Finance",
+    "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance｜贝莱德2027年展望：人工智能投资转向应用，债券重拾收益引擎角色 - BigGo Finance",
+    "summary": "【中文译文】贝莱德2027年展望：人工智能投资转向应用，债券重拾收益引擎角色 - BigGo Finance（信源：BigGo Finance）",
     "signalTag": "观点输出·AI算力与应用",
     "entities": [
       "贝莱德",
@@ -143,11 +167,11 @@
     "formatMeta": "海外品宣 · 观点专栏 / 研究简报",
     "context": "监测到海外机构贝莱德在「BigGo Finance」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
+      "核心议题：贝莱德2027年展望：人工智能投资转向应用，债券重拾收益引擎角色 - BigGo Finance（原文：BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance）",
       "传播路径：贝莱德经由「BigGo Finance」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
-      "内容要点：BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine BigGo Finance"
+      "内容要点：【中文译文】贝莱德2027年展望：人工智能投资转向应用，债券重拾收益引擎角色 - BigGo Finance（信源：BigGo Finance）"
     ],
-    "quote": "“BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance” —— 摘自 BigGo Finance",
+    "quote": "“贝莱德2027年展望：人工智能投资转向应用，债券重拾收益引擎角色 - BigGo Finance” / “BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance” —— 摘自 BigGo Finance",
     "isDispatchKey": true
   },
   {
@@ -159,7 +183,7 @@
     "sourceName": "Sohu",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0I4VVhFNGJvRzhiai1kSGl3TS1TOG85MkhhUlI3RENvdXVCcl9MRzBNYUdjOGRUb0E0d3U2VHNmNlBOYzM5a1d5WUttYjVTa3VQYk1hTTdUNGlNTnYwZTRnZlM0YTlFZkZpZFZMV2YtUjdzUU5hN0pLN0R0eHl5TXYwbkh3XzEwX2dj?oc=5",
     "title": "专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 - Sohu",
-    "summary": "专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 Sohu",
+    "summary": "围绕「专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 - Sohu」，汇添富基金通过Sohu释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·汇添富基金",
     "entities": [
       "汇添富基金",
@@ -170,10 +194,34 @@
     "keyPoints": [
       "核心议题：专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 - Sohu",
       "传播路径：汇添富基金经由「Sohu」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 Sohu"
+      "内容要点：围绕「专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 - Sohu」，汇添富基金通过Sohu释放最新品牌与投研动向。"
     ],
     "quote": "“专业为基、创新为翼、陪伴为本：汇添富基金2026上半年投教全景回顾 - Sohu” —— 摘自 Sohu",
     "isDispatchKey": true
+  },
+  {
+    "id": "20261203-7cd37578",
+    "date": "2026-12-03",
+    "timeSlot": "07:00",
+    "orgId": "capitalgroup",
+    "actionType": "media",
+    "sourceName": "The Business Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWJHNGx6M1dFQjdJMHRhUG1lVmkwX1JZV3VJZVdXZDNkd0pWMkw1eFZUcm84Z3ZxS2xRNHhwd190aDZxR2M3d1FtbGJib2tLWWtkbTR3dGdGQmFDQTN1TWEzUUtkY3JnbW1MSEV2emVTcnpHRVBaVnVlN2pIUjJYTk5wdmNMNy0tOUpLU3lYOWpFMTBWaGJ0aWZkalN1bnZYQm5wVlVZQ3VQOFhVdmtkMm9MM0c3WFZ6RzRrMEpxRzl4R3VH?oc=5",
+    "title": "Only a third of Asia-Pacific IPOs above debut price after 3 months: Capital Group - The Business Times｜亚太地区仅三分之一的IPO在3个月后高于发行价：Capital Group - 《商业时报》",
+    "summary": "【中文译文】亚太地区仅三分之一的IPO在3个月后高于发行价：Capital Group - 《商业时报》（信源：The Business Times）",
+    "signalTag": "媒体聚焦·Capital Group",
+    "entities": [
+      "Capital Group"
+    ],
+    "formatMeta": "海外品宣 · 核心财经媒体报道",
+    "context": "监测到海外机构Capital Group在「The Business Times」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：亚太地区仅三分之一的IPO在3个月后高于发行价：Capital Group - 《商业时报》（原文：Only a third of Asia-Pacific IPOs above debut price after 3 months: Capital Group - The Business Times）",
+      "传播路径：Capital Group经由「The Business Times」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】亚太地区仅三分之一的IPO在3个月后高于发行价：Capital Group - 《商业时报》（信源：The Business Times）"
+    ],
+    "quote": "“亚太地区仅三分之一的IPO在3个月后高于发行价：Capital Group - 《商业时报》” / “Only a third of Asia-Pacific IPOs above debut price after 3 months: Capital Group - The Business Times” —— 摘自 The Business Times",
+    "isDispatchKey": false
   },
   {
     "id": "20261203-e919214b",
@@ -184,7 +232,7 @@
     "sourceName": "证券之星",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yLWhCMGt4NHlZWXJ4ZmpyNDNVUHhENDJzU2FQUkFMbjNxeHB1M1p6eG5oTTBGQkgwaHllMGd0SFp1Njk2YkF3SXFwQ1V0LUw2bkpGQXY4LXFJN1Q5TjdiUjRn?oc=5",
     "title": "12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 - 证券之星",
-    "summary": "12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 证券之星",
+    "summary": "围绕「12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "华夏基金",
@@ -195,7 +243,7 @@
     "keyPoints": [
       "核心议题：12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 - 证券之星",
       "传播路径：华夏基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 证券之星"
+      "内容要点：围绕「12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。"
     ],
     "quote": "“12月2日科创价值ETF华夏基金份额增加300万份，重仓股寒武纪、中芯国际、中微公司_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
     "isDispatchKey": true
@@ -209,7 +257,7 @@
     "sourceName": "证券之星",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5walNQeFo2YlloUTlqM3ZOV3lGd0hNSHpUV0NkV1VRWG0wclRkMUpWT0RhdUxCTUFvV0RQR0NVQS1GQ20yRDNfcHI2bmdKdllMMjFYdGx2cEUwVzNTUjdwbUVn?oc=5",
     "title": "12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 - 证券之星",
-    "summary": "12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 证券之星",
+    "summary": "围绕「12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "华夏基金",
@@ -220,7 +268,7 @@
     "keyPoints": [
       "核心议题：12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 - 证券之星",
       "传播路径：华夏基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 证券之星"
+      "内容要点：围绕「12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。"
     ],
     "quote": "“12月2日电网设备ETF华夏基金份额减少1400万份，重仓股亨通光电、国电南瑞、特变电工 - 证券之星” —— 摘自 证券之星",
     "isDispatchKey": true
@@ -233,8 +281,8 @@
     "actionType": "media",
     "sourceName": "Super Review",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcW1wSGxLQXpRUmhGREpDdUxLaEJGVWZvUXRydnd0dGE3VUpyMllTNU5la1hLMU5fSVFISEpYWWl1WnhNTGZsbktDQlhmREpmZWpRLTQwQWpvSTNSRDNNU2Jaay1faWp5a3VYQlJXT2NlcGNEN0ZGclU2U1RsTmd3c0N2Q1daVXBvNEttVHhBMTZhZzFPbkNz?oc=5",
-    "title": "Baillie Gifford sets focus on Australian super relationships - Super Review",
-    "summary": "Baillie Gifford sets focus on Australian super relationships Super Review",
+    "title": "Baillie Gifford sets focus on Australian super relationships - Super Review｜Baillie Gifford专注于澳大利亚退休公积金关系 - Super Review",
+    "summary": "【中文译文】Baillie Gifford专注于澳大利亚退休公积金关系 - Super Review（信源：Super Review）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "Baillie Gifford",
@@ -243,12 +291,12 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Baillie Gifford在「Super Review」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Baillie Gifford sets focus on Australian super relationships - Super Review",
+      "核心议题：Baillie Gifford专注于澳大利亚退休公积金关系 - Super Review（原文：Baillie Gifford sets focus on Australian super relationships - Super Review）",
       "传播路径：Baillie Gifford经由「Super Review」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Baillie Gifford sets focus on Australian super relationships Super Review"
+      "内容要点：【中文译文】Baillie Gifford专注于澳大利亚退休公积金关系 - Super Review（信源：Super Review）"
     ],
-    "quote": "“Baillie Gifford sets focus on Australian super relationships - Super Review” —— 摘自 Super Review",
-    "isDispatchKey": true
+    "quote": "“Baillie Gifford专注于澳大利亚退休公积金关系 - Super Review” / “Baillie Gifford sets focus on Australian super relationships - Super Review” —— 摘自 Super Review",
+    "isDispatchKey": false
   },
   {
     "id": "20261203-d75f8012",
@@ -258,8 +306,8 @@
     "actionType": "media",
     "sourceName": "Hubbis",
     "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmlRdGhJRGk3eFpRR1ZWQ2FDdWNyS19IQjBUb2lJNkZMdVJqWkFYSzhsX1NsLWRuRzNQNDhGRUk2RnJzSHJnOUx0SVd1T0R2RmdRX3YyZDl3WURjNk5sZlZZRHE0NE83UTlvS1pTZnVPQkFHWS13dHUxNUNucU1yU2dUYjVBTUUxWjhobTR3blVnLXZUU0hwNXVmSXJTMW8?oc=5",
-    "title": "Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis",
-    "summary": "Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients Hubbis",
+    "title": "Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis｜Baillie Gifford 将亚洲财富业务拓展至机构客户以外的群体 - Hubbis",
+    "summary": "【中文译文】Baillie Gifford 将亚洲财富业务拓展至机构客户以外的群体 - Hubbis（信源：Hubbis）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "Baillie Gifford",
@@ -268,11 +316,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Baillie Gifford在「Hubbis」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis",
+      "核心议题：Baillie Gifford 将亚洲财富业务拓展至机构客户以外的群体 - Hubbis（原文：Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis）",
       "传播路径：Baillie Gifford经由「Hubbis」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients Hubbis"
+      "内容要点：【中文译文】Baillie Gifford 将亚洲财富业务拓展至机构客户以外的群体 - Hubbis（信源：Hubbis）"
     ],
-    "quote": "“Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis” —— 摘自 Hubbis",
+    "quote": "“Baillie Gifford 将亚洲财富业务拓展至机构客户以外的群体 - Hubbis” / “Baillie Gifford Expands Its Asian Wealth Push Beyond Institutional Clients - Hubbis” —— 摘自 Hubbis",
     "isDispatchKey": true
   },
   {
@@ -283,8 +331,8 @@
     "actionType": "opinion",
     "sourceName": "PR Newswire",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM2tQOFFNUWhBaXRJM1FUTDA2WVFzdmpkRUtrdzJlR2J1SVRURkZ3cGdHRWp6RHNiYUxzaEt3WlpIOHZhemNwOXR4bUVRWWJLa3ZkTHhuQk5LNUJWVlJqVHZpc3lRS2RVa0J5OTVIdTZ1ZzhReXJXVnFSZzlIX2dPVkZJZ01TcmRNQmhlZWhRZ181d0VmVmhRNmZ3d1d6emswUmY3NXIwY2QxYlh5WW4tVE02X1B1VGtOamdZZmNWakdNeXROS2tGQzlsQ3Zsa3pzcnRSZVpmV3JaOW95eHRqSFdFYzJnaTNaX25V?oc=5",
-    "title": "As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire",
-    "summary": "As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude PR Newswire",
+    "title": "As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire｜随着人工智能成为顾问的新门户，Capital Group将领先的洞察力带入Claude - 美国商业资讯",
+    "summary": "【中文译文】随着人工智能成为顾问的新门户，Capital Group将领先的洞察力带入Claude - 美国商业资讯（信源：PR Newswire）",
     "signalTag": "观点输出·AI算力与应用",
     "entities": [
       "Capital Group",
@@ -293,11 +341,36 @@
     "formatMeta": "海外品宣 · 观点专栏 / 研究简报",
     "context": "监测到海外机构Capital Group在「PR Newswire」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire",
+      "核心议题：随着人工智能成为顾问的新门户，Capital Group将领先的洞察力带入Claude - 美国商业资讯（原文：As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire）",
       "传播路径：Capital Group经由「PR Newswire」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
-      "内容要点：As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude PR Newswire"
+      "内容要点：【中文译文】随着人工智能成为顾问的新门户，Capital Group将领先的洞察力带入Claude - 美国商业资讯（信源：PR Newswire）"
     ],
-    "quote": "“As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire” —— 摘自 PR Newswire",
+    "quote": "“随着人工智能成为顾问的新门户，Capital Group将领先的洞察力带入Claude - 美国商业资讯” / “As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude - PR Newswire” —— 摘自 PR Newswire",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261203-7c006471",
+    "date": "2026-12-03",
+    "timeSlot": "01:47",
+    "orgId": "bailliegifford",
+    "actionType": "media",
+    "sourceName": "Wealth Briefing",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUNHNGh6RWx2emZWMG5VQzFUZmxGMk9weTVnaVVJcnNZRUh3M1NQTUtxWHFiYTItTUZYZHcyQjhJakpkOVZvb0swNjhXZjBlZ1Q3cHJQc0dUTWFTaHJDdndzbTZ3R2xCeXp4MTZkOTdMVGNFX2pueFJxX2dTc1V0SV90LTZhaXpNVmZ0QzRVRVNlZ1FDSmg5TnBQS2l6dkR1OXc?oc=5",
+    "title": "UK's Baillie Gifford Ramps Up Asia-Pacific Team - Wealth Briefing｜英国的贝利·吉福德公司扩充亚太团队 - Wealth Briefing",
+    "summary": "【中文译文】英国的贝利·吉福德公司扩充亚太团队 - Wealth Briefing（信源：Wealth Briefing）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Baillie Gifford",
+      "AI算力与应用"
+    ],
+    "formatMeta": "海外品宣 · 核心财经媒体报道",
+    "context": "监测到海外机构Baillie Gifford在「Wealth Briefing」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：英国的贝利·吉福德公司扩充亚太团队 - Wealth Briefing（原文：UK's Baillie Gifford Ramps Up Asia-Pacific Team - Wealth Briefing）",
+      "传播路径：Baillie Gifford经由「Wealth Briefing」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】英国的贝利·吉福德公司扩充亚太团队 - Wealth Briefing（信源：Wealth Briefing）"
+    ],
+    "quote": "“英国的贝利·吉福德公司扩充亚太团队 - Wealth Briefing” / “UK's Baillie Gifford Ramps Up Asia-Pacific Team - Wealth Briefing” —— 摘自 Wealth Briefing",
     "isDispatchKey": true
   },
   {
@@ -308,8 +381,8 @@
     "actionType": "media",
     "sourceName": "Barron's",
     "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS1TM2lMNFZ5cVJRVjhUVEs1RVJibGVyNU1ScjFoTjZvVzBOMVRncG5Kam5aVDJUVjd4ODBXcXJSbEJXOThxV0Q3WThEVHlDWExkZEh3eXdMUmRWNXZ2Q0xwZXVib0p6T3p6N3V2Z1RFWHZZVUpCeEs3bGxMc2JUVExCczRHUDhoWURhWnh4Z0JiZjk2cElJeVkyRE55MjdO?oc=5",
-    "title": "Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's",
-    "summary": "Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors Barron's",
+    "title": "Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's｜Capital Group正在为财务顾问接入Anthropic的Claude - Barron's",
+    "summary": "【中文译文】Capital Group正在为财务顾问接入Anthropic的Claude - Barron's（信源：Barron's）",
     "signalTag": "媒体聚焦·Capital Group",
     "entities": [
       "Capital Group"
@@ -317,11 +390,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Capital Group在「Barron's」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's",
+      "核心议题：Capital Group正在为财务顾问接入Anthropic的Claude - Barron's（原文：Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's）",
       "传播路径：Capital Group经由「Barron's」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors Barron's"
+      "内容要点：【中文译文】Capital Group正在为财务顾问接入Anthropic的Claude - Barron's（信源：Barron's）"
     ],
-    "quote": "“Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's” —— 摘自 Barron's",
+    "quote": "“Capital Group正在为财务顾问接入Anthropic的Claude - Barron's” / “Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors - Barron's” —— 摘自 Barron's",
     "isDispatchKey": true
   },
   {
@@ -333,7 +406,7 @@
     "sourceName": "中财网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mN3JZblFqNjZTRkxwNXdCRmJaMmdnWEtQSjhVaTA5REVpSnBQQTdRaG55bTNSNFBYbnl1djRyZEh3dUxDNGlQNHhvVWdLSU1x?oc=5",
     "title": "中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 - 中财网",
-    "summary": "中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 中财网",
+    "summary": "围绕「中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 - 中财网」，博时基金通过中财网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "博时基金",
@@ -344,7 +417,7 @@
     "keyPoints": [
       "核心议题：中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 - 中财网",
       "传播路径：博时基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 中财网"
+      "内容要点：围绕「中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 - 中财网」，博时基金通过中财网释放最新品牌与投研动向。"
     ],
     "quote": "“中证500ETF博时 (159968): 关于博时基金管理有限公司旗下部分基金终止中国银河证券股份有限公司为流动性服务商 - 中财网” —— 摘自 中财网",
     "isDispatchKey": true
@@ -358,7 +431,7 @@
     "sourceName": "中财网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wLVN4OUlxamI2ZlZZR3o2dWJEc3NMVEJaalhtRE1lZlFjVWVGbkZzWmU4ZlRJenZNOHdMaS1CNkEwQTYwSjdnSlU3aDBiWDNjT0ZaeEhR?oc=5",
     "title": "军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 - 中财网",
-    "summary": "军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 中财网",
+    "summary": "围绕「军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 - 中财网」，富国基金通过中财网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·富国基金",
     "entities": [
       "富国基金"
@@ -368,10 +441,10 @@
     "keyPoints": [
       "核心议题：军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 - 中财网",
       "传播路径：富国基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 中财网"
+      "内容要点：围绕「军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 - 中财网」，富国基金通过中财网释放最新品牌与投研动向。"
     ],
     "quote": "“军工LOF (161024): 富国基金管理有限公司关于旗下部分基金T类份额开放申购、赎回、转换和定期定额投资业务 - 中财网” —— 摘自 中财网",
-    "isDispatchKey": false
+    "isDispatchKey": true
   },
   {
     "id": "20261203-564020d4",
@@ -382,7 +455,7 @@
     "sourceName": "中财网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNTkl4M1NSOGxoeXRhb0djQnRoWksybjFkQV9KS1BQeHdFZGZNOXhFaFgtTElXMW01d2s3LTdzTmRuWkMxVVpUZ2dXbmpXMzF0dEpXVGR3?oc=5",
     "title": "恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 - 中财网",
-    "summary": "恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 中财网",
+    "summary": "围绕「恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 - 中财网」，广发基金通过中财网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "广发基金",
@@ -393,35 +466,10 @@
     "keyPoints": [
       "核心议题：恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 - 中财网",
       "传播路径：广发基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 中财网"
+      "内容要点：围绕「恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 - 中财网」，广发基金通过中财网释放最新品牌与投研动向。"
     ],
     "quote": "“恒生生物科技ETF广发 (159169): 广发基金管理有限公司关于公司旗下部分基金估值调整情况 - 中财网” —— 摘自 中财网",
     "isDispatchKey": false
-  },
-  {
-    "id": "20261203-f77428d2",
-    "date": "2026-12-03",
-    "timeSlot": "20:45",
-    "orgId": "wellington",
-    "actionType": "media",
-    "sourceName": "TradingView",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQem12NHlEcVBRMUVUeHR1SGNWQUt2WVZTNTZmeDZDb1RlRS03T193YUZIMHdhNVp5Mm9TTENqUm15cTE2VTFNWEZHTUJVVTRETEZFSzZIdl9XZlVvTE9HZjdyeDJHbEJlU3FFeUVrVGRZUXhoVDJ3N0VfTlUtak1HdTB5aGRLTGJNaDBBcDk0MVlGRXlNNWhsWEFzSy1xZWFOYkhLQldMRVh5MUIwVE05bGVpNlBBbm1QWUJ5dk5Ic2YwUzJfMTVoVW5uMFhfSXAwMlJYdmxOMDJabTRXMGxKSzhuX0RZSmFEVDA2UlhHNS0xVGtOR1NyZF9fbWJsVWZfenc?oc=5",
-    "title": "REG - Wellington Mngmnt Gp Metro Bank Holdings - Form 8.3 - Metro Bank Holdings PLC - TradingView",
-    "summary": "REG - Wellington Mngmnt Gp Metro Bank Holdings - Form 8.3 - Metro Bank Holdings PLC TradingView",
-    "signalTag": "媒体聚焦·Wellington Management",
-    "entities": [
-      "Wellington Management",
-      "Wellington"
-    ],
-    "formatMeta": "海外品宣 · 核心财经媒体报道",
-    "context": "监测到海外机构Wellington Management在「TradingView」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：REG - Wellington Mngmnt Gp Metro Bank Holdings - Form 8.3 - Metro Bank Holdings PLC - TradingView",
-      "传播路径：Wellington Management经由「TradingView」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：REG - Wellington Mngmnt Gp Metro Bank Holdings - Form 8.3 - Metro Bank Holdings PLC TradingView"
-    ],
-    "quote": "“REG - Wellington Mngmnt Gp Metro Bank Holdings - Form 8.3 - Metro Bank Holdings PLC - TradingView” —— 摘自 TradingView",
-    "isDispatchKey": true
   },
   {
     "id": "20261203-0a3c9312",
@@ -432,7 +480,7 @@
     "sourceName": "中金在线",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR01mT1JkYVZIYWUyUjlybW9XWUhldzFmY2tHSTh4QlZLM0J6bTZhQ0d0MkF1TG9HRm9wSExyUFptc3VTMWoxS2ZHYng4Rk5jR1Q5MmN6M2h0WXh6b09aV3V1WUw5WmwzUVE?oc=5",
     "title": "重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 - 中金在线",
-    "summary": "重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 中金在线",
+    "summary": "围绕「重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 - 中金在线」，重阳投资通过中金在线释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·价值投资与长期主义",
     "entities": [
       "重阳投资",
@@ -443,7 +491,7 @@
     "keyPoints": [
       "核心议题：重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 - 中金在线",
       "传播路径：重阳投资经由「中金在线」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 中金在线"
+      "内容要点：围绕「重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 - 中金在线」，重阳投资通过中金在线释放最新品牌与投研动向。"
     ],
     "quote": "“重阳投资舒泰峰谈“股神”巴菲特投资之道：不要亏钱、守能力圈、留足现金，A股价值投资要换个打法 - 中金在线” —— 摘自 中金在线",
     "isDispatchKey": true
@@ -456,8 +504,8 @@
     "actionType": "opinion",
     "sourceName": "CASRAI",
     "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1NtLWMxQjFrTEdIMkRHQy1Zd2VIYmxQVXhFMzBXSElfZEhMNkZBWV9fU0xVSTVwdkc3a1ZkSjNpNnNXUEtOdlpjdW5OY3BiLTZlRURZVDFKNGR3alpIeGVWajh4dGZtLWQyeE83WkZSQWZRNUdTeXpERjVlLWhaQWtwMXNYZ2c?oc=5",
-    "title": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI",
-    "summary": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace CASRAI",
+    "title": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI｜贝莱德2027年展望报告警告称，电网规则和成本之争将决定人工智能数据中心的发展步伐 - CASRAI",
+    "summary": "【中文译文】贝莱德2027年展望报告警告称，电网规则和成本之争将决定人工智能数据中心的发展步伐 - CASRAI（信源：CASRAI）",
     "signalTag": "观点输出·AI算力与应用",
     "entities": [
       "贝莱德",
@@ -467,23 +515,23 @@
     "formatMeta": "海外品宣 · 观点专栏 / 研究简报",
     "context": "监测到海外机构贝莱德在「CASRAI」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI",
+      "核心议题：贝莱德2027年展望报告警告称，电网规则和成本之争将决定人工智能数据中心的发展步伐 - CASRAI（原文：BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI）",
       "传播路径：贝莱德经由「CASRAI」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
-      "内容要点：BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace CASRAI"
+      "内容要点：【中文译文】贝莱德2027年展望报告警告称，电网规则和成本之争将决定人工智能数据中心的发展步伐 - CASRAI（信源：CASRAI）"
     ],
-    "quote": "“BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI” —— 摘自 CASRAI",
+    "quote": "“贝莱德2027年展望报告警告称，电网规则和成本之争将决定人工智能数据中心的发展步伐 - CASRAI” / “BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI” —— 摘自 CASRAI",
     "isDispatchKey": true
   },
   {
-    "id": "20261203-da6ac7cd",
+    "id": "20261203-9e96bb25",
     "date": "2026-12-03",
-    "timeSlot": "16:32",
+    "timeSlot": "16:44",
     "orgId": "jsfund",
     "actionType": "media",
     "sourceName": "凤凰网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvVlJ1ZlVyNFF5ZG5fdWxkUVNpSTlZLU1vakJwRWxSN1YtcUpYWTNQWE5TdXA4RTBhZFppU2M5a3Vwb3c4SGlRWlZHTkw?oc=5",
-    "title": "12月2日盛和资源涨5.29%，稀土ETF嘉实基金重仓该股 - 凤凰网",
-    "summary": "12月2日盛和资源涨5.29%，稀土ETF嘉实基金重仓该股 凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tLUlLM3NCNmVvWDRvZU84ZHhnWjJYTndlZG5qQ0ozZ1d2VFcxYlBfb0dKbGpJUWk4ZHlHMHV4SFR2dHJYSHpKRUVPQ3c?oc=5",
+    "title": "12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 凤凰网",
+    "summary": "围绕「12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 凤凰网」，嘉实基金通过凤凰网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "嘉实基金",
@@ -492,12 +540,39 @@
     "formatMeta": "核心财经媒体报道",
     "context": "监测到嘉实基金在「凤凰网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：12月2日盛和资源涨5.29%，稀土ETF嘉实基金重仓该股 - 凤凰网",
+      "核心议题：12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 凤凰网",
       "传播路径：嘉实基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月2日盛和资源涨5.29%，稀土ETF嘉实基金重仓该股 凤凰网"
+      "内容要点：围绕「12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 凤凰网」，嘉实基金通过凤凰网释放最新品牌与投研动向。"
     ],
-    "quote": "“12月2日盛和资源涨5.29%，稀土ETF嘉实基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
-    "isDispatchKey": false
+    "quote": "“12月2日深信服涨7.34%，软件ETF嘉实基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261203-9fde2fa9",
+    "date": "2026-12-03",
+    "timeSlot": "14:58",
+    "orgId": "htffund",
+    "actionType": "media",
+    "sourceName": "QQ News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KTVNPVktseFBadlRnV3pDUDJfaEJleEtuOHNsbVd4dnY0RFgwMW8tUGxKTkhqNm1hZVh5Tm41VUVzV3NURUc5Z3daYV9jQ0c2d2xmM1VR?oc=5",
+    "title": "“喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！ - QQ News",
+    "summary": "围绕「“喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！ - QQ News」，汇添富基金通过QQ News释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "汇添富基金",
+      "汇添富",
+      "ETF与指数配置",
+      "消费与内需复苏"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到汇添富基金在「QQ News」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：“喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！ - QQ News",
+      "传播路径：汇添富基金经由「QQ News」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「“喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！ - QQ News」，汇添富基金通过QQ News释放最新品牌与投研动向。"
+    ],
+    "quote": "““喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！ - QQ News” —— 摘自 QQ News",
+    "isDispatchKey": true
   },
   {
     "id": "20261203-b83de987",
@@ -508,7 +583,7 @@
     "sourceName": "Sohu",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUhfRmZuY1M4NUN1b3E5WXhDejBwVTdlZHZUbFM5QjNMNGpHd01kcTRBVmtJd1FLY3hCbnFpUjN0T3NNTUpnU2ZBNWNHZndVdFljMXJXVVR6a0NvQ0J6WThtazFwdTl4UWZfQl9BM0pnb2gxb3kxb3FDakpxTDZhRjZteXVzMmxwTnNB?oc=5",
     "title": "从指数增强到多元配置——广发基金量化产品全景 - Sohu",
-    "summary": "从指数增强到多元配置——广发基金量化产品全景 Sohu",
+    "summary": "围绕「从指数增强到多元配置——广发基金量化产品全景 - Sohu」，广发基金通过Sohu释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "广发基金",
@@ -520,7 +595,7 @@
     "keyPoints": [
       "核心议题：从指数增强到多元配置——广发基金量化产品全景 - Sohu",
       "传播路径：广发基金经由「Sohu」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：从指数增强到多元配置——广发基金量化产品全景 Sohu"
+      "内容要点：围绕「从指数增强到多元配置——广发基金量化产品全景 - Sohu」，广发基金通过Sohu释放最新品牌与投研动向。"
     ],
     "quote": "“从指数增强到多元配置——广发基金量化产品全景 - Sohu” —— 摘自 Sohu",
     "isDispatchKey": true
@@ -534,7 +609,7 @@
     "sourceName": "Sohu",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUluOG4weXZHcTIzTEpJbnl0THM1M2E3YjZVRkkyN1JEcFJ6SjhCSTFKNzVQQTJFdDJ2ZkUzWkhveDRqRkFveGpwcEItV2hNSG94bFJsMjBwMWlRQm9JSkM0OWNlSDk3QnZHcWM3ZUtLMUtzVWFRMm1faTdacE9yLWR0ZjNidlBF?oc=5",
     "title": "金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” - Sohu",
-    "summary": "金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” Sohu",
+    "summary": "围绕「金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” - Sohu」，汇添富基金通过Sohu释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·汇添富基金",
     "entities": [
       "汇添富基金",
@@ -545,7 +620,7 @@
     "keyPoints": [
       "核心议题：金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” - Sohu",
       "传播路径：汇添富基金经由「Sohu」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” Sohu"
+      "内容要点：围绕「金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” - Sohu」，汇添富基金通过Sohu释放最新品牌与投研动向。"
     ],
     "quote": "“金融向善 步履不停 上海汇添富公益基金会获评“5A级社会组织” - Sohu” —— 摘自 Sohu",
     "isDispatchKey": false
@@ -559,7 +634,7 @@
     "sourceName": "同花顺财经",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CTXR2Y012bXRTVzRaSERYQV9lSVd4dnNReWUyWU5xM3lFcGxUb0UtaS1ldVVGUVNUZk9xcnNRVGFVcnhoYW9Uc2t3cGRYNWVSMVdXbnhkTWc2REM0VXc?oc=5",
     "title": "广发基金：高翔新任广发景祥纯债基金经理 - 同花顺财经",
-    "summary": "广发基金：高翔新任广发景祥纯债基金经理 同花顺财经",
+    "summary": "围绕「广发基金：高翔新任广发景祥纯债基金经理 - 同花顺财经」，广发基金通过同花顺财经释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·广发基金",
     "entities": [
       "广发基金"
@@ -569,10 +644,35 @@
     "keyPoints": [
       "核心议题：广发基金：高翔新任广发景祥纯债基金经理 - 同花顺财经",
       "传播路径：广发基金经由「同花顺财经」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：广发基金：高翔新任广发景祥纯债基金经理 同花顺财经"
+      "内容要点：围绕「广发基金：高翔新任广发景祥纯债基金经理 - 同花顺财经」，广发基金通过同花顺财经释放最新品牌与投研动向。"
     ],
     "quote": "“广发基金：高翔新任广发景祥纯债基金经理 - 同花顺财经” —— 摘自 同花顺财经",
     "isDispatchKey": true
+  },
+  {
+    "id": "20261203-81c80738",
+    "date": "2026-12-03",
+    "timeSlot": "22:16",
+    "orgId": "jsfund",
+    "actionType": "media",
+    "sourceName": "手机新浪网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFF3QWJEZm05TU8weTFsWnRJck5sSUpNMkxadHp3aFdzRnFjS0JXWTJHWGt5YXlSRHBpUDdTTDN1WVo0OEtuX3Rqc3N1aGdPb2Q2elhDMEZZLUJmaC1KbTJPNE1nWjBOUXo2Z3FQNVJiV0stQnAyOTAwbS1UX1hwQTNn?oc=5",
+    "title": "12月1日指南针跌5.39%，软件ETF嘉实基金重仓该股 - 手机新浪网",
+    "summary": "围绕「12月1日指南针跌5.39%，软件ETF嘉实基金重仓该股 - 手机新浪网」，嘉实基金通过手机新浪网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "嘉实基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到嘉实基金在「手机新浪网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月1日指南针跌5.39%，软件ETF嘉实基金重仓该股 - 手机新浪网",
+      "传播路径：嘉实基金经由「手机新浪网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月1日指南针跌5.39%，软件ETF嘉实基金重仓该股 - 手机新浪网」，嘉实基金通过手机新浪网释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月1日指南针跌5.39%，软件ETF嘉实基金重仓该股 - 手机新浪网” —— 摘自 手机新浪网",
+    "isDispatchKey": false
   },
   {
     "id": "20261203-428f8a43",
@@ -583,7 +683,7 @@
     "sourceName": "财联社",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJXy13YjBuQTNqVzZGZmkweWF0N3l5bWVab2wtQmJoazVDTXp3bnVXQ2dLWEVZeE85QWplT2x3X1JraWFhTDRrVg?oc=5",
     "title": "红利“不烧心”，纳指有“柯基”，财联社与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度 - 财联社",
-    "summary": "红利“不烧心”，纳指有“柯基”，财联社与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度 财联社",
+    "summary": "红利“不烧心”，纳指有“柯基”，与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度",
     "signalTag": "媒体聚焦·红利与现金流",
     "entities": [
       "景顺长城基金",
@@ -596,35 +696,35 @@
     "keyPoints": [
       "核心议题：红利“不烧心”，纳指有“柯基”，财联社与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度 - 财联社",
       "传播路径：景顺长城基金经由「财联社」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：红利“不烧心”，纳指有“柯基”，财联社与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度 财联社"
+      "内容要点：红利“不烧心”，纳指有“柯基”，与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度"
     ],
     "quote": "“红利“不烧心”，纳指有“柯基”，财联社与景顺长城基金共同举办的这场财富管理老友会，把ETF讲出了温度 - 财联社” —— 摘自 财联社",
     "isDispatchKey": true
   },
   {
-    "id": "20261203-9e4c6813",
+    "id": "20261203-7f1c8d6e",
     "date": "2026-12-03",
-    "timeSlot": "19:43",
-    "orgId": "htffund",
+    "timeSlot": "20:21",
+    "orgId": "efund",
     "actionType": "media",
-    "sourceName": "中财网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZUZOeDB1b2VOUXo0dHNSUzJXNENpNW5GODFWYUZ6ZldodUdIZE14MDIwQkFnNlhTdkU0NU1GVEgzeHNpVFc1UDA5S0E1X2JVaVZqQlJB?oc=5",
-    "title": "油气ETF汇添富(159309): 汇添富基金管理股份有限公司及汇添富基金销售（上海）有限公司关于零售直销业务迁移安排的联合提示性公告- CFi.CN 中财网 - 中财网",
-    "summary": "油气ETF汇添富(159309): 汇添富基金管理股份有限公司及汇添富基金销售（上海）有限公司关于零售直销业务迁移安排的联合提示性公告- CFi.CN 中财网 中财网",
-    "signalTag": "媒体聚焦·ETF与指数配置",
+    "sourceName": "Sohu",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZUlidVljQ1dFelJaWmxDSEFFSXVDZ0I5SmppTXczeG5hQ2Zwei16UG54em5YaDNERW85RGlGMmxjTlp5dThaTXN5VUxzaThjbTNUZVF3?oc=5",
+    "title": "易方达资管投资经理奔私加入“新锐”量化 - Sohu",
+    "summary": "围绕「易方达资管投资经理奔私加入“新锐”量化 - Sohu」，易方达基金通过Sohu释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·量化与风控策略",
     "entities": [
-      "汇添富基金",
-      "汇添富",
-      "ETF与指数配置"
+      "易方达基金",
+      "易方达",
+      "量化与风控策略"
     ],
     "formatMeta": "核心财经媒体报道",
-    "context": "监测到汇添富基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "context": "监测到易方达基金在「Sohu」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：油气ETF汇添富(159309): 汇添富基金管理股份有限公司及汇添富基金销售（上海）有限公司关于零售直销业务迁移安排的联合提示性公告- CFi.CN 中财网 - 中财网",
-      "传播路径：汇添富基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：油气ETF汇添富(159309): 汇添富基金管理股份有限公司及汇添富基金销售（上海）有限公司关于零售直销业务迁移安排的联合提示性公告- CFi.CN 中财网 中财网"
+      "核心议题：易方达资管投资经理奔私加入“新锐”量化 - Sohu",
+      "传播路径：易方达基金经由「Sohu」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「易方达资管投资经理奔私加入“新锐”量化 - Sohu」，易方达基金通过Sohu释放最新品牌与投研动向。"
     ],
-    "quote": "“油气ETF汇添富(159309): 汇添富基金管理股份有限公司及汇添富基金销售（上海）有限公司关于零售直销业务迁移安排的联合提示性公告- CFi.CN 中财网 - 中财网” —— 摘自 中财网",
+    "quote": "“易方达资管投资经理奔私加入“新锐”量化 - Sohu” —— 摘自 Sohu",
     "isDispatchKey": true
   },
   {
@@ -636,7 +736,7 @@
     "sourceName": "中财网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pUkpuYjlhcG9uQUVFYmtrZGlTZ2JBTlFiUEZFamRiSU9ydnhmQW84TUpuZmc5dTVQN2k0bVM1NUhpbDhZbVFoZDV4a1k3Z0FIcm04dlNB?oc=5",
     "title": "创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 - 中财网",
-    "summary": "创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 中财网",
+    "summary": "围绕「创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 - 中财网」，华夏基金通过中财网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·ETF与指数配置",
     "entities": [
       "华夏基金",
@@ -647,60 +747,10 @@
     "keyPoints": [
       "核心议题：创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 - 中财网",
       "传播路径：华夏基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 中财网"
+      "内容要点：围绕「创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 - 中财网」，华夏基金通过中财网释放最新品牌与投研动向。"
     ],
     "quote": "“创业板新能源ETF华夏 (159368): 华夏基金管理有限公司关于旗下基金投资关联方承销证券 - 中财网” —— 摘自 中财网",
     "isDispatchKey": false
-  },
-  {
-    "id": "20261203-bf008635",
-    "date": "2026-12-03",
-    "timeSlot": "19:36",
-    "orgId": "bosera",
-    "actionType": "media",
-    "sourceName": "中财网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QR001TVRlX050WFVQVDhlR0VVNEljNnp1YUltTmpDbTZWMC1NX1JzOFg2UEJUUTdqWktwQmxHbE1URFNIZGJxUWpZa0xfeXhpTU85N2hR?oc=5",
-    "title": "医药50ETF博时 (159838): 博时基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网",
-    "summary": "医药50ETF博时 (159838): 博时基金管理有限公司关于旗下基金投资关联方承销期内承销证券 中财网",
-    "signalTag": "媒体聚焦·ETF与指数配置",
-    "entities": [
-      "博时基金",
-      "ETF与指数配置"
-    ],
-    "formatMeta": "核心财经媒体报道",
-    "context": "监测到博时基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：医药50ETF博时 (159838): 博时基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网",
-      "传播路径：博时基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：医药50ETF博时 (159838): 博时基金管理有限公司关于旗下基金投资关联方承销期内承销证券 中财网"
-    ],
-    "quote": "“医药50ETF博时 (159838): 博时基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网” —— 摘自 中财网",
-    "isDispatchKey": false
-  },
-  {
-    "id": "20261203-c1dd32e2",
-    "date": "2026-12-03",
-    "timeSlot": "19:17",
-    "orgId": "efund",
-    "actionType": "media",
-    "sourceName": "新浪财经_金融信息服务商",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xNEd2bldQS0s0OEhtdHBUWUtlWGhuX0lhN3RUZjJ4dF92YVNIQ3Y1STdhcWJieHNQd1F1OWNDYmJxbmZIalkydjlVWFo1Ujk3ODZmaGtqZUVyb01nSnpMVnZLbTJIV3pNWVA5X2hDRk1oWF90ZlNEelFmenM?oc=5",
-    "title": "易方达资管投资经理，二度奔私！ - 新浪财经_金融信息服务商",
-    "summary": "易方达资管投资经理，二度奔私！ 新浪财经_金融信息服务商",
-    "signalTag": "媒体聚焦·易方达基金",
-    "entities": [
-      "易方达基金",
-      "易方达"
-    ],
-    "formatMeta": "核心财经媒体报道",
-    "context": "监测到易方达基金在「新浪财经_金融信息服务商」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：易方达资管投资经理，二度奔私！ - 新浪财经_金融信息服务商",
-      "传播路径：易方达基金经由「新浪财经_金融信息服务商」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：易方达资管投资经理，二度奔私！ 新浪财经_金融信息服务商"
-    ],
-    "quote": "“易方达资管投资经理，二度奔私！ - 新浪财经_金融信息服务商” —— 摘自 新浪财经_金融信息服务商",
-    "isDispatchKey": true
   },
   {
     "id": "20261203-4afa4e53",
@@ -710,8 +760,8 @@
     "actionType": "media",
     "sourceName": "The Financial Express",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLURPdHRrRWNxdndXOFdTR0hMb1ZOZzY3di11Qm9zVDd1ZmxaeGxOREp2T0w0Sk5VT0h3bU5WeWhBZnZVWjdPcC1aUUZuMmpQRVZObWRYVmtVc0Y5bDBlalg0LWprWHE0U2tFV1BYY0wyUm0ybFNneElFV3hCQXoxY0llVHc0R2lYay1CUFctVWhxbWhpYVRoc1N3SzlDTVVMdWNpVVZoeFFrR2syVlJtc1puMnhYUTZPbzFDNDFlLUZLR0ZvZnRpT3hyaFB3SmtpVTduSFM2bFNHVzBoWlln0gHmAUFVX3lxTE1iak56S0pNY21XQk4tLUdFbjllYTY5SmhBSmwyUGFUUXdyWEZzRlpFYjNQYnBlT0tmS0FjaFRqbHFzWUpBSFZCWHFHMndOWEpvRThPY1NrbTJGZVA1dnNxdlhQSElYN25uQ2Zyd3RYY0p6X1l3UEpnaUZzWDJPOFB3Z2puZldVbG1ENzdMQ3lsWEJYQU8wMFVVQVpyS3dneDVWQUlYbWlFY2NiTzJzdGVlRGdFS1ViUEFOZElvNV9Ha21VYjBqNlVCNnMzTFFEVDZtZkdVQVBJS3lvcGtMQkY5LTZoek5R?oc=5",
-    "title": "‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express",
-    "summary": "‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? The Financial Express",
+    "title": "‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express｜“中国巴菲特”李录的37.8亿美元投资组合：喜马拉雅资本投资了哪些项目？——《金融快报》",
+    "summary": "【中文译文】“中国巴菲特”李录的37.8亿美元投资组合：喜马拉雅资本投资了哪些项目？——《金融快报》（信源：The Financial Express）",
     "signalTag": "媒体聚焦·喜马拉雅资本",
     "entities": [
       "喜马拉雅资本",
@@ -721,11 +771,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构喜马拉雅资本在「The Financial Express」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express",
+      "核心议题：“中国巴菲特”李录的37.8亿美元投资组合：喜马拉雅资本投资了哪些项目？——《金融快报》（原文：‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express）",
       "传播路径：喜马拉雅资本经由「The Financial Express」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? The Financial Express"
+      "内容要点：【中文译文】“中国巴菲特”李录的37.8亿美元投资组合：喜马拉雅资本投资了哪些项目？——《金融快报》（信源：The Financial Express）"
     ],
-    "quote": "“‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express” —— 摘自 The Financial Express",
+    "quote": "““中国巴菲特”李录的37.8亿美元投资组合：喜马拉雅资本投资了哪些项目？——《金融快报》” / “‘Chinese Warren Buffett’ Li Lu’s $3.78 bn portfolio: Where is Himalaya Capital invested? - The Financial Express” —— 摘自 The Financial Express",
     "isDispatchKey": true
   },
   {
@@ -737,7 +787,7 @@
     "sourceName": "凤凰网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03bnVuc2ZXb2VqT2NneVNESmVabXdZVlpmS25JNUtMQk5weVNXT3BwZ3hGMUxVZTB2cnNvMFpFb1EyQUJTMlF1QWJGc1g?oc=5",
     "title": "12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 - 凤凰网",
-    "summary": "12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 凤凰网",
+    "summary": "围绕「12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·景顺长城基金",
     "entities": [
       "景顺长城基金",
@@ -748,35 +798,10 @@
     "keyPoints": [
       "核心议题：12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 - 凤凰网",
       "传播路径：景顺长城基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 凤凰网"
+      "内容要点：围绕「12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。"
     ],
     "quote": "“12月1日兴森科技涨5.09%，景顺长城品质长青混合A基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
     "isDispatchKey": false
-  },
-  {
-    "id": "20261203-1f381c8b",
-    "date": "2026-12-03",
-    "timeSlot": "16:45",
-    "orgId": "jsfund",
-    "actionType": "media",
-    "sourceName": "凤凰网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wSE9fV0huVHhfQlNrd011UmttNjV4b3dDeG44aFJWSERRY2QwYTdmTFJPTmc4ZFRIREx2cFdMVEo1UUVTNnBpMG04OHo?oc=5",
-    "title": "12月1日中国稀土涨9.99%，稀土ETF嘉实基金重仓该股 - 凤凰网",
-    "summary": "12月1日中国稀土涨9.99%，稀土ETF嘉实基金重仓该股 凤凰网",
-    "signalTag": "媒体聚焦·ETF与指数配置",
-    "entities": [
-      "嘉实基金",
-      "ETF与指数配置"
-    ],
-    "formatMeta": "核心财经媒体报道",
-    "context": "监测到嘉实基金在「凤凰网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：12月1日中国稀土涨9.99%，稀土ETF嘉实基金重仓该股 - 凤凰网",
-      "传播路径：嘉实基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月1日中国稀土涨9.99%，稀土ETF嘉实基金重仓该股 凤凰网"
-    ],
-    "quote": "“12月1日中国稀土涨9.99%，稀土ETF嘉实基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
-    "isDispatchKey": true
   },
   {
     "id": "20261203-0655aee2",
@@ -787,7 +812,7 @@
     "sourceName": "凤凰网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TGtwU25vcmxNRHlGN0s3YTlwYllubXRYSEsyMTFtNURzV1I3cUZLUzRIblpLdXctcTBJX01nSHNwV3hOVndVUnBMblk?oc=5",
     "title": "12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 - 凤凰网",
-    "summary": "12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 凤凰网",
+    "summary": "围绕「12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·景顺长城基金",
     "entities": [
       "景顺长城基金",
@@ -798,7 +823,7 @@
     "keyPoints": [
       "核心议题：12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 - 凤凰网",
       "传播路径：景顺长城基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 凤凰网"
+      "内容要点：围绕「12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。"
     ],
     "quote": "“12月1日汇成股份跌5.30%，景顺长城电子信息产业股票A基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
     "isDispatchKey": true
@@ -812,7 +837,7 @@
     "sourceName": "21财经",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXgwX0dyOGRJWTg5VDM4ck9BaFhkSkdSWG5ILTZnMlZUZkx1bDNnUFpLN1l6a01OUlBaM19udnYyT1FQNmM1WGFTYWg5MzJTbTVBSy00d09idVkzdDhSTFgxX3dHdXZHMnBMc2hEREE5T2NUQTE2ajFUV1k4dDNyOHdXckVEUk5WU01PTzRZQQ?oc=5",
     "title": "投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 - 21财经",
-    "summary": "投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 21财经",
+    "summary": "围绕「投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 - 21财经」，易方达基金通过21财经释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·易方达基金",
     "entities": [
       "易方达基金",
@@ -823,7 +848,7 @@
     "keyPoints": [
       "核心议题：投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 - 21财经",
       "传播路径：易方达基金经由「21财经」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 21财经"
+      "内容要点：围绕「投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 - 21财经」，易方达基金通过21财经释放最新品牌与投研动向。"
     ],
     "quote": "“投顾大动作！易方达、博时、广发、南方、鹏华、汇添富、中欧、万家、天弘、招商密集出手 - 21财经” —— 摘自 21财经",
     "isDispatchKey": true
@@ -836,8 +861,8 @@
     "actionType": "media",
     "sourceName": "Boston Herald",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmhqVm9JYzFUeUprQ3NIenphQWFMSVpOY01WSkMzMS05NW9VS1hfZkZmOWppOTJDTzZXWi00d0JGS0ttbGYtQUtNNFppci14NE0zWmd3ME9WUWpzUXFLbjBpQVRzcC1JUHZRSnpNRDFUMHBQaEdhNWpqQnQ0WEpaNGZGaUFqTWdMdHFRVkxHWlpXNzZUS1Q4cFlTM0R0RG9ETW1rdDNUYXhMZw?oc=5",
-    "title": "West Bridgewater football coach explains reason for stepping down - Boston Herald",
-    "summary": "West Bridgewater football coach explains reason for stepping down Boston Herald",
+    "title": "West Bridgewater football coach explains reason for stepping down - Boston Herald｜西布里奇沃特橄榄球教练解释辞职原因 - 波士顿先驱报",
+    "summary": "【中文译文】西布里奇沃特橄榄球教练解释辞职原因 - 波士顿先驱报（信源：Boston Herald）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "桥水基金",
@@ -847,11 +872,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构桥水基金在「Boston Herald」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：West Bridgewater football coach explains reason for stepping down - Boston Herald",
+      "核心议题：西布里奇沃特橄榄球教练解释辞职原因 - 波士顿先驱报（原文：West Bridgewater football coach explains reason for stepping down - Boston Herald）",
       "传播路径：桥水基金经由「Boston Herald」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：West Bridgewater football coach explains reason for stepping down Boston Herald"
+      "内容要点：【中文译文】西布里奇沃特橄榄球教练解释辞职原因 - 波士顿先驱报（信源：Boston Herald）"
     ],
-    "quote": "“West Bridgewater football coach explains reason for stepping down - Boston Herald” —— 摘自 Boston Herald",
+    "quote": "“西布里奇沃特橄榄球教练解释辞职原因 - 波士顿先驱报” / “West Bridgewater football coach explains reason for stepping down - Boston Herald” —— 摘自 Boston Herald",
     "isDispatchKey": false
   },
   {
@@ -863,7 +888,7 @@
     "sourceName": "凤凰网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBubUNDZkwtWWV5V0VoVFVDRTF5c0pRelhjTWdqLUx0SG41SEZSdzNvQ1p1WU1vMzdMU2ViRk1ldkNmSnlwU1pTTHVfRU4?oc=5",
     "title": "【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） - 凤凰网",
-    "summary": "【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） 凤凰网",
+    "summary": "围绕「【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） - 凤凰网」，富国基金通过凤凰网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·富国基金",
     "entities": [
       "富国基金"
@@ -873,10 +898,10 @@
     "keyPoints": [
       "核心议题：【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） - 凤凰网",
       "传播路径：富国基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） 凤凰网"
+      "内容要点：围绕「【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） - 凤凰网」，富国基金通过凤凰网释放最新品牌与投研动向。"
     ],
     "quote": "“【机构调研记录】富国基金调研奥普特、福光股份等3只个股（附名单） - 凤凰网” —— 摘自 凤凰网",
-    "isDispatchKey": true
+    "isDispatchKey": false
   },
   {
     "id": "20261203-330352c0",
@@ -886,8 +911,8 @@
     "actionType": "opinion",
     "sourceName": "Bloomberg.com",
     "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzBBMXRDM1NyM3NRSlNaUWVzSWJOaGZ0NEY1UktDVDJyQU5xa2pGbnJBYjNfUndRdXRXeTc2bnluVkl2Zzh4OXdZVGdlaUcxQ2hsNEJ2MDA5aEtqa3N0YW1CSHBTcm1EMFZ0cG9DZk9aSVg5ZGtaSmUyWWI2aWVoS21CUUtrWEk3WVEzcHRuWHROXy1Za2dKSTdBTXVMTzVVLVRtQmlsSUlaZGY1aEE?oc=5",
-    "title": "Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com",
-    "summary": "Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook Bloomberg.com",
+    "title": "Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com｜关注市场：贝莱德在2027年展望中将超配美股 - Bloomberg.com",
+    "summary": "【中文译文】关注市场：贝莱德在2027年展望中将超配美股 - Bloomberg.com（信源：Bloomberg.com）",
     "signalTag": "观点输出·贝莱德",
     "entities": [
       "贝莱德",
@@ -896,61 +921,11 @@
     "formatMeta": "海外品宣 · 观点专栏 / 研究简报",
     "context": "监测到海外机构贝莱德在「Bloomberg.com」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com",
+      "核心议题：关注市场：贝莱德在2027年展望中将超配美股 - Bloomberg.com（原文：Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com）",
       "传播路径：贝莱德经由「Bloomberg.com」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
-      "内容要点：Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook Bloomberg.com"
+      "内容要点：【中文译文】关注市场：贝莱德在2027年展望中将超配美股 - Bloomberg.com（信源：Bloomberg.com）"
     ],
-    "quote": "“Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com” —— 摘自 Bloomberg.com",
-    "isDispatchKey": false
-  },
-  {
-    "id": "20261203-06e0b288",
-    "date": "2026-12-03",
-    "timeSlot": "05:35",
-    "orgId": "capitalgroup",
-    "actionType": "media",
-    "sourceName": "Morningstar",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0lFR1RKcUFzSkRXaWQtOHdJX2JLYWhqdVJNWk5UOXZXNXc3VHN5MlFyd0lydFlCNHdQbFNXQ25nYnFqVzktdUpNa1NzMFJXWFdFZTh6T09Pb29pdzJqU190amlOLXRncGRDYS11dUFaaWFIVVBlNUd6V3BDcWxuMlNkRTAyYkdjeHo2UVpZUlgwT3hlcHhoLQ?oc=5",
-    "title": "Q&A: How Capital Group’s Night Watch Is Tackling AI Unknowns - Morningstar",
-    "summary": "Q&A: How Capital Group’s Night Watch Is Tackling AI Unknowns Morningstar",
-    "signalTag": "媒体聚焦·AI算力与应用",
-    "entities": [
-      "Capital Group",
-      "AI算力与应用"
-    ],
-    "formatMeta": "海外品宣 · 核心财经媒体报道",
-    "context": "监测到海外机构Capital Group在「Morningstar」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：Q&A: How Capital Group’s Night Watch Is Tackling AI Unknowns - Morningstar",
-      "传播路径：Capital Group经由「Morningstar」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Q&A: How Capital Group’s Night Watch Is Tackling AI Unknowns Morningstar"
-    ],
-    "quote": "“Q&A: How Capital Group’s Night Watch Is Tackling AI Unknowns - Morningstar” —— 摘自 Morningstar",
-    "isDispatchKey": false
-  },
-  {
-    "id": "20261203-c8d30af7",
-    "date": "2026-12-03",
-    "timeSlot": "03:45",
-    "orgId": "bailliegifford",
-    "actionType": "media",
-    "sourceName": "Briefs Finance",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXhuYmxhRWNXc3VVVUx6R0xTcDhXX3R3ZEFoUkdvaDZkZlZfOW5GMm1ieDEtNV8yMFllTEdoSWJ4R3A4N1RZOG9UTFdxYXJLZlZtQ3N3Q2lVOHhYNVBuV3JMWEhYUzVNZFJHYUxGeF9pY0ZNNlI4UHJielE4N19MYnNRblVBM0F3VlVreVQzWGZLdw?oc=5",
-    "title": "Baillie Gifford Flags Fake Liquidation Claims About Scottish Mortgage as Fraudulent - Briefs Finance",
-    "summary": "Baillie Gifford Flags Fake Liquidation Claims About Scottish Mortgage as Fraudulent Briefs Finance",
-    "signalTag": "媒体聚焦·AI算力与应用",
-    "entities": [
-      "Baillie Gifford",
-      "AI算力与应用"
-    ],
-    "formatMeta": "海外品宣 · 核心财经媒体报道",
-    "context": "监测到海外机构Baillie Gifford在「Briefs Finance」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
-    "keyPoints": [
-      "核心议题：Baillie Gifford Flags Fake Liquidation Claims About Scottish Mortgage as Fraudulent - Briefs Finance",
-      "传播路径：Baillie Gifford经由「Briefs Finance」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Baillie Gifford Flags Fake Liquidation Claims About Scottish Mortgage as Fraudulent Briefs Finance"
-    ],
-    "quote": "“Baillie Gifford Flags Fake Liquidation Claims About Scottish Mortgage as Fraudulent - Briefs Finance” —— 摘自 Briefs Finance",
+    "quote": "“关注市场：贝莱德在2027年展望中将超配美股 - Bloomberg.com” / “Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com” —— 摘自 Bloomberg.com",
     "isDispatchKey": false
   },
   {
@@ -962,7 +937,7 @@
     "sourceName": "手机新浪网",
     "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oSzVqX3Q3QlZFZVJEckw5UlhjLUhXSGRnd0Znd1NIdEJKQVRtUHA4MkVyVHM1S0YxTGNxMzFxRlNRakx4bVBwSlVwa04xWjdfYTFYQnMxWmEybkVzeVlaXzZjSWljT3RZOXdHbHgxcXV1QQ?oc=5",
     "title": "个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 - 手机新浪网",
-    "summary": "个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 手机新浪网",
+    "summary": "围绕「个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 - 手机新浪网」，易方达基金通过手机新浪网释放最新品牌与投研动向。",
     "signalTag": "媒体聚焦·易方达基金",
     "entities": [
       "易方达基金",
@@ -973,7 +948,7 @@
     "keyPoints": [
       "核心议题：个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 - 手机新浪网",
       "传播路径：易方达基金经由「手机新浪网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 手机新浪网"
+      "内容要点：围绕「个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 - 手机新浪网」，易方达基金通过手机新浪网释放最新品牌与投研动向。"
     ],
     "quote": "“个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前 - 手机新浪网” —— 摘自 手机新浪网",
     "isDispatchKey": false
@@ -986,8 +961,8 @@
     "actionType": "media",
     "sourceName": "The Motley Fool",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTW9wVlJYLUNCWDdjbjZ2UDNqVHRPM2NmdE56N0Fxbk1RQTVjWXNoLV81aVZud253UXZ3cXJOZG9kZjIzSG1yN0FqUEl5LUlHdWZZTkhZd1RfMkxycnRYck9sZmljMXRSemFIemhfNmVacENNaUp1ampuVTZUazJjX1JyMDRnNTFzamFJT202dV9hTDlGYTZ4NDJqZWpkclVWV3Z6Z3MzX040VTNiQk91b2FqTXExYk9GNFJPdndWQkhuQzF2Q1B6djktUmhxd3dfN0Zmay1LY0NaNTl3MlRWMlJheEJiQ1N6RllsSy12emV1UQ?oc=5",
-    "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool",
-    "summary": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. The Motley...",
+    "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool｜亿万富豪斯坦利·德鲁肯米勒在人工智能热潮初期出售了英伟达和帕兰提尔的股票。他刚刚又买回了其中一家公司的股票。- The Motley Fool",
+    "summary": "【中文译文】亿万富豪斯坦利·德鲁肯米勒在人工智能热潮初期出售了英伟达和帕兰提尔的股票。他刚刚又买回了其中一家公司的股票。- The Motley Fool（信源：The Motley Fool）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "Duquesne Family Office",
@@ -997,11 +972,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Duquesne Family Office在「The Motley Fool」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool",
+      "核心议题：亿万富豪斯坦利·德鲁肯米勒在人工智能热潮初期出售了英伟达和帕兰提尔的股票。他刚刚又买回了其中一家公司的股票。- The Motley Fool（原文：Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool）",
       "传播路径：Duquesne Family Office经由「The Motley Fool」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. The Motley..."
+      "内容要点：【中文译文】亿万富豪斯坦利·德鲁肯米勒在人工智能热潮初期出售了英伟达和帕兰提尔的股票。他刚刚又买回了其中一家公司的股票。- The Motley Fool（信源：The Motley Fool）"
     ],
-    "quote": "“Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool” —— 摘自 The Motley Fool",
+    "quote": "“亿万富豪斯坦利·德鲁肯米勒在人工智能热潮初期出售了英伟达和帕兰提尔的股票。他刚刚又买回了其中一家公司的股票。- The Motley Fool” / “Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back. - The Motley Fool” —— 摘自 The Motley Fool",
     "isDispatchKey": true
   },
   {
@@ -1012,8 +987,8 @@
     "actionType": "media",
     "sourceName": "The Motley Fool",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlhGdjBpVEpPMkQ3ZDVtaHNjaV96cktrY0g5QmE2X29UMkxUMUZxc1VzN3lrMmNWVzdTR0hCekhfVVh2RjhualRUZGs5eHFQMUFoYnJpREFidm9rMERQdlFDVVNaRlNkcldubWlhbTFFQWVsTEQ3SmNPSWI4d0lvU204RVBYRVBfSkhkbXhibFBDWm10V3lVYjhyellJclh3MWhYRklNc2Vldw?oc=5",
-    "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool",
-    "summary": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) The Mo...",
+    "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool｜亿万富翁Stanley Druckenmiller出售Alphabet股票并买入可能上涨112%的AI存储股票（提示：不是美光）- The Motley Fool",
+    "summary": "【中文译文】亿万富翁Stanley Druckenmiller出售Alphabet股票并买入可能上涨112%的AI存储股票（提示：不是美光）- The Motley Fool（信源：The Motley Fool）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "Duquesne Family Office",
@@ -1024,11 +999,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Duquesne Family Office在「The Motley Fool」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool",
+      "核心议题：亿万富翁Stanley Druckenmiller出售Alphabet股票并买入可能上涨112%的AI存储股票（提示：不是美光）- The Motley Fool（原文：Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool）",
       "传播路径：Duquesne Family Office经由「The Motley Fool」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) The Mo..."
+      "内容要点：【中文译文】亿万富翁Stanley Druckenmiller出售Alphabet股票并买入可能上涨112%的AI存储股票（提示：不是美光）- The Motley Fool（信源：The Motley Fool）"
     ],
-    "quote": "“Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool” —— 摘自 The Motley Fool",
+    "quote": "“亿万富翁Stanley Druckenmiller出售Alphabet股票并买入可能上涨112%的AI存储股票（提示：不是美光）- The Motley Fool” / “Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool” —— 摘自 The Motley Fool",
     "isDispatchKey": false
   },
   {
@@ -1039,8 +1014,8 @@
     "actionType": "media",
     "sourceName": "CoinMarketCap",
     "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjF6MzFyQ3FWbDJldERKdzZZUXZLdUl1aWRXQkU0OVc3ZHRfZkRHckNBSWo1Mkx6Q050cHRreVczRFlYS3RGSzVQZU1UVkJSVVItWGg0MEJlVG9SbExXNEV1b1VoUURVVWlLT0NDNFdtUEpNR3BaMXE1bXhicVhYblNuRXpHRXE5RTVsVUtLdXBNdTRvRkhzTExpYXdJR1pHOEVCeGw0eVU3RGxTR0w5T2NMUWs5R3dSV09oUWJQS1RVTVRoRVktWmltNzIyRGs?oc=5",
-    "title": "Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap",
-    "summary": "Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller CoinMarketCap",
+    "title": "Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap｜亿万富翁投资者Druckenmiller表示，稳定币将在15年内取代支付渠道 - CoinMarketCap",
+    "summary": "【中文译文】亿万富翁投资者Druckenmiller表示，稳定币将在15年内取代支付渠道 - CoinMarketCap（信源：CoinMarketCap）",
     "signalTag": "媒体聚焦·AI算力与应用",
     "entities": [
       "Duquesne Family Office",
@@ -1050,11 +1025,11 @@
     "formatMeta": "海外品宣 · 核心财经媒体报道",
     "context": "监测到海外机构Duquesne Family Office在「CoinMarketCap」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
     "keyPoints": [
-      "核心议题：Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap",
+      "核心议题：亿万富翁投资者Druckenmiller表示，稳定币将在15年内取代支付渠道 - CoinMarketCap（原文：Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap）",
       "传播路径：Duquesne Family Office经由「CoinMarketCap」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
-      "内容要点：Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller CoinMarketCap"
+      "内容要点：【中文译文】亿万富翁投资者Druckenmiller表示，稳定币将在15年内取代支付渠道 - CoinMarketCap（信源：CoinMarketCap）"
     ],
-    "quote": "“Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap” —— 摘自 CoinMarketCap",
+    "quote": "“亿万富翁投资者Druckenmiller表示，稳定币将在15年内取代支付渠道 - CoinMarketCap” / “Stablecoins To Replace Payment Rails Within 15 Years, Says Billionaire Investor Druckenmiller - CoinMarketCap” —— 摘自 CoinMarketCap",
     "isDispatchKey": true
   }
 ]
