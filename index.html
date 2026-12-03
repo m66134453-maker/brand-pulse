@@ -77,7 +77,7 @@
         <span class="w-2 h-2 rounded-full bg-tumbleweed inline-block"></span>
         <span>每日资管品牌与内容监测台 · 公募 / 私募 / 海外机构</span>
       </div>
-      <div class="text-white/85 tabular-nums">9 家重点机构 · 官网 / 媒体 / 活动 / 音视频</div>
+      <div class="text-white/85 tabular-nums">24 家重点机构 · 官网 / 媒体 / 活动 / 音视频 / 海外品宣</div>
     </div>
   </div>
 
@@ -208,21 +208,57 @@
   <footer class="bg-surface/80 mt-10 shadow-soft-float">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
       <div>资管品牌雷达 · Brand Pulse</div>
-      <div class="tabular-nums">每日更新 · 覆盖 9 家重点资管机构</div>
+      <div class="tabular-nums">每日更新 · 覆盖 24 家重点资管机构</div>
     </div>
   </footer>
 
   <script>
     const INSTITUTIONS = [
+      // 公募基金（8 家）
       { id: 'efund', name: '易方达基金', short: '易方达', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
       { id: 'chinaamc', name: '华夏基金', short: '华夏', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
       { id: 'gffund', name: '广发基金', short: '广发', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'bosera', name: '博时基金', short: '博时', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'jsfund', name: '嘉实基金', short: '嘉实', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'fullgoal', name: '富国基金', short: '富国', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'igwf', name: '景顺长城基金', short: '景顺长城', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'htffund', name: '汇添富基金', short: '汇添富', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      // 国内私募（9 家）
       { id: 'hillhouse', name: '高瓴资本', short: '高瓴', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
       { id: 'gaoyi', name: '高毅资产', short: '高毅', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
       { id: 'ubiquant', name: '九坤投资', short: '九坤', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'greenwoods', name: '景林资产', short: '景林', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'renqiao', name: '仁桥资产', short: '仁桥', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'chongyang', name: '重阳投资', short: '重阳', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'rabofund', name: '中欧瑞博', short: '中欧瑞博', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'lingjun', name: '灵均投资', short: '灵均', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'yanfu', name: '衍复投资', short: '衍复', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      // 海外机构（7 家）
       { id: 'himalaya', name: '喜马拉雅资本', short: '喜马拉雅', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
       { id: 'bridgewater', name: '桥水基金', short: '桥水', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
-      { id: 'blackrock', name: '贝莱德', short: '贝莱德', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' }
+      { id: 'blackrock', name: '贝莱德', short: '贝莱德', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'bailliegifford', name: 'Baillie Gifford', short: 'Baillie Gifford', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'duquesne', name: 'Duquesne Family Office', short: 'Duquesne', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'wellington', name: 'Wellington Management', short: 'Wellington', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'capitalgroup', name: 'Capital Group', short: 'Capital Group', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' }
+    ];
+    const GROUP_FILTERS = [
+      { id: 'all', label: '全部阵营' },
+      { id: 'public', label: '公募基金' },
+      { id: 'private', label: '国内私募' },
+      { id: 'overseas', label: '海外机构' }
+    ];
+    const ACTION_FILTERS = [
+      { id: 'all', label: '全部动作' },
+      { id: 'opinion', label: '观点长文/专栏' },
+      { id: 'av', label: '音视频' },
+      { id: 'event', label: '线下/线上活动' },
+      { id: 'media', label: '核心财经媒体报道' }
+    ];
+    const DISPATCH_GROUPS = [
+      { id: 'public', title: '头部公募（8 家）', orgs: '易方达 · 华夏 · 广发 · 博时 · 嘉实 · 富国 · 景顺长城 · 汇添富', accentBar: 'bg-cerulean' },
+      { id: 'private', title: '国内头部私募（9 家）', orgs: '高瓴 · 高毅 · 九坤 · 景林 · 仁桥 · 重阳 · 中欧瑞博 · 灵均 · 衍复', accentBar: 'bg-cinnamon' },
+      { id: 'overseas', title: '海外机构 · 全球品宣（7 家）', orgs: '喜马拉雅 · 桥水 · 贝莱德 · Baillie Gifford · Duquesne · Wellington · Capital Group', accentBar: 'bg-cornflower' }
     ];
     const GROUP_FILTERS = [
       { id: 'all', label: '全部阵营' },
