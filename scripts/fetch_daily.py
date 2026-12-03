@@ -278,93 +278,6 @@ NOISE_WORDS = [
     "招募说明书更新", "基金产品资料概要", "开放日常申购", "清算报告",
     "declares monthly distribution", "declares quarterly dividend", "net asset value"
 ]
-    },
-    {
-        "id": "chinaamc",
-        "name": "华夏基金",
-        "queries": [
-            '华夏基金 观点 OR 专访 OR 策略会 OR ETF OR 播客',
-            '华夏基金 路演 OR 直播 OR 投研'
-        ],
-        "lang": "zh",
-        "keywords": ["华夏基金", "华夏投研", "荣膺", "徐猛"]
-    },
-    {
-        "id": "gffund",
-        "name": "广发基金",
-        "queries": [
-            '广发基金 观点 OR 策略会 OR 专访 OR 直播',
-            '广发基金 基金经理 调研 OR 发声 OR 活动'
-        ],
-        "lang": "zh",
-        "keywords": ["广发基金", "刘格菘", "傅友兴", "林英睿"]
-    },
-    {
-        "id": "hillhouse",
-        "name": "高瓴资本",
-        "queries": [
-            '高瓴资本 OR 高瓴创投 观点 OR 专访 OR 峰会 OR 产业',
-            'Hillhouse Capital interview OR insights OR summit'
-        ],
-        "lang": "zh",
-        "keywords": ["高瓴", "张磊", "Hillhouse"]
-    },
-    {
-        "id": "gaoyi",
-        "name": "高毅资产",
-        "queries": [
-            '高毅资产 观点 OR 专访 OR 演讲 OR 路演',
-            '高毅 邓晓峰 OR 冯柳 OR 邱国鹭 发声'
-        ],
-        "lang": "zh",
-        "keywords": ["高毅", "邓晓峰", "冯柳", "邱国鹭", "卓利伟"]
-    },
-    {
-        "id": "ubiquant",
-        "name": "九坤投资",
-        "queries": [
-            '九坤投资 量化 OR 观点 OR 峰会 OR 播客 OR 专访',
-            '九坤 王琛 OR 姚齐聪 演讲 OR 发声'
-        ],
-        "lang": "zh",
-        "keywords": ["九坤", "王琛", "姚齐聪", "Ubiquant"]
-    },
-    {
-        "id": "himalaya",
-        "name": "喜马拉雅资本",
-        "queries": [
-            '喜马拉雅资本 OR 李录 演讲 OR 专访 OR 观点 OR 价值投资',
-            '"Himalaya Capital" OR "Li Lu" interview OR speech OR letter'
-        ],
-        "lang": "zh",
-        "keywords": ["喜马拉雅资本", "李录", "Himalaya Capital", "Li Lu"]
-    },
-    {
-        "id": "bridgewater",
-        "name": "桥水基金",
-        "queries": [
-            '桥水基金 OR 桥水中国 观点 OR 宏观 OR 简报 OR 达利欧',
-            '"Bridgewater Associates" insights OR podcast OR outlook'
-        ],
-        "lang": "zh",
-        "keywords": ["桥水", "达利欧", "瑞·达利欧", "Bridgewater", "Ray Dalio"]
-    },
-    {
-        "id": "blackrock",
-        "name": "贝莱德",
-        "queries": [
-            '贝莱德 展望 OR 观点 OR 圆桌 OR 专访 OR 投资研究所',
-            '"BlackRock Investment Institute" OR BlackRock outlook OR podcast'
-        ],
-        "lang": "zh",
-        "keywords": ["贝莱德", "BlackRock", "Larry Fink"]
-    }
-]
-
-NOISE_WORDS = [
-    "基金份额净值", "暂停大额申购", "恢复大额申购", "分红公告",
-    "招募说明书更新", "基金产品资料概要", "开放日常申购", "清算报告"
-]
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -490,6 +403,10 @@ def extract_signal_and_entities(org: dict, title: str, desc: str, action_type: s
     for t in matched_topics[:2]:
         if t not in entities:
             entities.append(t)
+
+    return signal_tag, entities[:4]
+
+
 def build_rule_based_points(org_name: str, title: str, desc: str, source_name: str, action_type: str, is_overseas: bool = False) -> dict:
     clean_desc = desc.replace(title, "").strip(" -—|：:")
     if len(clean_desc) < 20:
