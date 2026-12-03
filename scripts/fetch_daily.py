@@ -475,10 +475,7 @@ def build_rule_based_points(org_name: str, title: str, desc: str, source_name: s
     elif clean_desc:
         summary = clean_desc
     else:
-        if is_overseas:
-            summary = f"海外品宣动态：围绕「{title}」，{org_name}通过海外媒体/官方渠道（{source_name}）对外发声。"
-        else:
-            summary = f"围绕「{title}」，{org_name}通过{source_name}释放最新品牌与投研动向。"
+        summary = f"围绕「{title}」，{org_name}通过{source_name}释放最新品牌与投研动向。"
 
     summary = summary[:150] + ("..." if len(summary) > 150 else "")
     action_desc = {
@@ -593,8 +590,6 @@ def collect_for_institution(org: dict, seen_hashes: set) -> list:
         seen_hashes.add(dedup_key)
 
         action_type, format_meta = classify_action_type(title, raw["description"], raw["source_name"])
-        if is_overseas:
-            format_meta = f"海外品宣 · {format_meta}"
         signal_tag, entities = extract_signal_and_entities(org, title, raw["description"], action_type)
 
         llm_data = enrich_with_llm_if_configured(org["name"], title, raw["description"], raw["source_name"])
