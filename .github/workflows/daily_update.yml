@@ -1,0 +1,44 @@
+name: Daily Brand Pulse Update
+
+on:
+  schedule:
+    # 每天北京时间 07:30 自动运行（对应 UTC 23:30）
+    - cron: '30 23 * * *'
+  # 支持在 GitHub Actions 页面手动点击按钮立即运行测试
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-brand-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run daily brand tracker script
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          python scripts/fetch_daily.py
+
+      - name: Commit and push updated data
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "今日暂无新增数据变更，跳过提交。"
+          else
+            git commit -m "chore: daily brand pulse update $(date -u +'%Y-%m-%d')"
+            git push
+          fi
