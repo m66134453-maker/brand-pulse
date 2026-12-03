@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>资管品牌雷达 · Brand Pulse</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FFFFFF',
+            surface: '#FFFFFF',
+            subtle: '#F3F5FA',
+            ink: '#253C78',
+            muted: '#4B5E8E',
+            faint: '#8E796B',
+            cerulean: '#2B59C3',
+            ceruleanSoft: '#DCE7FC',
+            cornflower: '#253C78',
+            cornflowerSoft: '#D7DFF3',
+            cinnamon: '#D36582',
+            cinnamonSoft: '#F8DFE6',
+            papaya: '#FFEECF',
+            tumbleweed: '#C9A690',
+            tumbleweedSoft: '#F6EFEA'
+          },
+          boxShadow: {
+            'soft-card': '0 6px 20px -6px rgba(37, 60, 120, 0.08), 0 2px 8px -2px rgba(37, 60, 120, 0.05)',
+            'soft-hover': '0 12px 26px -8px rgba(43, 89, 195, 0.14), 0 4px 12px -4px rgba(37, 60, 120, 0.08)',
+            'soft-float': '0 4px 14px -4px rgba(37, 60, 120, 0.08)'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans SC"', '"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-paper: #FFFFFF;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F6F7FA;
+      --text-ink: #253C78;
+      --text-muted: #4B5E8E;
+      --text-faint: #8E796B;
+      --color-cerulean: #2B59C3;
+      --color-cornflower: #253C78;
+      --color-cinnamon: #D36582;
+      --color-papaya: #FFFFFF;
+      --color-tumbleweed: #C9A690;
+    }
+    *, *::before, *::after { border-style: none !important; border-width: 0 !important; }
+    body {
+      background-color: #FFFFFF;
+      color: var(--text-ink);
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg-subtle); }
+    ::-webkit-scrollbar-thumb { background: var(--color-tumbleweed); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--color-cerulean); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white">
+  <div class="w-full bg-gradient-to-r from-cornflower via-cerulean to-cinnamon/85 text-white shadow-soft-float">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 font-medium tracking-wide">
+        <span class="w-2 h-2 rounded-full bg-tumbleweed inline-block"></span>
+        <span>每日资管品牌与内容监测台 · 公募 / 私募 / 海外机构</span>
+      </div>
+      <div class="text-white/85 tabular-nums">9 家重点机构 · 官网 / 媒体 / 活动 / 音视频</div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur shadow-soft-float">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 space-y-2.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-md bg-cerulean text-white inline-flex items-center justify-center shadow-2xs">
+              <span class="w-2 h-2 rounded-xs bg-cinnamon inline-block"></span>
+            </span>
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-ink">资管品牌雷达 · Brand Pulse</h1>
+          </div>
+          <span id="batch-stamp" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-xs font-medium bg-ceruleanSoft/80 text-cornflower shadow-2xs tabular-nums">
+            <span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>
+            加载中...
+          </span>
+          <div id="date-switcher" class="inline-flex items-center rounded-lg bg-subtle p-0.5 text-xs tabular-nums" role="group" aria-label="切换批次日期"></div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+          <div class="inline-flex rounded-lg bg-subtle p-0.5 self-start sm:self-auto" role="tablist">
+            <button id="tab-stream" type="button" role="tab" aria-selected="true" onclick="switchView('stream')" class="px-3 py-1 rounded-md text-xs font-medium transition-all duration-200 bg-surface text-ink shadow-2xs">情报流 Stream</button>
+            <button id="tab-dispatch" type="button" role="tab" aria-selected="false" onclick="switchView('dispatch')" class="px-3 py-1 rounded-md text-xs font-medium transition-all duration-200 text-muted hover:text-ink">每日简报 Dispatch</button>
+          </div>
+          <div class="relative flex-1 sm:w-64">
+            <svg class="w-3.5 h-3.5 text-faint absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" /></svg>
+            <input id="search-input" type="text" placeholder="检索机构、人物、议题或信号..." oninput="handleSearchInput(this.value)" class="w-full pl-8 pr-7 py-1.5 rounded-lg bg-subtle text-xs sm:text-sm text-ink placeholder:text-faint focus:bg-white focus:outline-none focus:ring-2 focus:ring-cerulean/35 transition-all duration-200" />
+            <button id="clear-search-btn" type="button" title="清空搜索" onclick="clearSearch()" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-faint hover:text-ink p-0.5 rounded transition-colors duration-150">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="metrics-strip" class="flex flex-wrap items-center justify-between gap-2 pt-2.5 bg-tumbleweedSoft/45 px-3 py-1.5 rounded-lg text-xs tabular-nums"></div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 space-y-4">
+    <section class="bg-surface rounded-xl p-4 sm:p-5 space-y-3 shadow-soft-card transition-all duration-200">
+      <div class="flex flex-wrap items-center gap-2" id="group-tabs"></div>
+      <div class="flex flex-wrap items-center gap-2" id="action-tabs"></div>
+      <div class="w-full min-w-0">
+        <div class="block sm:hidden">
+          <select id="mobile-org-select" onchange="selectInstitution(this.value)" class="w-full h-9 px-3 rounded-lg bg-subtle text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-cerulean/35"></select>
+        </div>
+        <div class="hidden sm:flex flex-wrap items-center gap-2" id="org-pills"></div>
+      </div>
+    </section>
+
+    <div class="flex flex-wrap items-center justify-between gap-2.5 px-1">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="inline-flex items-center h-8 tabular-nums font-semibold text-ink bg-ceruleanSoft/80 px-3 rounded-lg" id="matched-count-label">命中 0 条</span>
+        <button id="reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center h-8 px-3 rounded-lg bg-cinnamonSoft/80 text-xs text-cinnamon font-semibold hover:bg-cinnamonSoft">清空筛选</button>
+      </div>
+      <div class="flex items-center gap-2" role="group">
+        <button id="only-unread-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyUnread')" class="inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink transition-all duration-150">
+          <span id="only-unread-dot" class="w-1.5 h-1.5 rounded-full bg-cerulean/60"></span><span>仅看未读</span>
+        </button>
+        <button id="only-bookmarked-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyBookmarked')" class="inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink transition-all duration-150">
+          <span id="only-bookmarked-dot" class="w-1.5 h-1.5 rounded-full bg-cinnamon/70"></span><span>仅看收藏</span>
+        </button>
+      </div>
+    </div>
+
+    <section id="view-stream" class="space-y-3">
+      <div id="stream-list" class="space-y-3"></div>
+      <div id="empty-state" class="hidden bg-surface rounded-xl p-10 text-center space-y-2.5 shadow-soft-card">
+        <p class="text-sm font-semibold text-ink">当前筛选条件下暂无品牌动作记录</p>
+        <p class="text-xs text-muted max-w-md mx-auto">可尝试切换批次日期、放宽阵营/动作类型限制或清空关键词检索。</p>
+        <button type="button" onclick="resetAllFilters()" class="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-cerulean text-white text-xs font-medium shadow-2xs hover:bg-cornflower">重置全部筛选</button>
+      </div>
+    </section>
+
+    <section id="view-dispatch" class="hidden space-y-4">
+      <div id="dispatch-header-card" class="bg-surface rounded-xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center md:justify-between gap-3 shadow-soft-card"></div>
+      <div id="dispatch-groups" class="grid grid-cols-1 lg:grid-cols-3 gap-4"></div>
+    </section>
+  </main>
+
+  <div id="detail-drawer-backdrop" class="fixed inset-0 z-50 hidden justify-end bg-cornflower/30 backdrop-blur-[2px]" onclick="handleBackdropClick(event)" role="dialog" aria-modal="true">
+    <aside class="bg-surface w-full max-w-xl h-full overflow-y-auto shadow-2xl flex flex-col justify-between">
+      <div class="p-5 sm:p-6 space-y-5">
+        <div class="flex items-start justify-between gap-3 p-4 bg-subtle/80 rounded-xl">
+          <div class="space-y-2">
+            <div id="drawer-badges" class="flex flex-wrap items-center gap-1.5"></div>
+            <h2 id="drawer-title" class="text-base sm:text-lg font-bold text-ink leading-snug"></h2>
+            <div id="drawer-meta" class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted tabular-nums"></div>
+          </div>
+          <button type="button" onclick="closeDetailDrawer()" class="p-1.5 rounded-lg bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/50 shrink-0 shadow-2xs">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+          </button>
+        </div>
+        <div class="space-y-1.5">
+          <h3 class="text-xs font-semibold text-muted uppercase tracking-wider">动作背景与传播语境</h3>
+          <p id="drawer-context" class="text-sm text-ink/90 leading-relaxed bg-subtle/75 rounded-xl p-3.5"></p>
+        </div>
+        <div class="space-y-2">
+          <h3 class="text-xs font-semibold text-muted uppercase tracking-wider">核心观点与信号要点（3 点提炼）</h3>
+          <ol id="drawer-key-points" class="space-y-2 text-sm text-ink leading-relaxed"></ol>
+        </div>
+        <div class="space-y-1.5">
+          <h3 id="drawer-excerpt-label" class="text-xs font-semibold text-muted uppercase tracking-wider">原文摘录 / 观点节选</h3>
+          <blockquote id="drawer-quote" class="text-sm text-ink leading-relaxed bg-tumbleweedSoft/65 px-4 py-3.5 rounded-xl"></blockquote>
+        </div>
+        <div id="drawer-source-box" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs bg-subtle/75 rounded-xl p-3.5 tabular-nums"></div>
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between">
+            <label for="drawer-note-input" class="text-xs font-semibold text-muted uppercase tracking-wider">品牌/投研批注（自动保存）</label>
+            <span id="drawer-note-status" class="text-[11px] text-faint">本地存储</span>
+          </div>
+          <textarea id="drawer-note-input" rows="3" oninput="handleNoteInput(this.value)" placeholder="记录该条品牌发声的渠道策略、竞品对比或后续跟进要点..." class="w-full p-3 rounded-xl bg-subtle/75 text-xs sm:text-sm text-ink placeholder:text-faint focus:bg-white focus:outline-none focus:ring-2 focus:ring-cerulean/35"></textarea>
+        </div>
+      </div>
+      <div class="sticky bottom-0 bg-white/95 backdrop-blur px-5 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2.5 shadow-soft-float">
+        <div class="flex items-center gap-2">
+          <button id="drawer-read-btn" type="button" class="px-3 py-1.5 rounded-lg bg-subtle text-xs font-medium text-ink hover:bg-ceruleanSoft/60">标记已读</button>
+          <button id="drawer-bookmark-btn" type="button" class="px-3 py-1.5 rounded-lg bg-subtle text-xs font-medium text-ink hover:bg-ceruleanSoft/60">收藏条目</button>
+        </div>
+        <a id="drawer-source-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-cerulean text-white text-xs font-medium hover:bg-cornflower shadow-2xs">
+          <span>打开原始信源</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14m-4 0H4a1 1 0 00-1 1v5a1 1 0 001 1h5a1 1 0 001-1v-2" /></svg>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="bg-surface/80 mt-10 shadow-soft-float">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
+      <div>资管品牌雷达 · Brand Pulse</div>
+      <div class="tabular-nums">每日更新 · 覆盖 9 家重点资管机构</div>
+    </div>
+  </footer>
+
+  <script>
+    const INSTITUTIONS = [
+      { id: 'efund', name: '易方达基金', short: '易方达', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'chinaamc', name: '华夏基金', short: '华夏', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'gffund', name: '广发基金', short: '广发', group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-ceruleanSoft text-cornflower' },
+      { id: 'hillhouse', name: '高瓴资本', short: '高瓴', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'gaoyi', name: '高毅资产', short: '高毅', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'ubiquant', name: '九坤投资', short: '九坤', group: 'private', groupLabel: '国内私募', dotClass: 'bg-cinnamon', badgeClass: 'bg-cinnamonSoft text-cornflower' },
+      { id: 'himalaya', name: '喜马拉雅资本', short: '喜马拉雅', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'bridgewater', name: '桥水基金', short: '桥水', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' },
+      { id: 'blackrock', name: '贝莱德', short: '贝莱德', group: 'overseas', groupLabel: '海外机构', dotClass: 'bg-cornflower', badgeClass: 'bg-tumbleweedSoft text-cornflower' }
+    ];
+    const GROUP_FILTERS = [
+      { id: 'all', label: '全部阵营' },
+      { id: 'public', label: '公募基金' },
+      { id: 'private', label: '国内私募' },
+      { id: 'overseas', label: '海外机构' }
+    ];
+    const ACTION_FILTERS = [
+      { id: 'all', label: '全部动作' },
+      { id: 'opinion', label: '观点长文/专栏' },
+      { id: 'av', label: '音视频' },
+      { id: 'event', label: '线下/线上活动' },
+      { id: 'media', label: '核心财经媒体报道' }
+    ];
+    const DISPATCH_GROUPS = [
+      { id: 'public', title: '头部公募', orgs: '易方达基金 · 华夏基金 · 广发基金', accentBar: 'bg-cerulean' },
+      { id: 'private', title: '国内头部私募', orgs: '高瓴资本 · 高毅资产 · 九坤投资', accentBar: 'bg-cinnamon' },
+      { id: 'overseas', title: '海外机构', orgs: '喜马拉雅资本 · 桥水基金 · 贝莱德', accentBar: 'bg-cornflower' }
+    ];
+
+    const FALLBACK_ITEMS = [
+      {
+        id: 'd02-01', date: '2026-12-02', timeSlot: '07:15', orgId: 'efund', actionType: 'opinion',
+        sourceName: '易方达官网·投研观察', sourceUrl: 'https://www.efunds.com.cn',
+        title: '现金流确定性与产业效率共振：红利资产与科技成长的配置平衡',
+        summary: '围绕低利率环境下商业模式定价锚点展开论述，强调自由现金流质量与具备真实商业闭环的 AI 产业化标的并行配置。',
+        signalTag: '红利+AI双线配置', entities: ['张坤', '自由现金流', '红利资产'], formatMeta: '专栏长文 · 2,650 字',
+        context: '易方达官方投研专栏发布岁末配置观察，重点回应投资者对高股息拥挤度与科技成长波动的关切。',
+        keyPoints: ['具备稳定分红能力与护城河的现金流资产仍具有底仓价值。', '科技成长领域正从估值驱动转向算力效率与垂类应用兑现。', '组合层面通过估值分位数与景气度交叉验证控制单一风格暴露。'],
+        quote: '“在利率中枢下移的背景下，资产定价更看重现金流的确定性与资本回报的可持续性。”', isDispatchKey: true
+      },
+      {
+        id: 'd02-02', date: '2026-12-02', timeSlot: '06:50', orgId: 'chinaamc', actionType: 'av',
+        sourceName: '华夏投研·音视频纪要', sourceUrl: 'https://www.chinaamc.com',
+        title: '音视频纪要：宽基与跨境 ETF 工具化深化下的组合再平衡',
+        summary: '梳理指数基金规模扩张后的投资者行为演变，剖析跨境指数流动性管理、折溢价控制与多资产分散化工具价值。',
+        signalTag: 'ETF工具化与跨境配置', entities: ['荣膺', '宽基ETF', '跨境配置'], formatMeta: '音视频纪要 · 38:20',
+        context: '华夏投研公开音视频纪要上线，围绕指数产品工具属性与投资者配置纪律展开深度解读。',
+        keyPoints: ['指数化投资正从单一产品申购向“核心宽基 + 卫星主题/跨境”组合化配置演进。', '跨境指数交易需关注底层市场交易时段差异、外汇波动及一级申赎机制。', '定期再平衡机制有助于在市场情绪阶段性过热或低迷时维持既定风险预算。'],
+        quote: '“工具越丰富，越需要清晰的资产配置框架来决定何时加减仓。”', isDispatchKey: true
+      }
+    ];
+
+    let DISPATCH_ITEMS = [...FALLBACK_ITEMS];
+    let availableDates = ['2026-12-02'];
+    let loadedDateCache = {};
+    let isRemoteMode = false;
+
+    const STORAGE_KEYS = { BOOKMARKS: 'brand_pulse_bookmarks_v1', READ: 'brand_pulse_read_v1', NOTES: 'brand_pulse_notes_v1' };
+    const state = { date: '2026-12-02', view: 'stream', group: 'all', actionType: 'all', orgId: 'all', search: '', onlyUnread: false, onlyBookmarked: false, bookmarks: new Set(), readIds: new Set(), notes: {}, activeDrawerId: null };
+
+    function loadStorage() {
+      try {
+        state.bookmarks = new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.BOOKMARKS) || '[]'));
+        state.readIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.READ) || '[]'));
+        state.notes = JSON.parse(localStorage.getItem(STORAGE_KEYS.NOTES) || '{}') || {};
+      } catch (e) {}
+    }
+    function saveStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.BOOKMARKS, JSON.stringify([...state.bookmarks]));
+        localStorage.setItem(STORAGE_KEYS.READ, JSON.stringify([...state.readIds]));
+        localStorage.setItem(STORAGE_KEYS.NOTES, JSON.stringify(state.notes));
+      } catch (e) {}
+    }
+    function getOrg(orgId) {
+      return INSTITUTIONS.find((o) => o.id === orgId) || { id: orgId, name: orgId, short: orgId, group: 'public', groupLabel: '公募基金', dotClass: 'bg-cerulean', badgeClass: 'bg-subtle text-ink' };
+    }
+    function getActionLabel(type) {
+      const f = ACTION_FILTERS.find((a) => a.id === type);
+      return f ? f.label : type;
+    }
+    function getActionBadgeClass(type) {
+      if (type === 'opinion') return 'bg-ceruleanSoft/85 text-cornflower';
+      if (type === 'media') return 'bg-cornflowerSoft text-cornflower';
+      if (type === 'event') return 'bg-tumbleweedSoft text-cornflower';
+      if (type === 'av') return 'bg-cinnamonSoft text-cinnamon';
+      return 'bg-subtle text-muted';
+    }
+    function getDateItems() { return DISPATCH_ITEMS.filter((i) => i.date === state.date); }
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      return getDateItems().filter((item) => {
+        const org = getOrg(item.orgId);
+        if (state.group !== 'all' && org.group !== state.group) return false;
+        if (state.actionType !== 'all' && item.actionType !== state.actionType) return false;
+        if (state.orgId !== 'all' && item.orgId !== state.orgId) return false;
+        if (state.onlyUnread && state.readIds.has(item.id)) return false;
+        if (state.onlyBookmarked && !state.bookmarks.has(item.id)) return false;
+        if (q) {
+          const text = [item.title, item.summary, item.signalTag, item.sourceName, org.name, ...(item.entities || []), ...(item.keyPoints || []), state.notes[item.id] || ''].join(' ').toLowerCase();
+          if (!text.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+    function hasActiveFilters() {
+      return state.group !== 'all' || state.actionType !== 'all' || state.orgId !== 'all' || state.search.trim() !== '' || state.onlyUnread || state.onlyBookmarked;
+    }
+
+    function renderMastheadStats() {
+      const dateItems = getDateItems();
+      const publicCount = dateItems.filter((i) => getOrg(i.orgId).group === 'public').length;
+      const privateCount = dateItems.filter((i) => getOrg(i.orgId).group === 'private').length;
+      const overseasCount = dateItems.filter((i) => getOrg(i.orgId).group === 'overseas').length;
+      const avEventCount = dateItems.filter((i) => i.actionType === 'av' || i.actionType === 'event').length;
+
+      document.getElementById('batch-stamp').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>${escapeHtml(state.date)} 每日批次`;
+      const activeDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 bg-surface text-ink shadow-2xs';
+      const inactiveDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 text-muted hover:text-ink';
+      document.getElementById('date-switcher').innerHTML = availableDates.slice(0, 4).map((d, idx) => {
+        const shortLabel = d.length >= 10 ? d.slice(5) : d;
+        return `<button type="button" onclick="selectDate('${escapeHtml(d)}')" class="${state.date === d ? activeDateCls : inactiveDateCls}">${escapeHtml(shortLabel + (idx === 0 ? ' 最新' : ''))}</button>`;
+      }).join('');
+
+      document.getElementById('metrics-strip').innerHTML = `
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-muted">
+          <span>批次动作总数：<strong class="text-ink font-semibold">${dateItems.length}</strong></span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cerulean"></span>公募 <strong class="text-ink font-medium">${publicCount}</strong></span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cinnamon"></span>私募 <strong class="text-ink font-medium">${privateCount}</strong></span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cornflower"></span>海外 <strong class="text-ink font-medium">${overseasCount}</strong></span>
+          <span>音视频/活动：<strong class="text-ink font-medium">${avEventCount}</strong></span>
+        </div>
+        <div class="text-faint">点击任意条目打开右侧情报抽屉（含摘录与批注）</div>
+      `;
+    }
+
+    function renderFilterWorkbench() {
+      const base = 'inline-flex items-center justify-center gap-1.5 h-8 px-3 rounded-lg text-xs font-medium leading-none whitespace-nowrap align-middle shrink-0';
+      const activeCls = `${base} bg-cerulean text-white shadow-2xs transition-all duration-150`;
+      const inactiveCls = `${base} bg-subtle text-muted hover:bg-ceruleanSoft/55 hover:text-ink transition-all duration-150`;
+
+      document.getElementById('group-tabs').innerHTML = GROUP_FILTERS.map((g) => `<button type="button" onclick="selectGroup('${g.id}')" class="${state.group === g.id ? activeCls : inactiveCls}"><span>${escapeHtml(g.label)}</span></button>`).join('');
+      document.getElementById('action-tabs').innerHTML = ACTION_FILTERS.map((a) => `<button type="button" onclick="selectActionType('${a.id}')" class="${state.actionType === a.id ? activeCls : inactiveCls}"><span>${escapeHtml(a.label)}</span></button>`).join('');
+
+      const visibleOrgs = state.group === 'all' ? INSTITUTIONS : INSTITUTIONS.filter((o) => o.group === state.group);
+      const allOrgBtn = `<button type="button" onclick="selectInstitution('all')" class="${state.orgId === 'all' ? activeCls : inactiveCls}"><span>全部机构</span></button>`;
+      const orgBtns = visibleOrgs.map((org) => `<button type="button" onclick="selectInstitution('${org.id}')" class="${state.orgId === org.id ? activeCls : inactiveCls}"><span class="w-1.5 h-1.5 rounded-full shrink-0 ${state.orgId === org.id ? 'bg-papaya' : org.dotClass}"></span><span>${escapeHtml(org.name)}</span></button>`).join('');
+      document.getElementById('org-pills').innerHTML = allOrgBtn + orgBtns;
+
+      document.getElementById('mobile-org-select').innerHTML = `<option value="all" ${state.orgId === 'all' ? 'selected' : ''}>全部机构</option>` + visibleOrgs.map((o) => `<option value="${o.id}" ${state.orgId === o.id ? 'selected' : ''}>${o.name}（${o.groupLabel}）</option>`).join('');
+
+      const unreadBtn = document.getElementById('only-unread-btn');
+      const unreadDot = document.getElementById('only-unread-dot');
+      unreadBtn.setAttribute('aria-pressed', String(state.onlyUnread));
+      unreadBtn.className = state.onlyUnread ? 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-cerulean text-white text-xs font-medium shadow-2xs' : 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink';
+      unreadDot.className = state.onlyUnread ? 'w-1.5 h-1.5 rounded-full bg-papaya' : 'w-1.5 h-1.5 rounded-full bg-cerulean/60';
+
+      const bmBtn = document.getElementById('only-bookmarked-btn');
+      const bmDot = document.getElementById('only-bookmarked-dot');
+      bmBtn.setAttribute('aria-pressed', String(state.onlyBookmarked));
+      bmBtn.className = state.onlyBookmarked ? 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-cinnamon text-white text-xs font-medium shadow-2xs' : 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink';
+      bmDot.className = state.onlyBookmarked ? 'w-1.5 h-1.5 rounded-full bg-papaya' : 'w-1.5 h-1.5 rounded-full bg-cinnamon/70';
+
+      document.getElementById('reset-filters-btn').classList.toggle('hidden', !hasActiveFilters());
+    }
+
+    function renderStreamCard(item) {
+      const org = getOrg(item.orgId);
+      const isRead = state.readIds.has(item.id);
+      const isBookmarked = state.bookmarks.has(item.id);
+      const hasNote = Boolean((state.notes[item.id] || '').trim());
+      const entitiesHtml = (item.entities || []).map((e) => `<span class="px-2 py-0.5 rounded-md bg-white text-[11px] text-muted">${escapeHtml(e)}</span>`).join('');
+
+      return `
+        <article class="rounded-xl p-4 sm:p-5 transition-all duration-200 shadow-soft-card hover:shadow-soft-hover space-y-3 ${isRead ? 'bg-subtle/45 opacity-80 hover:opacity-100' : 'bg-surface'}">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-faint font-medium">${escapeHtml(item.date)} ${escapeHtml(item.timeSlot)}</span>
+              <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md font-semibold ${org.badgeClass}"><span class="w-1.5 h-1.5 rounded-full ${org.dotClass}"></span>${escapeHtml(org.name)}</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-md font-medium ${getActionBadgeClass(item.actionType)}">${escapeHtml(getActionLabel(item.actionType))}</span>
+              <span class="text-muted">${escapeHtml(item.sourceName)}</span>
+            </div>
+            <div class="flex items-center gap-2 tabular-nums text-[11px] text-muted">
+              <span>${escapeHtml(item.formatMeta)}</span>
+              ${hasNote ? '<span class="px-1.5 py-0.5 rounded bg-tumbleweedSoft text-cornflower font-medium">有批注</span>' : ''}
+              ${isRead ? '<span class="text-faint">· 已读</span>' : '<span class="text-cinnamon font-semibold">· 未读</span>'}
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <h2 onclick="openDetailDrawer('${item.id}')" class="text-sm sm:text-base font-bold text-ink leading-snug hover:text-cerulean cursor-pointer">${escapeHtml(item.title)}</h2>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed line-clamp-2">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 bg-subtle/75 px-3 py-2 rounded-lg">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-ceruleanSoft/85 text-ink text-[11px] font-semibold">信号：${escapeHtml(item.signalTag)}</span>
+              ${entitiesHtml}
+            </div>
+            <div class="flex items-center gap-1.5 self-end md:self-auto shrink-0">
+              <button type="button" onclick="toggleRead('${item.id}')" class="h-7 px-2.5 rounded-lg bg-surface text-xs font-medium text-muted hover:text-ink hover:bg-ceruleanSoft/45">${isRead ? '标为未读' : '标记已读'}</button>
+              <button type="button" onclick="toggleBookmark('${item.id}')" class="h-7 px-2.5 rounded-lg text-xs font-medium ${isBookmarked ? 'bg-cinnamonSoft text-cinnamon font-semibold' : 'bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/45'}">${isBookmarked ? '已收藏' : '收藏'}</button>
+              <button type="button" onclick="openDetailDrawer('${item.id}')" class="h-7 px-3 rounded-lg bg-cerulean text-white text-xs font-medium hover:bg-cornflower">详情与摘录</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderStreamView(items) {
+      const listEl = document.getElementById('stream-list');
+      const emptyEl = document.getElementById('empty-state');
+      document.getElementById('matched-count-label').textContent = `命中 ${items.length} 条`;
+      if (items.length === 0) { listEl.innerHTML = ''; emptyEl.classList.remove('hidden'); return; }
+      emptyEl.classList.add('hidden');
+      listEl.innerHTML = items.map(renderStreamCard).join('');
+    }
+
+    function renderDispatchView(items) {
+      document.getElementById('matched-count-label').textContent = `命中 ${items.length} 条`;
+      const keyItems = items.filter((i) => i.isDispatchKey);
+      document.getElementById('dispatch-header-card').innerHTML = `
+        <div class="space-y-1">
+          <div class="text-xs font-semibold text-muted tabular-nums">每日简报 DISPATCH · ${escapeHtml(state.date)}</div>
+          <h2 class="text-base sm:text-lg font-bold text-ink">三大资管阵营品牌动态与核心信号汇总</h2>
+          <p class="text-xs sm:text-sm text-muted">按头部公募、国内头部私募、海外机构归类呈现，聚焦重点发声、策略活动、音视频与财经媒体报道。</p>
+        </div>
+        <div class="flex items-center gap-3 text-xs tabular-nums shrink-0">
+          <div class="px-3 py-2 rounded-lg bg-subtle"><span class="text-muted">当前筛选：</span><strong class="text-ink">${items.length} 条</strong></div>
+          <div class="px-3 py-2 rounded-lg bg-subtle"><span class="text-muted">重点信号：</span><strong class="text-ink">${keyItems.length} 条</strong></div>
+        </div>
+      `;
+      document.getElementById('dispatch-groups').innerHTML = DISPATCH_GROUPS.map((grp) => {
+        const grpItems = items.filter((item) => getOrg(item.orgId).group === grp.id);
+        const bodyHtml = grpItems.length === 0 ? '<p class="text-xs text-faint py-4">当前筛选条件下该阵营暂无条目</p>' : grpItems.map((item) => {
+          const org = getOrg(item.orgId);
+          return `
+            <div class="py-3 space-y-1.5 bg-subtle/65 px-3 rounded-lg mb-2.5 last:mb-0 hover:bg-ceruleanSoft/35">
+              <div class="flex items-center justify-between gap-2 text-[11px]">
+                <span class="font-semibold text-ink">${escapeHtml(org.name)}</span>
+                <span class="px-1.5 py-0.5 rounded ${getActionBadgeClass(item.actionType)}">${escapeHtml(getActionLabel(item.actionType))}</span>
+              </div>
+              <h4 onclick="openDetailDrawer('${item.id}')" class="text-xs sm:text-sm font-bold text-ink leading-snug hover:text-cerulean cursor-pointer">${escapeHtml(item.title)}</h4>
+              <p class="text-xs text-muted leading-relaxed line-clamp-2">${escapeHtml(item.summary)}</p>
+              <div class="flex items-center justify-between pt-1">
+                <span class="text-[11px] font-medium text-ink/80">信号：${escapeHtml(item.signalTag)}</span>
+                <button type="button" onclick="openDetailDrawer('${item.id}')" class="text-xs font-semibold text-cerulean hover:text-cornflower">查看详情 →</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+        return `
+          <div class="bg-surface rounded-xl overflow-hidden flex flex-col shadow-soft-card">
+            <div class="h-1.5 ${grp.accentBar} w-full"></div>
+            <div class="p-4 space-y-3 flex-1">
+              <div class="flex items-baseline justify-between px-3 py-2 bg-subtle/80 rounded-lg">
+                <div><h3 class="text-sm font-bold text-ink">${escapeHtml(grp.title)}</h3><p class="text-[11px] text-muted">${escapeHtml(grp.orgs)}</p></div>
+                <span class="text-xs font-semibold text-ink tabular-nums bg-surface px-2 py-0.5 rounded-md shadow-2xs">${grpItems.length}</span>
+              </div>
+              <div>${bodyHtml}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderApp() {
+      renderMastheadStats();
+      renderFilterWorkbench();
+      const filtered = getFilteredItems();
+      const s = document.getElementById('view-stream');
+      const d = document.getElementById('view-dispatch');
+      if (state.view === 'stream') { s.classList.remove('hidden'); d.classList.add('hidden'); renderStreamView(filtered); }
+      else { s.classList.add('hidden'); d.classList.remove('hidden'); renderDispatchView(filtered); }
+    }
+
+    async function selectDate(nextDate) {
+      state.date = nextDate; state.orgId = 'all';
+      if (isRemoteMode && !loadedDateCache[nextDate]) await fetchDateBatch(nextDate);
+      renderApp();
+    }
+    async function fetchDateBatch(dateStr) {
+      try {
+        const res = await fetch(`./data/${dateStr}.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return false;
+        const items = await res.json();
+        if (Array.isArray(items)) {
+          loadedDateCache[dateStr] = items;
+          DISPATCH_ITEMS = DISPATCH_ITEMS.filter((i) => i.date !== dateStr).concat(items);
+          return true;
+        }
+      } catch (e) {}
+      return false;
+    }
+    async function initDataAndRender() {
+      loadStorage();
+      try {
+        const res = await fetch(`./data/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (res.ok) {
+          const manifest = await res.json();
+          if (manifest && Array.isArray(manifest.dates) && manifest.dates.length > 0) {
+            isRemoteMode = true;
+            availableDates = manifest.dates;
+            state.date = manifest.dates[0];
+            DISPATCH_ITEMS = [];
+            const ok = await fetchDateBatch(state.date);
+            if (!ok) { isRemoteMode = false; availableDates = ['2026-12-02']; state.date = '2026-12-02'; DISPATCH_ITEMS = [...FALLBACK_ITEMS]; }
+          }
+        }
+      } catch (e) { isRemoteMode = false; }
+      renderApp();
+    }
+
+    function switchView(nextView) {
+      state.view = nextView;
+      const st = document.getElementById('tab-stream'), dt = document.getElementById('tab-dispatch');
+      const a = 'px-3 py-1 rounded-md text-xs font-medium bg-surface text-ink shadow-2xs', i = 'px-3 py-1 rounded-md text-xs font-medium text-muted hover:text-ink';
+      st.className = nextView === 'stream' ? a : i; dt.className = nextView === 'dispatch' ? a : i;
+      renderApp();
+    }
+    function selectGroup(g) { state.group = g; if (state.orgId !== 'all' && g !== 'all' && getOrg(state.orgId).group !== g) state.orgId = 'all'; renderApp(); }
+    function selectActionType(a) { state.actionType = a; renderApp(); }
+    function selectInstitution(id) { state.orgId = id; renderApp(); }
+    function handleSearchInput(v) { state.search = v; document.getElementById('clear-search-btn').classList.toggle('hidden', v.trim().length === 0); renderApp(); }
+    function clearSearch() { const i = document.getElementById('search-input'); i.value = ''; handleSearchInput(''); i.focus(); }
+    function toggleFilterFlag(f) { state[f] = !state[f]; renderApp(); }
+    function resetAllFilters() { state.group = 'all'; state.actionType = 'all'; state.orgId = 'all'; state.search = ''; state.onlyUnread = false; state.onlyBookmarked = false; const i = document.getElementById('search-input'); if (i) i.value = ''; document.getElementById('clear-search-btn').classList.add('hidden'); renderApp(); }
+    function toggleRead(id) { state.readIds.has(id) ? state.readIds.delete(id) : state.readIds.add(id); saveStorage(); renderApp(); if (state.activeDrawerId === id) syncDrawerButtons(id); }
+    function toggleBookmark(id) { state.bookmarks.has(id) ? state.bookmarks.delete(id) : state.bookmarks.add(id); saveStorage(); renderApp(); if (state.activeDrawerId === id) syncDrawerButtons(id); }
+
+    function openDetailDrawer(itemId) {
+      const item = DISPATCH_ITEMS.find((i) => i.id === itemId);
+      if (!item) return;
+      state.readIds.add(itemId); saveStorage(); state.activeDrawerId = itemId;
+      const org = getOrg(item.orgId);
+      document.getElementById('drawer-badges').innerHTML = `
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-xs font-semibold ${org.badgeClass}"><span class="w-1.5 h-1.5 rounded-full ${org.dotClass}"></span>${escapeHtml(org.name)} · ${escapeHtml(org.groupLabel)}</span>
+        <span class="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-medium ${getActionBadgeClass(item.actionType)}">${escapeHtml(getActionLabel(item.actionType))}</span>
+        <span class="px-2 py-0.5 rounded-md text-xs font-medium bg-white text-ink">信号：${escapeHtml(item.signalTag)}</span>
+      `;
+      document.getElementById('drawer-title').textContent = item.title;
+      document.getElementById('drawer-meta').innerHTML = `<span>批次时间：${escapeHtml(item.date)} ${escapeHtml(item.timeSlot)}</span><span>信源：${escapeHtml(item.sourceName)}</span><span>载体：${escapeHtml(item.formatMeta)}</span>`;
+      document.getElementById('drawer-context').textContent = item.context;
+      document.getElementById('drawer-key-points').innerHTML = (item.keyPoints || []).map((pt, idx) => `<li class="flex items-start gap-2.5 bg-subtle/75 rounded-xl p-3"><span class="w-5 h-5 rounded-md bg-cerulean text-white text-xs font-semibold flex items-center justify-center shrink-0 tabular-nums mt-0.5">${idx + 1}</span><span>${escapeHtml(pt)}</span></li>`).join('');
+      document.getElementById('drawer-excerpt-label').textContent = item.actionType === 'av' ? '音视频要点 / 节选摘录' : '原文摘录 / 观点节选';
+      document.getElementById('drawer-quote').textContent = item.quote;
+      document.getElementById('drawer-source-box').innerHTML = `<div><span class="text-faint">监测机构：</span><strong class="text-ink">${escapeHtml(org.name)}</strong></div><div><span class="text-faint">动作类型：</span><strong class="text-ink">${escapeHtml(getActionLabel(item.actionType))}</strong></div><div><span class="text-faint">关联实体：</span><strong class="text-ink">${escapeHtml((item.entities || []).join('、'))}</strong></div><div><span class="text-faint">载体规格：</span><strong class="text-ink">${escapeHtml(item.formatMeta)}</strong></div>`;
+      document.getElementById('drawer-note-input').value = state.notes[itemId] || '';
+      document.getElementById('drawer-note-status').textContent = state.notes[itemId] ? '已保存批注' : '本地存储';
+      document.getElementById('drawer-read-btn').onclick = () => toggleRead(itemId);
+      document.getElementById('drawer-bookmark-btn').onclick = () => toggleBookmark(itemId);
+      document.getElementById('drawer-source-link').href = item.sourceUrl;
+      syncDrawerButtons(itemId);
+      const b = document.getElementById('detail-drawer-backdrop');
+      b.classList.remove('hidden'); b.classList.add('flex'); document.body.style.overflow = 'hidden';
+      renderApp();
+    }
+    function syncDrawerButtons(id) {
+      const r = state.readIds.has(id), b = state.bookmarks.has(id);
+      document.getElementById('drawer-read-btn').textContent = r ? '已读（点此标未读）' : '标记已读';
+      const btn = document.getElementById('drawer-bookmark-btn');
+      btn.textContent = b ? '已收藏（点此取消）' : '收藏条目';
+      btn.className = b ? 'px-3 py-1.5 rounded-lg bg-cinnamonSoft text-xs font-semibold text-cinnamon' : 'px-3 py-1.5 rounded-lg bg-subtle text-xs font-medium text-ink hover:bg-ceruleanSoft/60';
+    }
+    function handleNoteInput(v) {
+      if (!state.activeDrawerId) return;
+      if (v.trim()) { state.notes[state.activeDrawerId] = v; document.getElementById('drawer-note-status').textContent = '已自动保存'; }
+      else { delete state.notes[state.activeDrawerId]; document.getElementById('drawer-note-status').textContent = '已清空'; }
+      saveStorage(); renderApp();
+    }
+    function closeDetailDrawer() {
+      const b = document.getElementById('detail-drawer-backdrop');
+      b.classList.add('hidden'); b.classList.remove('flex'); document.body.style.overflow = ''; state.activeDrawerId = null;
+    }
+    function handleBackdropClick(e) { if (e.target && e.target.id === 'detail-drawer-backdrop') closeDetailDrawer(); }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && state.activeDrawerId) closeDetailDrawer(); });
+    function escapeHtml(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+
+    initDataAndRender();
+  </script>
+</body>
+</html>
