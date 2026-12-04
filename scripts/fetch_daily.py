@@ -22,7 +22,7 @@ NOW_CN = datetime.datetime.now(CN_TZ)
 TODAY_STR = NOW_CN.strftime("%Y-%m-%d")
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
-MAX_KEEP_DAYS = 30
+MAX_KEEP_DAYS = 365
 MAX_ITEMS_PER_ORG = 3
 
 INSTITUTIONS = [
