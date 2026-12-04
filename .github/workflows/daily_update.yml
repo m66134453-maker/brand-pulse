@@ -2,28 +2,42 @@ name: Daily Brand Pulse Update
 
 on:
   schedule:
-    # 每天北京时间 07:30 自动运行（对应 UTC 23:30）
-    - cron: '30 23 * * *'
-  # 支持在 GitHub Actions 页面手动点击按钮立即运行测试
+    # 每天北京时间 07:17 自动运行（UTC 23:17，错开整点/半点高峰更稳定）
+    - cron: '17 23 * * *'
+  # 支持在 GitHub Actions 页面手动点击按钮立即抓取并发布
   workflow_dispatch:
+  # 手动修改网页代码提交到 main 时自动重新发布
+  push:
+    branches: [ main ]
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
-  update-brand-data:
+  update-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
+        if: github.event_name != 'push'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Run daily brand tracker script
+        if: github.event_name != 'push'
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
@@ -32,6 +46,7 @@ jobs:
           python scripts/fetch_daily.py
 
       - name: Commit and push updated data
+        if: github.event_name != 'push'
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -42,3 +57,15 @@ jobs:
             git commit -m "chore: daily brand pulse update $(date -u +'%Y-%m-%d')"
             git push
           fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
