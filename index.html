@@ -130,7 +130,6 @@
 
     <div class="flex flex-wrap items-center justify-between gap-2.5 px-1">
       <div class="flex items-center gap-2 text-xs">
-        <span class="inline-flex items-center h-8 tabular-nums font-semibold text-ink bg-ceruleanSoft/80 px-3 rounded-lg" id="matched-count-label">命中 0 条</span>
         <button id="reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center h-8 px-3 rounded-lg bg-cinnamonSoft/80 text-xs text-cinnamon font-semibold hover:bg-cinnamonSoft">清空筛选</button>
       </div>
       <div class="flex items-center gap-2" role="group">
@@ -145,6 +144,7 @@
 
     <section id="view-stream" class="space-y-3">
       <div id="stream-list" class="space-y-3"></div>
+      <div id="stream-scroll-sentinel" class="py-3 text-center"></div>
       <div id="empty-state" class="hidden bg-surface rounded-xl p-10 text-center space-y-2.5 shadow-soft-card">
         <p class="text-sm font-semibold text-ink">当前筛选条件下暂无品牌动作记录</p>
         <p class="text-xs text-muted max-w-md mx-auto">可尝试切换批次日期、放宽阵营/动作类型限制或清空关键词检索。</p>
@@ -288,6 +288,10 @@
     let availableDates = ['2026-12-02'];
     let loadedDateCache = {};
     let isRemoteMode = false;
+    const MAX_STREAM_ROLL_DAYS = 30;
+    let streamLoadedDates = ['2026-12-02'];
+    let isLoadingMoreDates = false;
+    let streamObserver = null;
 
     const STORAGE_KEYS = { BOOKMARKS: 'brand_pulse_bookmarks_v1', READ: 'brand_pulse_read_v1', NOTES: 'brand_pulse_notes_v1' };
     const state = { date: '2026-12-02', view: 'stream', group: 'all', actionType: 'all', orgId: 'all', search: '', onlyUnread: false, onlyBookmarked: false, bookmarks: new Set(), readIds: new Set(), notes: {}, activeDrawerId: null };
@@ -321,9 +325,28 @@
       return 'bg-subtle text-muted';
     }
     function getDateItems() { return DISPATCH_ITEMS.filter((i) => i.date === state.date); }
-    function getFilteredItems() {
+    function getStreamSourceItems() {
+      const dateSet = new Set(streamLoadedDates);
+      const merged = DISPATCH_ITEMS.filter((i) => dateSet.has(i.date));
+      // 按日期与时间倒序排列
+      merged.sort((a, b) => {
+        const ka = `${a.date} ${a.timeSlot || '00:00'}`;
+        const kb = `${b.date} ${b.timeSlot || '00:00'}`;
+        return kb.localeCompare(ka);
+      });
+      // 跨天连续滚动时按“机构 + 标准化标题”去重，避免相邻两天重复出现同一条资讯
+      const seen = new Set();
+      return merged.filter((item) => {
+        const normTitle = String(item.title || '').toLowerCase().replace(/[^a-z0-9一-鿿]+/g, '').slice(0, 32);
+        const key = `${item.orgId}:${normTitle || item.id}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+    function applyCommonFilters(list) {
       const q = state.search.trim().toLowerCase();
-      return getDateItems().filter((item) => {
+      return list.filter((item) => {
         const org = getOrg(item.orgId);
         if (state.group !== 'all' && org.group !== state.group) return false;
         if (state.actionType !== 'all' && item.actionType !== state.actionType) return false;
@@ -336,6 +359,16 @@
         }
         return true;
       });
+    }
+    function getFilteredItems() {
+      return applyCommonFilters(state.view === 'stream' ? getStreamSourceItems() : getDateItems());
+    }
+    function getNextRollDate() {
+      const startIdx = availableDates.indexOf(state.date);
+      if (startIdx < 0) return null;
+      const nextIdx = startIdx + streamLoadedDates.length;
+      if (streamLoadedDates.length >= MAX_STREAM_ROLL_DAYS || nextIdx >= availableDates.length) return null;
+      return availableDates[nextIdx];
     }
     function hasActiveFilters() {
       return state.group !== 'all' || state.actionType !== 'all' || state.orgId !== 'all' || state.search.trim() !== '' || state.onlyUnread || state.onlyBookmarked;
@@ -351,10 +384,15 @@
       document.getElementById('batch-stamp').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>${escapeHtml(state.date)} 每日批次`;
       const activeDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 bg-surface text-ink shadow-2xs';
       const inactiveDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 text-muted hover:text-ink';
-      document.getElementById('date-switcher').innerHTML = availableDates.slice(0, 4).map((d, idx) => {
+      const recent3 = availableDates.slice(0, 3);
+      const quickBtns = recent3.map((d, idx) => {
         const shortLabel = d.length >= 10 ? d.slice(5) : d;
         return `<button type="button" onclick="selectDate('${escapeHtml(d)}')" class="${state.date === d ? activeDateCls : inactiveDateCls}">${escapeHtml(shortLabel + (idx === 0 ? ' 最新' : ''))}</button>`;
       }).join('');
+      const isArchiveDateSelected = !recent3.includes(state.date);
+      const archiveOptions = `<option value="" ${!isArchiveDateSelected ? 'selected' : ''}>历史归档（${availableDates.length}天）</option>` + availableDates.map((d, idx) => `<option value="${escapeHtml(d)}" ${isArchiveDateSelected && state.date === d ? 'selected' : ''}>${escapeHtml(d)}${idx === 0 ? ' · 最新' : ''}</option>`).join('');
+      const archiveSelect = `<select aria-label="历史归档日期选择" onchange="if(this.value) selectDate(this.value)" class="ml-1 pl-2 pr-1.5 py-1 rounded-md text-xs font-medium bg-surface/90 text-ink focus:outline-none focus:ring-2 focus:ring-cerulean/35 cursor-pointer ${isArchiveDateSelected ? 'ring-1 ring-cerulean/40 font-semibold' : 'text-muted hover:text-ink'}">${archiveOptions}</select>`;
+      document.getElementById('date-switcher').innerHTML = quickBtns + archiveSelect;
 
       document.getElementById('metrics-strip').innerHTML = `
         <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-muted">
@@ -442,14 +480,36 @@
     function renderStreamView(items) {
       const listEl = document.getElementById('stream-list');
       const emptyEl = document.getElementById('empty-state');
-      document.getElementById('matched-count-label').textContent = `命中 ${items.length} 条`;
-      if (items.length === 0) { listEl.innerHTML = ''; emptyEl.classList.remove('hidden'); return; }
-      emptyEl.classList.add('hidden');
-      listEl.innerHTML = items.map(renderStreamCard).join('');
+      const sentinelEl = document.getElementById('stream-scroll-sentinel');
+      if (items.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+      } else {
+        emptyEl.classList.add('hidden');
+        let lastRenderedDate = '';
+        listEl.innerHTML = items.map((item) => {
+          let divider = '';
+          if (streamLoadedDates.length > 1 && item.date !== lastRenderedDate) {
+            lastRenderedDate = item.date;
+            divider = `<div class="flex items-center gap-3 pt-2 pb-1"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-ceruleanSoft/65 text-xs font-semibold text-cornflower tabular-nums"><span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>${escapeHtml(item.date)} 批次</span><span class="flex-1 h-px bg-subtle"></span></div>`;
+          }
+          return divider + renderStreamCard(item);
+        }).join('');
+      }
+
+      const nextDate = getNextRollDate();
+      if (isLoadingMoreDates) {
+        sentinelEl.innerHTML = '<span class="inline-flex items-center gap-2 text-xs text-muted px-3 py-1.5 rounded-lg bg-subtle">正在加载更早日期动态...</span>';
+      } else if (nextDate) {
+        sentinelEl.innerHTML = `<button type="button" onclick="loadNextStreamDate()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-subtle hover:bg-ceruleanSoft/60 text-xs font-medium text-muted hover:text-ink transition-colors">向下滚动或点击加载 ${escapeHtml(nextDate)}（已展开 ${streamLoadedDates.length} / ${Math.min(availableDates.length, MAX_STREAM_ROLL_DAYS)} 天）</button>`;
+      } else if (streamLoadedDates.length > 1) {
+        sentinelEl.innerHTML = `<span class="text-xs text-faint">已展示最近 ${streamLoadedDates.length} 天全部动态</span>`;
+      } else {
+        sentinelEl.innerHTML = '';
+      }
     }
 
     function renderDispatchView(items) {
-      document.getElementById('matched-count-label').textContent = `命中 ${items.length} 条`;
       const keyItems = items.filter((i) => i.isDispatchKey);
       document.getElementById('dispatch-header-card').innerHTML = `
         <div class="space-y-1">
@@ -508,8 +568,35 @@
 
     async function selectDate(nextDate) {
       state.date = nextDate; state.orgId = 'all';
+      streamLoadedDates = [nextDate];
       if (isRemoteMode && !loadedDateCache[nextDate]) await fetchDateBatch(nextDate);
       renderApp();
+    }
+    async function loadNextStreamDate() {
+      if (isLoadingMoreDates || state.view !== 'stream') return;
+      const nextDate = getNextRollDate();
+      if (!nextDate) return;
+      isLoadingMoreDates = true;
+      renderApp();
+      if (isRemoteMode && !loadedDateCache[nextDate]) {
+        await fetchDateBatch(nextDate);
+      }
+      if (!streamLoadedDates.includes(nextDate)) {
+        streamLoadedDates.push(nextDate);
+      }
+      isLoadingMoreDates = false;
+      renderApp();
+    }
+    function setupStreamInfiniteScroll() {
+      const sentinel = document.getElementById('stream-scroll-sentinel');
+      if (!sentinel || typeof IntersectionObserver === 'undefined') return;
+      if (streamObserver) streamObserver.disconnect();
+      streamObserver = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting) && state.view === 'stream') {
+          loadNextStreamDate();
+        }
+      }, { rootMargin: '280px 0px' });
+      streamObserver.observe(sentinel);
     }
     async function fetchDateBatch(dateStr) {
       try {
@@ -534,10 +621,16 @@
             isRemoteMode = true;
             availableDates = manifest.dates;
             state.date = manifest.dates[0];
+            streamLoadedDates = [state.date];
             DISPATCH_ITEMS = [];
             const ok = await fetchDateBatch(state.date);
-            if (!ok) { isRemoteMode = false; availableDates = ['2026-12-02']; state.date = '2026-12-02'; DISPATCH_ITEMS = [...FALLBACK_ITEMS]; }
+            if (!ok) { isRemoteMode = false; availableDates = ['2026-12-02']; state.date = '2026-12-02'; streamLoadedDates = ['2026-12-02']; DISPATCH_ITEMS = [...FALLBACK_ITEMS]; }
           }
+        }
+      } catch (e) { isRemoteMode = false; }
+      renderApp();
+      setupStreamInfiniteScroll();
+    }
         }
       } catch (e) { isRemoteMode = false; }
       renderApp();
