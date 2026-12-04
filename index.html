@@ -72,7 +72,7 @@
 </head>
 <body class="min-h-screen flex flex-col bg-white">
   <div class="w-full bg-gradient-to-r from-cornflower via-cerulean to-cinnamon/85 text-white shadow-soft-float">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
       <div class="flex items-center gap-2 font-medium tracking-wide">
         <span class="w-2 h-2 rounded-full bg-tumbleweed inline-block"></span>
         <span>每日资管品牌与内容监测台 · 公募 / 私募 / 海外机构</span>
@@ -83,64 +83,79 @@
 
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur shadow-soft-float">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 space-y-2.5">
-      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-2.5">
-          <div class="flex items-center gap-2">
-            <span class="w-6 h-6 rounded-md bg-cerulean text-white inline-flex items-center justify-center shadow-2xs">
-              <span class="w-2 h-2 rounded-xs bg-cinnamon inline-block"></span>
-            </span>
-            <h1 class="text-base sm:text-lg font-bold tracking-tight text-ink">资管品牌雷达 · Brand Pulse</h1>
-          </div>
-          <span id="batch-stamp" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-xs font-medium bg-ceruleanSoft/80 text-cornflower shadow-2xs tabular-nums">
+      <!-- 第一层：品牌标题（左） + 视图切换与搜索框（右），严格单行对齐不折行 -->
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="flex items-center gap-2.5 shrink-0">
+          <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-cerulean to-cornflower text-white inline-flex items-center justify-center shadow-2xs shrink-0">
+            <span class="w-2 h-2 rounded-xs bg-cinnamon inline-block"></span>
+          </span>
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-ink whitespace-nowrap">资管品牌雷达 · Brand Pulse</h1>
+          <span id="batch-stamp" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-ceruleanSoft/75 text-cornflower tabular-nums whitespace-nowrap">
             <span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>
             加载中...
           </span>
-          <div id="date-switcher" class="inline-flex items-center rounded-lg bg-subtle p-0.5 text-xs tabular-nums" role="group" aria-label="切换批次日期"></div>
         </div>
 
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-          <div class="inline-flex rounded-lg bg-subtle p-0.5 self-start sm:self-auto" role="tablist">
-            <button id="tab-stream" type="button" role="tab" aria-selected="true" onclick="switchView('stream')" class="px-3 py-1 rounded-md text-xs font-medium transition-all duration-200 bg-surface text-ink shadow-2xs">情报流 Stream</button>
-            <button id="tab-dispatch" type="button" role="tab" aria-selected="false" onclick="switchView('dispatch')" class="px-3 py-1 rounded-md text-xs font-medium transition-all duration-200 text-muted hover:text-ink">每日简报 Dispatch</button>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
+          <div class="inline-flex rounded-lg bg-subtle p-1 self-start sm:self-auto shrink-0" role="tablist">
+            <button id="tab-stream" type="button" role="tab" aria-selected="true" onclick="switchView('stream')" class="px-3 py-1 rounded-md text-xs font-semibold transition-all duration-200 bg-surface text-ink shadow-2xs whitespace-nowrap">情报流 Stream</button>
+            <button id="tab-dispatch" type="button" role="tab" aria-selected="false" onclick="switchView('dispatch')" class="px-3 py-1 rounded-md text-xs font-medium transition-all duration-200 text-muted hover:text-ink whitespace-nowrap">每日简报 Dispatch</button>
           </div>
-          <div class="relative flex-1 sm:w-64">
+          <div class="relative flex-1 sm:w-72">
             <svg class="w-3.5 h-3.5 text-faint absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" /></svg>
-            <input id="search-input" type="text" placeholder="检索机构、人物、议题或信号..." oninput="handleSearchInput(this.value)" class="w-full pl-8 pr-7 py-1.5 rounded-lg bg-subtle text-xs sm:text-sm text-ink placeholder:text-faint focus:bg-white focus:outline-none focus:ring-2 focus:ring-cerulean/35 transition-all duration-200" />
+            <input id="search-input" type="text" placeholder="搜索机构、人物或议题..." oninput="handleSearchInput(this.value)" class="w-full pl-8 pr-7 py-1.5 rounded-lg bg-subtle text-xs sm:text-sm text-ink placeholder:text-faint focus:bg-white focus:outline-none focus:ring-2 focus:ring-cerulean/35 transition-all duration-200" />
             <button id="clear-search-btn" type="button" title="清空搜索" onclick="clearSearch()" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-faint hover:text-ink p-0.5 rounded transition-colors duration-150">
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
             </button>
           </div>
         </div>
       </div>
-      <div id="metrics-strip" class="flex flex-wrap items-center justify-between gap-2 pt-2.5 bg-tumbleweedSoft/45 px-3 py-1.5 rounded-lg text-xs tabular-nums"></div>
+
+      <!-- 第二层：批次日期切换 & 历史归档（左） + 精炼统计条（右），统一整合为整齐指挥条 -->
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5 bg-subtle/70 px-3 py-2 rounded-xl text-xs tabular-nums">
+        <div id="date-switcher" class="flex flex-wrap items-center gap-1.5" role="group" aria-label="切换批次日期"></div>
+        <div id="metrics-strip" class="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-muted"></div>
+      </div>
     </div>
   </header>
 
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 space-y-4">
-    <section class="bg-surface rounded-xl p-4 sm:p-5 space-y-3 shadow-soft-card transition-all duration-200">
-      <div class="flex flex-wrap items-center gap-2" id="group-tabs"></div>
-      <div class="flex flex-wrap items-center gap-2" id="action-tabs"></div>
-      <div class="w-full min-w-0">
-        <div class="block sm:hidden">
-          <select id="mobile-org-select" onchange="selectInstitution(this.value)" class="w-full h-9 px-3 rounded-lg bg-subtle text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-cerulean/35"></select>
+    <!-- 筛选工作台：带清晰行标签引导 + 底栏快捷状态过滤 -->
+    <section class="bg-surface rounded-2xl p-4 sm:p-5 space-y-3 shadow-soft-card transition-all duration-200">
+      <div class="flex items-start gap-3">
+        <span class="text-[11px] font-semibold text-faint uppercase tracking-wider w-9 pt-2 shrink-0">阵营</span>
+        <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-0" id="group-tabs"></div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-[11px] font-semibold text-faint uppercase tracking-wider w-9 pt-2 shrink-0">动作</span>
+        <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-0" id="action-tabs"></div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-[11px] font-semibold text-faint uppercase tracking-wider w-9 pt-2 shrink-0">机构</span>
+        <div class="flex-1 min-w-0">
+          <div class="block sm:hidden">
+            <select id="mobile-org-select" onchange="selectInstitution(this.value)" class="w-full h-9 px-3 rounded-lg bg-subtle text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-cerulean/35"></select>
+          </div>
+          <div class="hidden sm:flex flex-wrap items-center gap-1.5" id="org-pills"></div>
         </div>
-        <div class="hidden sm:flex flex-wrap items-center gap-2" id="org-pills"></div>
+      </div>
+
+      <!-- 工作台底部状态条：未读/收藏快捷过滤与清空筛选统一收口 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 mt-1 bg-subtle/45 -mx-4 sm:-mx-5 -mb-4 sm:-mb-5 px-4 sm:px-5 py-2.5 rounded-b-2xl">
+        <div class="flex items-center gap-2 text-xs text-faint">
+          <span>点击任意卡片标题或「详情与摘录」打开右侧情报抽屉</span>
+          <button id="reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center h-7 px-2.5 rounded-lg bg-cinnamonSoft/85 text-xs text-cinnamon font-semibold hover:bg-cinnamonSoft transition-colors">清空筛选</button>
+        </div>
+        <div class="flex items-center gap-2" role="group">
+          <button id="only-unread-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyUnread')" class="inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink shadow-2xs transition-all duration-150">
+            <span id="only-unread-dot" class="w-1.5 h-1.5 rounded-full bg-cerulean/60"></span><span>仅看未读</span>
+          </button>
+          <button id="only-bookmarked-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyBookmarked')" class="inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink shadow-2xs transition-all duration-150">
+            <span id="only-bookmarked-dot" class="w-1.5 h-1.5 rounded-full bg-cinnamon/70"></span><span>仅看收藏</span>
+          </button>
+        </div>
       </div>
     </section>
-
-    <div class="flex flex-wrap items-center justify-between gap-2.5 px-1">
-      <div class="flex items-center gap-2 text-xs">
-        <button id="reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center h-8 px-3 rounded-lg bg-cinnamonSoft/80 text-xs text-cinnamon font-semibold hover:bg-cinnamonSoft">清空筛选</button>
-      </div>
-      <div class="flex items-center gap-2" role="group">
-        <button id="only-unread-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyUnread')" class="inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink transition-all duration-150">
-          <span id="only-unread-dot" class="w-1.5 h-1.5 rounded-full bg-cerulean/60"></span><span>仅看未读</span>
-        </button>
-        <button id="only-bookmarked-btn" type="button" aria-pressed="false" onclick="toggleFilterFlag('onlyBookmarked')" class="inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink transition-all duration-150">
-          <span id="only-bookmarked-dot" class="w-1.5 h-1.5 rounded-full bg-cinnamon/70"></span><span>仅看收藏</span>
-        </button>
-      </div>
-    </div>
 
     <section id="view-stream" class="space-y-3">
       <div id="stream-list" class="space-y-3"></div>
@@ -381,9 +396,9 @@
       const overseasCount = dateItems.filter((i) => getOrg(i.orgId).group === 'overseas').length;
       const avEventCount = dateItems.filter((i) => i.actionType === 'av' || i.actionType === 'event').length;
 
-      document.getElementById('batch-stamp').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>${escapeHtml(state.date)} 每日批次`;
-      const activeDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 bg-surface text-ink shadow-2xs';
-      const inactiveDateCls = 'px-2.5 py-1 rounded-md font-medium transition-all duration-200 text-muted hover:text-ink';
+      document.getElementById('batch-stamp').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>${escapeHtml(state.date)} 批次`;
+      const activeDateCls = 'px-2.5 py-1 rounded-lg font-semibold transition-all duration-150 bg-cerulean text-white shadow-2xs';
+      const inactiveDateCls = 'px-2.5 py-1 rounded-lg font-medium transition-all duration-150 bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/45';
       const recent3 = availableDates.slice(0, 3);
       const quickBtns = recent3.map((d, idx) => {
         const shortLabel = d.length >= 10 ? d.slice(5) : d;
@@ -391,23 +406,25 @@
       }).join('');
       const isArchiveDateSelected = !recent3.includes(state.date);
       const archiveOptions = `<option value="" ${!isArchiveDateSelected ? 'selected' : ''}>历史归档（${availableDates.length}天）</option>` + availableDates.map((d, idx) => `<option value="${escapeHtml(d)}" ${isArchiveDateSelected && state.date === d ? 'selected' : ''}>${escapeHtml(d)}${idx === 0 ? ' · 最新' : ''}</option>`).join('');
-      const archiveSelect = `<select aria-label="历史归档日期选择" onchange="if(this.value) selectDate(this.value)" class="ml-1 pl-2 pr-1.5 py-1 rounded-md text-xs font-medium bg-surface/90 text-ink focus:outline-none focus:ring-2 focus:ring-cerulean/35 cursor-pointer ${isArchiveDateSelected ? 'ring-1 ring-cerulean/40 font-semibold' : 'text-muted hover:text-ink'}">${archiveOptions}</select>`;
+      const archiveSelect = `
+        <div class="relative inline-flex items-center">
+          <select aria-label="历史归档日期选择" onchange="if(this.value) selectDate(this.value)" class="appearance-none pl-2.5 pr-7 py-1 rounded-lg text-xs font-medium transition-all duration-150 cursor-pointer focus:outline-none focus:ring-2 focus:ring-cerulean/35 ${isArchiveDateSelected ? 'bg-cerulean text-white font-semibold shadow-2xs' : 'bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/45'}">${archiveOptions}</select>
+          <svg class="w-3.5 h-3.5 pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 ${isArchiveDateSelected ? 'text-white' : 'text-faint'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+        </div>
+      `;
       document.getElementById('date-switcher').innerHTML = quickBtns + archiveSelect;
 
       document.getElementById('metrics-strip').innerHTML = `
-        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-muted">
-          <span>批次动作总数：<strong class="text-ink font-semibold">${dateItems.length}</strong></span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cerulean"></span>公募 <strong class="text-ink font-medium">${publicCount}</strong></span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cinnamon"></span>私募 <strong class="text-ink font-medium">${privateCount}</strong></span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cornflower"></span>海外 <strong class="text-ink font-medium">${overseasCount}</strong></span>
-          <span>音视频/活动：<strong class="text-ink font-medium">${avEventCount}</strong></span>
-        </div>
-        <div class="text-faint">点击任意条目打开右侧情报抽屉（含摘录与批注）</div>
+        <span>本批总计 <strong class="text-ink font-semibold">${dateItems.length}</strong></span>
+        <span class="inline-flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>公募 <strong class="text-ink font-semibold">${publicCount}</strong></span>
+        <span class="inline-flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-cinnamon"></span>私募 <strong class="text-ink font-semibold">${privateCount}</strong></span>
+        <span class="inline-flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-cornflower"></span>海外 <strong class="text-ink font-semibold">${overseasCount}</strong></span>
+        <span>音视频/活动 <strong class="text-ink font-semibold">${avEventCount}</strong></span>
       `;
     }
 
     function renderFilterWorkbench() {
-      const base = 'inline-flex items-center justify-center gap-1.5 h-8 px-3 rounded-lg text-xs font-medium leading-none whitespace-nowrap align-middle shrink-0';
+      const base = 'inline-flex items-center justify-center gap-1.5 h-7 px-2.5 rounded-lg text-xs font-medium leading-none whitespace-nowrap align-middle shrink-0';
       const activeCls = `${base} bg-cerulean text-white shadow-2xs transition-all duration-150`;
       const inactiveCls = `${base} bg-subtle text-muted hover:bg-ceruleanSoft/55 hover:text-ink transition-all duration-150`;
 
@@ -424,13 +441,13 @@
       const unreadBtn = document.getElementById('only-unread-btn');
       const unreadDot = document.getElementById('only-unread-dot');
       unreadBtn.setAttribute('aria-pressed', String(state.onlyUnread));
-      unreadBtn.className = state.onlyUnread ? 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-cerulean text-white text-xs font-medium shadow-2xs' : 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink';
+      unreadBtn.className = state.onlyUnread ? 'inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-cerulean text-white text-xs font-medium shadow-2xs transition-all duration-150' : 'inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface text-xs font-medium text-muted hover:bg-ceruleanSoft/55 hover:text-ink shadow-2xs transition-all duration-150';
       unreadDot.className = state.onlyUnread ? 'w-1.5 h-1.5 rounded-full bg-papaya' : 'w-1.5 h-1.5 rounded-full bg-cerulean/60';
 
       const bmBtn = document.getElementById('only-bookmarked-btn');
       const bmDot = document.getElementById('only-bookmarked-dot');
       bmBtn.setAttribute('aria-pressed', String(state.onlyBookmarked));
-      bmBtn.className = state.onlyBookmarked ? 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-cinnamon text-white text-xs font-medium shadow-2xs' : 'inline-flex items-center gap-1.5 h-8 px-3 rounded-lg bg-subtle text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink';
+      bmBtn.className = state.onlyBookmarked ? 'inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-cinnamon text-white text-xs font-medium shadow-2xs transition-all duration-150' : 'inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface text-xs font-medium text-muted hover:bg-cinnamonSoft/70 hover:text-ink shadow-2xs transition-all duration-150';
       bmDot.className = state.onlyBookmarked ? 'w-1.5 h-1.5 rounded-full bg-papaya' : 'w-1.5 h-1.5 rounded-full bg-cinnamon/70';
 
       document.getElementById('reset-filters-btn').classList.toggle('hidden', !hasActiveFilters());
@@ -441,10 +458,11 @@
       const isRead = state.readIds.has(item.id);
       const isBookmarked = state.bookmarks.has(item.id);
       const hasNote = Boolean((state.notes[item.id] || '').trim());
-      const entitiesHtml = (item.entities || []).map((e) => `<span class="px-2 py-0.5 rounded-md bg-white text-[11px] text-muted">${escapeHtml(e)}</span>`).join('');
+      const entitiesHtml = (item.entities || []).map((e) => `<span class="px-2 py-0.5 rounded-md bg-white/90 text-[11px] text-muted">${escapeHtml(e)}</span>`).join('');
 
       return `
-        <article class="rounded-xl p-4 sm:p-5 transition-all duration-200 shadow-soft-card hover:shadow-soft-hover space-y-3 ${isRead ? 'bg-subtle/45 opacity-80 hover:opacity-100' : 'bg-surface'}">
+        <article class="relative overflow-hidden rounded-2xl p-4 sm:p-5 transition-all duration-200 shadow-soft-card hover:shadow-soft-hover space-y-3 ${isRead ? 'bg-subtle/40 opacity-80 hover:opacity-100' : 'bg-surface'}">
+          ${isRead ? '' : '<span class="absolute left-0 top-4 bottom-4 w-1 rounded-r-full bg-cerulean/75"></span>'}
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
             <div class="flex flex-wrap items-center gap-2">
               <span class="tabular-nums text-faint font-medium">${escapeHtml(item.date)} ${escapeHtml(item.timeSlot)}</span>
@@ -455,22 +473,22 @@
             <div class="flex items-center gap-2 tabular-nums text-[11px] text-muted">
               <span>${escapeHtml(item.formatMeta)}</span>
               ${hasNote ? '<span class="px-1.5 py-0.5 rounded bg-tumbleweedSoft text-cornflower font-medium">有批注</span>' : ''}
-              ${isRead ? '<span class="text-faint">· 已读</span>' : '<span class="text-cinnamon font-semibold">· 未读</span>'}
+              ${isRead ? '<span class="text-faint">已读</span>' : '<span class="inline-flex items-center gap-1 text-cerulean font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-cerulean"></span>未读</span>'}
             </div>
           </div>
           <div class="space-y-1.5">
-            <h2 onclick="openDetailDrawer('${item.id}')" class="text-sm sm:text-base font-bold text-ink leading-snug hover:text-cerulean cursor-pointer">${escapeHtml(item.title)}</h2>
+            <h2 onclick="openDetailDrawer('${item.id}')" class="text-sm sm:text-base font-bold text-ink leading-snug hover:text-cerulean cursor-pointer transition-colors">${escapeHtml(item.title)}</h2>
             <p class="text-xs sm:text-sm text-muted leading-relaxed line-clamp-2">${escapeHtml(item.summary)}</p>
           </div>
-          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 bg-subtle/75 px-3 py-2 rounded-lg">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 bg-subtle/65 px-3 py-2 rounded-xl">
             <div class="flex flex-wrap items-center gap-1.5">
               <span class="px-2 py-0.5 rounded-md bg-ceruleanSoft/85 text-ink text-[11px] font-semibold">信号：${escapeHtml(item.signalTag)}</span>
               ${entitiesHtml}
             </div>
             <div class="flex items-center gap-1.5 self-end md:self-auto shrink-0">
-              <button type="button" onclick="toggleRead('${item.id}')" class="h-7 px-2.5 rounded-lg bg-surface text-xs font-medium text-muted hover:text-ink hover:bg-ceruleanSoft/45">${isRead ? '标为未读' : '标记已读'}</button>
-              <button type="button" onclick="toggleBookmark('${item.id}')" class="h-7 px-2.5 rounded-lg text-xs font-medium ${isBookmarked ? 'bg-cinnamonSoft text-cinnamon font-semibold' : 'bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/45'}">${isBookmarked ? '已收藏' : '收藏'}</button>
-              <button type="button" onclick="openDetailDrawer('${item.id}')" class="h-7 px-3 rounded-lg bg-cerulean text-white text-xs font-medium hover:bg-cornflower">详情与摘录</button>
+              <button type="button" onclick="toggleRead('${item.id}')" class="h-7 px-2.5 rounded-lg bg-surface text-xs font-medium text-muted hover:text-ink hover:bg-ceruleanSoft/45 transition-colors">${isRead ? '标为未读' : '标记已读'}</button>
+              <button type="button" onclick="toggleBookmark('${item.id}')" class="h-7 px-2.5 rounded-lg text-xs font-medium transition-colors ${isBookmarked ? 'bg-cinnamonSoft text-cinnamon font-semibold' : 'bg-surface text-muted hover:text-ink hover:bg-ceruleanSoft/45'}">${isBookmarked ? '已收藏' : '收藏'}</button>
+              <button type="button" onclick="openDetailDrawer('${item.id}')" class="h-7 px-3 rounded-lg bg-cerulean text-white text-xs font-medium hover:bg-cornflower shadow-2xs transition-colors">详情与摘录</button>
             </div>
           </div>
         </article>
