@@ -1,1010 +1,1015 @@
-{
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21 10:11:31",
-  "count": 59,
-  "items": [
-    {
-      "id": "4c9c8dc9c484",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:34",
-      "institution": "嘉实基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "新浪财经",
-      "title": "A50ETF嘉实（562890）开盘涨0.00%，重仓股贵州茅台涨0.05%，宁德时代跌0.30% - 新浪财经",
-      "summary": "A50ETF嘉实（562890）开盘涨0.00%，重仓股贵州茅台涨0.05%，宁德时代跌0.30% 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWl0TThKVG8wR2JuVVVpeUxxTVJsd1lVWXFNTjR4Q09SaHNGSkxpODZxR1N1QU1HVkJNREZwS2p2NV9Sck9RRkZBZXBrVWVIV3NYX2tCZkh6WGRpMFdIMDlvN1YtekM4MzR4ZDJJSUc0c1pBV25jc20zOGhNcTdNeTlhZy1NdTMzeURmSXQ0MkVyRDFqcUV4NQ?oc=5",
-      "signal": "媒体聚焦 · 嘉实基金",
-      "tags": [
-        "嘉实基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "89bf42ccd3c5",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:34",
-      "institution": "景顺长城基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "新浪财经",
-      "title": "机器人ETF景顺（159559）开盘涨0.25%，重仓股双环传动涨0.10%，领益智造跌0.09% - 新浪财经",
-      "summary": "机器人ETF景顺（159559）开盘涨0.25%，重仓股双环传动涨0.10%，领益智造跌0.09% 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG84RjQwUW5nMlNSczVRbExnZTZZMDd2WUp3ZGM1Yl9oeGxhLWxsQ204NG9Od1pEenp2UDY1b3lrdlVzc2ExbThDeDUtTVdhR21WeXpqeFFDcUtEbE4taUdQSUpDSEU4NjJfc0J6enhiaE56SUMtWFJVcVVuUlY4S1gzandHM1lqQ0hSVzh0a3JVdHA1WDB4UQ?oc=5",
-      "signal": "媒体聚焦 · 景顺长城基金",
-      "tags": [
-        "景顺长城基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "70031ecc8a09",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:29",
-      "institution": "广发基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "证券之星",
-      "title": "广发中证A500成长ETF今日起发售 - 证券之星",
-      "summary": "广发中证A500成长ETF今日起发售 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DMlNSdVRJWDFVUFFLcTVuWFFXcVpvZ2JDSldOSUlQV1NISzB5RUJCU2xFVVlhVnVoZWdoakNscFdQbnF2RVFOWHdZUVR5TWZ0U3BCWTFxQzZ2TWJxcmRvbzhB?oc=5",
-      "signal": "媒体聚焦 · 广发基金",
-      "tags": [
-        "广发基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "5aacb54573e5",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:29",
-      "institution": "广发基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "证券之星",
-      "title": "广发创业板软件ETF开启认购 - 证券之星",
-      "summary": "广发创业板软件ETF开启认购 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GTExVaEcxcXZpMG9ibjVsVnI4OGNzUEM5MFpYYVYxajVFcW1IdEYxWjRCZkRITE9mWGJ0dmdrNW42Z2N3dURnQ0drZHNpMUF0eEwxUnJzTDNuUk82Q2VWeUp3?oc=5",
-      "signal": "媒体聚焦 · 广发基金",
-      "tags": [
-        "广发基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "98fb9ed65652",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:04",
-      "institution": "广发基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "搜狐网",
-      "title": "12月18日储能电池ETF广发（159305）份额增加500.00万份，最新份额8.99亿份，最新规模5.21亿元 - 搜狐网",
-      "summary": "12月18日储能电池ETF广发（159305）份额增加500.00万份，最新份额8.99亿份，最新规模5.21亿元 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFMzcHhQWGRzSmI4Rm9tV3pRNzEzNmRqSW9qRzFjaWJjajF3SWNrek5tZWk1c3Y1SjJhUTdaTEhZbDBfeGtfZXVoNzRDTGdOVWNielRZWjQ1VEJaY0xIMXNXdlFqR3BJV1RZUVRSNE5wM2JDcmRHcnljcFNTQUZTQzQyLVBkNmFRbTJQbA?oc=5",
-      "signal": "媒体聚焦 · 广发基金",
-      "tags": [
-        "广发基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "21c13c269fa9",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:04",
-      "institution": "嘉实基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "搜狐网",
-      "title": "12月18日A500ETF嘉实（159351）份额增加4800.00万份，最新份额83.06亿份，最新规模85.09亿元 - 搜狐网",
-      "summary": "12月18日A500ETF嘉实（159351）份额增加4800.00万份，最新份额83.06亿份，最新规模85.09亿元 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTVNBbUhpdlJ0T0NVdVYyOTRzX0dqNnZtZ1FyaVA4S1lhQjdwMGZVeE05UkhYWFd5OUJtQmVERlJnN1I2RGJNMHVwWjBZNU5nYnRUY1g5R0wyZ19KM3ZPdUYyS2lqeXdkUVNVUmF4N2J6NDY4UVVQdzVBaGtUcFdfLUJFazg3VW1CZWw1Xw?oc=5",
-      "signal": "媒体聚焦 · 嘉实基金",
-      "tags": [
-        "嘉实基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "1b9229fc6c74",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:04",
-      "institution": "富国基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "搜狐网",
-      "title": "12月18日A500ETF富国（563220）份额减少6300.00万份，最新份额74.09亿份，最新规模79.71亿元 - 搜狐网",
-      "summary": "12月18日A500ETF富国（563220）份额减少6300.00万份，最新份额74.09亿份，最新规模79.71亿元 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2hseEtHNkt3S2tqS18yWVRDb3FXUzdkOEFpLWhYS3YtZ1hCaEpDZGRsaENJUTBTUk1VZGRLZy1OQTcxSGF3UWY3NWRKSGhab08wMnpCTl9uSnFac01uZDRvZktuQ2JHdDBCYWZGX1RiLXpFSVJQc1FZV19heEVwNFFyRy1vOG84bi1lWQ?oc=5",
-      "signal": "媒体聚焦 · 富国基金",
-      "tags": [
-        "富国基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "67ff87786bde",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:01",
-      "institution": "富国基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "21财经",
-      "title": "多只细分行业ETF公告成立；月内股票型ETF净申购规模超千亿元 - 21财经",
-      "summary": "多只细分行业ETF公告成立；月内股票型ETF净申购规模超千亿元 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkdaX1lvVV96Mlc3Q0IycTdSVldBQWVjbXRBRTZhWEdxNVk3WXJKaDd0LVhaWWZERVI3aFV4bjJLeFlBUzRYUVNSQk5vY2RXa0lFLUFGRV82eEJmNkZhSV9lYzUxM2d1dFV5U2dTYlFlemx0cWx0Z1NYOHRrOVVlSmdaOGNRZ2hsT29RSw?oc=5",
-      "signal": "媒体聚焦 · 富国基金",
-      "tags": [
-        "富国基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "bb0514d38205",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:01",
-      "institution": "景顺长城基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "21财经",
-      "title": "多只细分行业ETF公告成立；月内股票型ETF净申购规模超千亿元 - 21财经",
-      "summary": "多只细分行业ETF公告成立；月内股票型ETF净申购规模超千亿元 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkdaX1lvVV96Mlc3Q0IycTdSVldBQWVjbXRBRTZhWEdxNVk3WXJKaDd0LVhaWWZERVI3aFV4bjJLeFlBUzRYUVNSQk5vY2RXa0lFLUFGRV82eEJmNkZhSV9lYzUxM2d1dFV5U2dTYlFlemx0cWx0Z1NYOHRrOVVlSmdaOGNRZ2hsT29RSw?oc=5",
-      "signal": "媒体聚焦 · 景顺长城基金",
-      "tags": [
-        "景顺长城基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "d08616087446",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 09:00",
-      "institution": "易方达基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "新浪财经",
-      "title": "589910，科创半导体ETF易方达今日上市！聚焦半导体产业上游的低费率选择 - 新浪财经",
-      "summary": "589910，科创半导体ETF易方达今日上市！聚焦半导体产业上游的低费率选择 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YS1VtYWxmMVRFazJNMzNiNHNiQVdZRnZTUWtLWXV0bldrZkZSRkN0T2diWlFjLTN6QVBhY0VOTmJWQVRqTDhLcnNmT1lmTmQ5bElmeWxtOGd5RVRpazZYNmZCdzJSOXNvcVRTTEdrTERVS3UyTmc?oc=5",
-      "signal": "媒体聚焦 · 易方达基金",
-      "tags": [
-        "易方达基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "d27969a01de3",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 08:28",
-      "institution": "高瓴资本",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "中证网",
-      "title": "浑瑾资本李岳：有信仰无执念 在变化中寻找高质量成长 - 中证网",
-      "summary": "浑瑾资本李岳：有信仰无执念 在变化中寻找高质量成长 中证网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00S29PSWhrV01GUklld1lzQTRJRmtPWnVmVHltZ1Q5VHlWVThFeW1qMHhRRmIxeDhtOWstYWpZQjRLMGp2Q083dGlmSGtnVXI1NUdHRDJUOG1ad3lzZ1Nqb2RfbXNsbGdSLUVoUDhoWTBYRjlTNXpoZw?oc=5",
-      "signal": "媒体聚焦 · 高瓴资本",
-      "tags": [
-        "高瓴资本",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "6372429527d5",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 07:15",
-      "institution": "Capital Group",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Kalkine",
-      "title": "Centuria Capital Group Declares 5.20 Cents Per Stapled Security December 2026 Interim Distribution - Kalkine｜Centuria Capital Group宣布2026年12月中期分派每份合订证券5.20澳分 - Kalkine",
-      "summary": "【中文摘要】Centuria Capital Group宣布2026年12月中期分派每份合订证券5.20澳分 - Kalkine（来源：Kalkine，涉及 Capital Group 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYXp2RWdOTXVqLUJDbE1jNWVFRWFBbU15OHZORUd3WXBybERVNExpVWR6R3U4dXNWUzdXTG9VYUVSTDFENEdacF9rT1NvYUVVMTlERVBPcnJuLWYwUVAtcUZFR29WMDhjcTUxZ0xnazM4UHF5aGVXdnVDa1JLRzFjeXBvX0lwaVhVVlpCUkpCeVk2X2tyNm9seGYtRlNRNWROd29hbXN3VjdFQ1k0dEZ4NDJpT3JiXzZJQmFGTFZjR2V1ZlltRmNEam53Z241WG5UZElZNWdB?oc=5",
-      "signal": "媒体聚焦 · Capital Group",
-      "tags": [
-        "Capital Group",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "e9c41de5c43e",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 07:01",
-      "institution": "易方达基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "证券时报",
-      "title": "主动权益十强业绩分化 基金年末排名战“守”字当头 - 证券时报",
-      "summary": "主动权益十强业绩分化 基金年末排名战“守”字当头 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jdEQ4bmhFVmxxeXRMWTg4UWRiVUxJLTZjajJkZ3U4RkVSejdUWDhFSjRLdlpjZjd0dVRMX1djUTU1cHpRa1o0NEJjcWZjdmcxMjdZbXdWSEExRUxH?oc=5",
-      "signal": "媒体聚焦 · 易方达基金",
-      "tags": [
-        "易方达基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "861c93ae34b9",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 07:00",
-      "institution": "易方达基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "证券之星",
-      "title": "失联份额确权困难重重 公募该如何护航份额“回家” - 证券之星",
-      "summary": "失联份额确权困难重重 公募该如何护航份额“回家” 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GVllLMHlUbzlpMWJ4TlU1T1JxUFlkMGJ4U2oyVHZ4WlNFbjZuMmJOY3l5WXlUcFFmM3k3cGFCczJoT2Y1S3pNeW4yRXpieXlOSTc4VjJfQkRkazNOX3NZSjJR?oc=5",
-      "signal": "媒体聚焦 · 易方达基金",
-      "tags": [
-        "易方达基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "be3e35a4b108",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 02:40",
-      "institution": "贝莱德",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "区块周刊BlockWeeks",
-      "title": "0.8 分之差！BitGo 力压 Coinbase 登顶加密托管榜，坐守贝莱德比特币 - 区块周刊BlockWeeks",
-      "summary": "0.8 分之差！BitGo 力压 Coinbase 登顶加密托管榜，坐守贝莱德比特币 区块周刊BlockWeeks",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WSUxCMmlmTWZIYTBwRmJTd1FXQTF2dnV5NVFSSFNzd0xTWmd0SnNIYmtQbFNGX0FfM2hrbkRjNHFMTjhYTUU1bzZn?oc=5",
-      "signal": "媒体聚焦 · 贝莱德",
-      "tags": [
-        "贝莱德",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b2d4d2b20b6b",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 02:16",
-      "institution": "Wellington Management",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Investing.com UK",
-      "title": "Form 4 NYLIM FUNDS TRUST For: 20 December By Investing.com - Investing.com UK｜表格4 NYLIM FUNDS TRUST 截止日期：12月20日 作者：Investing.com - Investing.com英国",
-      "summary": "【中文摘要】表格4 NYLIM FUNDS TRUST 截止日期：12月20日 作者：Investing.com - Investing.com英国（来源：Investing.com UK，涉及 Wellington Management 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFltaF9Pdk05cXdLX29Sa3JxUUkyOXJ6aTkxYWhvaEVOOGpSaWxhaDZjRDVFRU4xbjRyTmhtaTdheHQ0MU41UWhvbFU4dmZjcDNZT0NUZGJ6RW5WRUdIUDV2MXQwUGdXOXVuSGh3QTIxelZJcm9DNlVnZG5renp5QWtMc0Q0NVVKc05JdHBHbGFLMkp1UHRrN1N2S3U5MVZucXpv?oc=5",
-      "signal": "媒体聚焦 · Wellington Management",
-      "tags": [
-        "Wellington Management",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b765354005f4",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 00:00",
-      "institution": "景顺长城基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "搜狐网",
-      "title": "个人养老金年末配置升温 公募低波产品扩容提质 - 搜狐网",
-      "summary": "个人养老金年末配置升温 公募低波产品扩容提质 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEd3WWZ0WUVMV254bFBrSGlveFZycm1aWFphbTU0TjhKdzBqRi1aUmhiaWFHZlNCNW1tTWZIaU9qb2IwRlZ3RDFnUU9YbGxmeWgtZFkxbkVHNWlKY09SOGg3WHAzTmw0a1ZmbWZ3emVadFV0bXRXSW95YUlvdk5GRDhIWWMtSlgw?oc=5",
-      "signal": "媒体聚焦 · 景顺长城基金",
-      "tags": [
-        "景顺长城基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "5a1683992eab",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 23:44",
-      "institution": "贝莱德",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "东方财富",
-      "title": "贝莱德在宁德时代H股的持股比例于12月4日从5.94%升至6.23% - 东方财富",
-      "summary": "贝莱德在宁德时代H股的持股比例于12月4日从5.94%升至6.23% 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZUUVxR3FSaFAtRUVxRW8yb1RRV1A3QmtpNFlFbjZWSnpqbER6Y3ZIOVh3b2hvZlFQd1VPVXpZMzRmREQtdU5YRUpFV1hBcExKQV9lNVNEUUk5S3lxVWlnXw?oc=5",
-      "signal": "媒体聚焦 · 贝莱德",
-      "tags": [
-        "贝莱德",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b63064b33e75",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 23:20",
-      "institution": "Duquesne Family Office",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "BigGo Finance",
-      "title": "Druckenmiller Exits Micron, Intel and Broadcom While Betting Big on AI Data Center Operators - BigGo Finance｜德鲁肯米勒退出美光、英特尔和博通，同时大举押注人工智能数据中心运营商 - BigGo Finance",
-      "summary": "【中文摘要】德鲁肯米勒退出美光、英特尔和博通，同时大举押注人工智能数据中心运营商 - BigGo Finance（来源：BigGo Finance，涉及 Duquesne Family Office 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSEc3MHJTTVlfZ0x0OVViN0tkMVYydFdKeDdCaDZoc29DX25zeGdUVmh2WjI3SUJrR1ZkbGJpdlU4TGsycmNlYXQtZ0pRMkZoUjJlZ3BPeUhKb28xdmhNbEp0U0VYZzZ1R1JEYmlEcUxkVWhUZ2c?oc=5",
-      "signal": "媒体聚焦 · Duquesne Family Office",
-      "tags": [
-        "Duquesne Family Office",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "3c757703f516",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 21:04",
-      "institution": "嘉实基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "搜狐网",
-      "title": "集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网",
-      "summary": "集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXpPNkJsVWF6N0xXM2RlSUhuY2JkLWlrNFo1ZXZFZjRhRDc5TmU5VkZyekR3V2UtQjhWRVp3UVhOYkdfYnAzNXRCT1dOYnFGdDBsX0xaX05wN0xNNC1WWVVWWm95aFVTZ21LMEY3TzhjbzRxTHV1dHpFRmJvQUZCSzZpRDloM2p4?oc=5",
-      "signal": "媒体聚焦 · 嘉实基金",
-      "tags": [
-        "嘉实基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "a90db7e635cc",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 21:04",
-      "institution": "景顺长城基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "中国基金报",
-      "title": "发得多、退得快 基金发行数量爆发背后的“卡位战” - 中国基金报",
-      "summary": "发得多、退得快 基金发行数量爆发背后的“卡位战” 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBweXo0dVV6SElDbV8zRTZheGtsUWpDN01Bam9fMHZzRFprNFA0SVJGa05oeW02NW04cV9BSjhDeWFvWE51b1NMY05OSFp0VVkxTnhfUmx4N1Z6VklDNi1pVlNlQk9mbEFCaVdJYmgzMnBhYmRub2VwZ3dn?oc=5",
-      "signal": "媒体聚焦 · 景顺长城基金",
-      "tags": [
-        "景顺长城基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "27f22178851a",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 19:45",
-      "institution": "易方达基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "东方财富",
-      "title": "纳指ETF易方达将于12月3日开市起停牌,当日10:30起复牌 - 东方财富",
-      "summary": "纳指ETF易方达将于12月3日开市起停牌,当日10:30起复牌 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rMTZrTUJHYUs0NUd2T3FpUVNUVW9fS0N3QUJtOHZDUFBwU1c5OGpzeERMRWhockdvWTRDcUNzSExYcnI1ZGYyak9HRkRreTlnX1h0OXZ3TnFuZUJ3dFJFZA?oc=5",
-      "signal": "媒体聚焦 · 易方达基金",
-      "tags": [
-        "易方达基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "bae7a746aeb4",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 19:25",
-      "institution": "Duquesne Family Office",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "The Globe and Mail",
-      "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - The Globe and Mail｜斯坦利·德鲁肯米勒尚未重回英伟达的怀抱。但他刚刚在这家高增长的人工智能大户中开仓。- 《环球邮报》",
-      "summary": "【中文摘要】斯坦利·德鲁肯米勒尚未重回英伟达的怀抱。但他刚刚在这家高增长的人工智能大户中开仓。- 《环球邮报》（来源：The Globe and Mail，涉及 Duquesne Family Office 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNzdrdHlVdDd2VGpXSVI1WjUxMzB0V1JiYWxMZ0g2MmJMbjd5VzNjbHdtVlRGeXRFV1JycXRIbEdSQ0VscnRvZERMT1pUVkN3eVdoU0RfYXFhRklzZVlZSmxlMC1pckNXOGl3cEI4X0hxMDRYTkhZbjFtVVJ4OElodTFESUJhOUpmQk5SbjB0S1dfRzY3ZExobl9kcDZ3cE9ISXM2QVhha0NockFDTy1lX2NGVkRpeGstR0l6TUtaU1NCYkJiY0NtZzgzbncxN2VtcXRSellHaUZpOVF0RG9rb1k3akk1UU0zT21fQ3dhNm5vODdtYS1ocHcxYnNKSUpTdGFCZHhNSnIzNVVhazVhUGxaZHVNZTVsWV9Db3NLSQ?oc=5",
-      "signal": "媒体聚焦 · Duquesne Family Office",
-      "tags": [
-        "Duquesne Family Office",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b64281140529",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 19:06",
-      "institution": "嘉实基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "中财网",
-      "title": "工业有色ETF嘉实 (158016): 嘉实中证工业有色金属主题交易型开放式指数证券投资基金上市交易公告书 - 中财网",
-      "summary": "工业有色ETF嘉实 (158016): 嘉实中证工业有色金属主题交易型开放式指数证券投资基金上市交易公告书 中财网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yN2syYkVpLXhma0w2bzF6bjVjQzFTek9GRTk3bFh0N0ktZGlKUFNxamFoeXBPd25Ld0RWQmxSZzhldlNKSE9lZWlzZ0NFSW9HMVkxYjRR?oc=5",
-      "signal": "媒体聚焦 · 嘉实基金",
-      "tags": [
-        "嘉实基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "cff02169bb04",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 19:05",
-      "institution": "Duquesne Family Office",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Yahoo Finance",
-      "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - Yahoo Finance｜斯坦利·德鲁肯米勒尚未重回英伟达的怀抱。但他刚刚在这家高增长的人工智能大户中开仓。-雅虎财经",
-      "summary": "【中文摘要】斯坦利·德鲁肯米勒尚未重回英伟达的怀抱。但他刚刚在这家高增长的人工智能大户中开仓。-雅虎财经（来源：Yahoo Finance，涉及 Duquesne Family Office 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajVnaVJmVTJHdURIb2JsNmwxMlZsUVk2cXBycXBFc2VDcUdvSUNKT284WUszRkIzVkZhOG16MUpGekpjVElyQUN0TmJhZVBoNGpubXdQajVEa1lMMnN3VVJoSHJzQWZhTlAyWkRlQklvMTBMX0dGeU1KWVVJWk5yU2l4c01aOGp1b1VwTnJhUFpONE16MEJWTERGUEo4eTR3OG1r?oc=5",
-      "signal": "媒体聚焦 · Duquesne Family Office",
-      "tags": [
-        "Duquesne Family Office",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "bd471e8d1c10",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 19:05",
-      "institution": "Duquesne Family Office",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Pluang",
-      "title": "Stanley Druckenmiller bought 202,125 SpaceX sha... - Pluang｜Stanley Druckenmiller 买入 202,125 股 SpaceX 股份…… - Pluang",
-      "summary": "【中文摘要】Stanley Druckenmiller 买入 202,125 股 SpaceX 股份…… - Pluang（来源：Pluang，涉及 Duquesne Family Office 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGtlSURGTmZwdDdTRU5oWmlYelZVMzVFalp1T20xNmZrTlhIbkZRdWZIb3gyWjd1RFZGQ3JrU3RZdFlJUG5RZnVuNWNuRzVJR3JCYWZJZnNXSVlXTHNOazFqVUluM0dIU1N1NnhPemNxdWpsR2ZaLUpzcU9RWUZmZS1R?oc=5",
-      "signal": "媒体聚焦 · Duquesne Family Office",
-      "tags": [
-        "Duquesne Family Office",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "dec74879d499",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 18:06",
-      "institution": "高毅资产",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "证券之星",
-      "title": "本周171股获机构调研，800亿维生素龙头受关注度最高 - 证券之星",
-      "summary": "本周171股获机构调研，800亿维生素龙头受关注度最高 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BM0pSUXpKT2RoOEhwR3ozV2lHMGZDQUNIQTJQZmxXdkNIdUo4OXJFSnRHWkZMVEE4WHo3bDZ6NEVVbWdNVFNZLWhWQ2pYZW0tNDFqRVpDak15cjd3alJKUw?oc=5",
-      "signal": "媒体聚焦 · 高毅资产",
-      "tags": [
-        "高毅资产",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "615337d3ef6a",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 17:46",
-      "institution": "重阳投资",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "21财经",
-      "title": "本周171股获机构调研，800亿维生素龙头受关注度最高 - 21财经",
-      "summary": "本周171股获机构调研，800亿维生素龙头受关注度最高 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1NFNXNseXE0MERzc2NXTTdtVk9iZjIxMVhlZ2ZNX2JBUEY2OUxid1lJZFRiTGU4a2QyVnFHQ3NCV09JXzRuUXFwVVlIdDBCQUZVNE5KdThpc3hWZXIwcXN2VG9Td1BGclhYZGx1d2lVcC1BSFhrMV94LWpNRC1mVnNvdEgyTXpaU3JRNQ?oc=5",
-      "signal": "媒体聚焦 · 重阳投资",
-      "tags": [
-        "重阳投资",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "029e0f087eb9",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 17:46",
-      "institution": "Wellington Management",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "TradingView",
-      "title": "AI Stock Selloff Erases More Than $4.5 Trillion From S&P 500, Nvidia Accounts for Nearly 60% - TradingView｜人工智能股抛售导致标普500指数市值蒸发超过4.5万亿美元，其中英伟达占比近60% - TradingView",
-      "summary": "【中文摘要】人工智能股抛售导致标普500指数市值蒸发超过4.5万亿美元，其中英伟达占比近60% - TradingView（来源：TradingView，涉及 Wellington Management 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM3E5Q2FKYk51a3NWRS1CQlJrS0dNQ1hldFI2WEhiSC1seVNYVGluZVJVWDBYeE1ZMUM5N3VSN1BmUkExdUFfN1JrZGtHQ1NaWDYyNFJSUURXS2FGeTB0NmI3eVdVcG1EVGZfMWZ4MmZEU09mb0tPc0dYYWstV0ZUbGtoM01yMWNId2VIZWZ6dDByel9WQWh1WXZXbnExV09JV1h3djlXS1Q0WXI0dGZkaWpZVk02MnRFYVV1dWxVbjV5SnA3aFpmVkVTU2oxUTVCTWpuejEwemlSQVhibmtpMGdRRzctT0U?oc=5",
-      "signal": "媒体聚焦 · Wellington Management",
-      "tags": [
-        "Wellington Management",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "913b678a45a3",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 17:45",
-      "institution": "汇添富基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "东方财富",
-      "title": "纳指ETF汇添富：将于12月21日开市起至当日10:30停牌 - 东方财富",
-      "summary": "纳指ETF汇添富：将于12月21日开市起至当日10:30停牌 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Md1N2MG9jOVZLYUFfZkNJUTh3UDA1aVpNNVAzQWRFVTlvUmV2b205SE9pN0lZQTJodXQ5RUlDRUc4Z2l1TFlRVkd1Q05BZ1NkaWVDa1hhVmlsRXNPNTA0RQ?oc=5",
-      "signal": "媒体聚焦 · 汇添富基金",
-      "tags": [
-        "汇添富基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "f71a29b6ff20",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 17:35",
-      "institution": "富国基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "雪球",
-      "title": "2025雪球黑金之夜：共探财富逻辑，锚定2026投资新航向 - 雪球",
-      "summary": "2025雪球黑金之夜：共探财富逻辑，锚定2026投资新航向 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBteEEwZnRRT3R6VVRwZHQzd0FDX09pSVlPajM0LXdQUG1vc1pNVTNNSlBqTFBuSURRcnAtTV9CV0VsV0RMSkNhMGVhLXBjU0EtR3FqQk1R?oc=5",
-      "signal": "媒体聚焦 · 富国基金",
-      "tags": [
-        "富国基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "127501d8a85f",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 14:53",
-      "institution": "Capital Group",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "https://hrtoday.in/",
-      "title": "Spark Capital Investment Management Bolsters Investment Leadership with Appointment of Stuti Bhartia as Principal - https://hrtoday.in/｜Spark Capital Investment Management任命Stuti Bhartia为负责人，以加强投资领导力 - https://hrtoday.in/",
-      "summary": "【中文摘要】Spark Capital Investment Management任命Stuti Bhartia为负责人，以加强投资领导力 - https://hrtoday.in/（来源：https://hrtoday.in/，涉及 Capital Group 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWGtXWE1xbEh6cFEtU3BLb2hYcXhHV0tDQm9NWGtSTGhnT1ltZW5VZUZKaHJKVnlVOWhVTWRSY012SWx5OUwyOEl5bzFySjhjc1J5VDdLdkotcTNHWnNQYmpZbm16b1dUcExRY0ROdVprdHFRVXh0TEtRQ3N1ZjFLQXQ2d2ExRUxLeXlPekZ2ZHZSemJ6MUNfem1OQjd6RTh4YmRzcFRJb3RWZWtMbXY1Q3otbjc4cWJFWTZxczlLTU9GNTlySUlodHdrb0RiUQ?oc=5",
-      "signal": "媒体聚焦 · Capital Group",
-      "tags": [
-        "Capital Group",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "e92980285a2a",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 14:14",
-      "institution": "汇添富基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "21财经",
-      "title": "2026年公募基金清盘归因——契约逻辑、结构分化与主体画像 - 21财经",
-      "summary": "2026年公募基金清盘归因——契约逻辑、结构分化与主体画像 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGZHelZuMk5rYVd5eks1bEotdmFCTU13WlktNXNfNGJIeEh0VjdmanVjOUpnVTRBeHBqQmRzamhnYm1VM1BMSFZHVVNOb1FYSTlUbk5ULVI3YlpQMGNmekdOT3ZwcXlFWFpiWGZZS0M0Y1R4WndTSGdrdmxUSG5Sbnk4ZDRtZFhnTWZwWg?oc=5",
-      "signal": "媒体聚焦 · 汇添富基金",
-      "tags": [
-        "汇添富基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "76dcde0babb1",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 14:04",
-      "institution": "重阳投资",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "东方财富",
-      "title": "经济日报：健全投融资相协调的资本市场功能 - 东方财富",
-      "summary": "经济日报：健全投融资相协调的资本市场功能 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yRlZYY2JJaWNvS0ZOemR4X21kVkE0NDV6bFFrcDBqN0R5dmJ6TVhmMEp4WVotNER0UEFqeklRWlNaOE9NNU0ySkNpYTFrNnFHRU9NaGhid2t6TTdVYkYteQ?oc=5",
-      "signal": "媒体聚焦 · 重阳投资",
-      "tags": [
-        "重阳投资",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "fc3aea7915a5",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 13:50",
-      "institution": "贝莱德",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "财联社",
-      "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！ - 财联社",
-      "summary": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！ 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
-      "signal": "媒体聚焦 · 贝莱德",
-      "tags": [
-        "贝莱德",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "772c27ef299c",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 11:22",
-      "institution": "博时基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "证券之星",
-      "title": "协鑫集成称公司基本面稳定，管理层将不断增强内生盈利能力_公司新闻_财经 - 证券之星",
-      "summary": "协鑫集成称公司基本面稳定，管理层将不断增强内生盈利能力_公司新闻_财经 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaMFFXQTQ3ZzRsM2kzMU4tWTJZTXdoSlE1SGFPdkNZZlJIQjlYMnBBd2hQNTQ3bTNVNXRtTHJDTUp4Z1NmYW1mVEJudFdwd3ZzZWprUFYwZ19PaEF6TlJ6Zg?oc=5",
-      "signal": "媒体聚焦 · 博时基金",
-      "tags": [
-        "博时基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "a0cbaf0786ce",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 09:31",
-      "institution": "广发基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "21财经",
-      "title": "年内管理费率调整高达184次，广发现金增利货基缘何“坚持”高费率 - 21财经",
-      "summary": "年内管理费率调整高达184次，广发现金增利货基缘何“坚持”高费率 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDluRm91Q090NUtURFNOZE1DMXNPcWdfamMwOHBRbnZqZmR4N0hlRlNjcWNjMUZNS1c3U18zSkNpTk1XUC1YOWU3ZzJVU0NCUE1yNDB3NktyZjdUX1ljODUtV3N6Y3ZsRkZMUGJUN2p5djhQOWFQSmlTREVZR0MwMzVCWi13TXJyUVU0aw?oc=5",
-      "signal": "媒体聚焦 · 广发基金",
-      "tags": [
-        "广发基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "204469c2fa00",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 08:42",
-      "institution": "Wellington Management",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "TradingView",
-      "title": "Kalshi CEO Supports CFTC-Wide Rules, Opposes Fragmented State Regulation - TradingView｜Kalshi首席执行官支持CFTC统一规则，反对分散的州级监管 - TradingView",
-      "summary": "【中文摘要】Kalshi首席执行官支持CFTC统一规则，反对分散的州级监管 - TradingView（来源：TradingView，涉及 Wellington Management 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ3dqSXZpbERZc05PVWo3ekN4anJHQ20zWEtOLWl3UzhfdEJ1MmRMVTdQSFFUVlYwZWlNWllxbFVLMlpaTTdwQVlEUmFoeGdnOU9YVEY4UlU0MjA5UXZKaDdoY0hFSGZDYzExZnpPRzRCMmEtZG1CcHhhNzk1YzJTaF9rNElOc1BHSlg5MGIxdlZreWtCamRCSVJsMGVBRUlNd2VKUnZrOXQ3RHVlNW1HMk9sNkRCcFhZTEFTMTFIclg0NnBmUWhKdG9QVVhqWkE?oc=5",
-      "signal": "媒体聚焦 · Wellington Management",
-      "tags": [
-        "Wellington Management",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "7ccaa9955356",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 05:10",
-      "institution": "Wellington Management",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Simply Wall St",
-      "title": "Why Charles Schwab (SCHW) Is Getting Attention Today - Simply Wall St｜为什么嘉信理财（SCHW）今天备受关注 - Simply Wall St",
-      "summary": "【中文摘要】为什么嘉信理财（SCHW）今天备受关注 - Simply Wall St（来源：Simply Wall St，涉及 Wellington Management 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEVaWFlvR01kejZ4MUJjOWx5V0pWMnZ4VHIxR3RVWFdVS283ZGE0TjN3ODJSZVkwT00zbXk0aHJESFJRa19RcmRKdHduS2lwcjJZUmN5a000OFpCLXpZcHM3eG5saVA0cjRrOS1uZDZKdUR3dDBwUExNbVZIbzBtbzhEelRZbVp6UUt2Vk1uUk85WEZPUXo5cnBfdXd5anpvTnBOOEQtWmx1UkFJV1hoaFNyU0k3cmFjaTBOdUFkbkFwZ0tjN0JJYlFUWW1xNjNL0gHWAUFVX3lxTE1TbHd5SzlzazBBd2ZsbUVRUDhSZmlydkJpbGRVdVM2bHNXb2tHM0dEVHNtYXNXc29ISGRqMFZMekVvUmVKVW1ZWUdmMnlrZlVBMnBNM3BNejIwdVA4eHI4anQ2dWlHakl5cVRzWVRTeUI4MDhaMjhqMFRuWkNKYzRKMTJBbkwzY0VsVmppSHlqemJFVGhNRG1WaTJERVV1RUljNGY3c0Q1Ym1NMXVqU3NJQnNBQ3ViOUFVMllhOHEzSC14bWdpWjhScnZOVklIU0ZleTRwLWc?oc=5",
-      "signal": "媒体聚焦 · Wellington Management",
-      "tags": [
-        "Wellington Management",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "27261575dd85",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 02:56",
-      "institution": "汇添富基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "财联社",
-      "title": "【早报】美股半导体、存储、芯片股，全线跳水；布油飙升4%、国际金银遭重挫；5家基金自购旗下主动ETF - 财联社",
-      "summary": "【早报】美股半导体、存储、芯片股，全线跳水；布油飙升4%、国际金银遭重挫；5家基金自购旗下主动ETF 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tZmJ1Z3AtaGlHMG1MVDU3bEUwVTVxbmQ0SGYzQU9XUGdyek5NcjVhMWtpek9XLXFSdjdqWVlqYS0wTzZnOExfTg?oc=5",
-      "signal": "媒体聚焦 · 汇添富基金",
-      "tags": [
-        "汇添富基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "a1c824f6737c",
-      "date": "2026-12-21",
-      "published_at": "2026-12-20 02:24",
-      "institution": "桥水基金",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "金十数据",
-      "title": "达利欧再敲警钟：中日资金可能不再接盘美债，未来三年美国或陷债务危机-市场参考 - 金十数据",
-      "summary": "达利欧再敲警钟：中日资金可能不再接盘美债，未来三年美国或陷债务危机-市场参考 金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXVUt0YXd0RnI4T2w1NnFCQm5GQUJ0X3V2OXhrck9UajU5aTd0YWJNOWcyZExJQ3U0ZmQzV3JNTUFNY3lVVThuYmZickRwMkk?oc=5",
-      "signal": "媒体聚焦 · 桥水基金",
-      "tags": [
-        "桥水基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "e99995ef4dba",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 23:24",
-      "institution": "桥水基金",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "inkl",
-      "title": "Elon Musk Says China's Solar Output Will 'Exceed Coal in 3 or 4 Years' as US Debt Tops $40 Trillion - inkl｜埃隆·马斯克表示，随着美国债务超过40万亿美元，中国的太阳能发电量将在3至4年内“超过煤炭” - inkl",
-      "summary": "【中文摘要】埃隆·马斯克表示，随着美国债务超过40万亿美元，中国的太阳能发电量将在3至4年内“超过煤炭” - inkl（来源：inkl，涉及 桥水基金 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjRhRGxnLUJKRkNtalMwUUxKM0kwTjlnTHNXUWphcHlMUjE3TXNQMFNmV09HM2Jjb2dvc2dZNFpZRlZOU2FrRWViT3M1TkRyREo4RDBqbHFwemVZNlhUcTQxOV9pVjJFUE1YcEozWVFsdXE2OVRrZFhHYjFMdmhOay1YcWM5WnZEbkJWcFJEQUNQRDk2dnpoSWEzUFJhWlE2c2ZoSnlFdHAwcng1X24yQk9jVFlUcERfQTMzdk13?oc=5",
-      "signal": "媒体聚焦 · 桥水基金",
-      "tags": [
-        "桥水基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "f0a09bc7cb0b",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 22:04",
-      "institution": "Capital Group",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "PotatoPro",
-      "title": "Fort Capital Group Plans USD 250 Million Investment in New French Fries Production Complex in Egypt - PotatoPro｜Fort Capital Group计划在埃及新建薯条生产综合体，投资额达2.5亿美元 - PotatoPro",
-      "summary": "【中文摘要】Fort Capital Group计划在埃及新建薯条生产综合体，投资额达2.5亿美元 - PotatoPro（来源：PotatoPro，涉及 Capital Group 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlFXTmoyYU5sQTJlczJBbVcySm5kaDRIc3lDQURoZVJDelhrVS1peDVEMHdtUzMwRkFNTmpEa3FCczBsS1ZnNGFjMUxPaWgyNFVMaWhYcWxXRmhHM0Nib1JrNFpQRFBveHI4LWZsTGhFbk5ZdVEzZklocW16aDJrMTJyYnlPaHY2STE4RGZVeUJFYmYwM1VabzNtTlhONEc5QVVZNmhSdUZKWEh3OFZJWnhOelJuT0hZanVwZXBVQW0?oc=5",
-      "signal": "媒体聚焦 · Capital Group",
-      "tags": [
-        "Capital Group",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "f63c4ecb7374",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 19:29",
-      "institution": "汇添富基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "雪球",
-      "title": "截止2026年9月末， 消费ETF汇添富 持有 牧原股份 3660万股，这是基金最大持仓量。 - 雪球",
-      "summary": "截止2026年9月末， 消费ETF汇添富 持有 牧原股份 3660万股，这是基金最大持仓量。 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbjUyS0lmMDlpTnViOVRiT0pZQTlyeWZ6VEJxYWpvUHdtWVItcVdzUGZWd0xYY0lSRUVCbnVVa3dIWTNGeER1Sjg2Uldwc3h2azMyOWtR?oc=5",
-      "signal": "媒体聚焦 · 汇添富基金",
-      "tags": [
-        "汇添富基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b1120d81c3dc",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 19:09",
-      "institution": "桥水基金",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "Oninvest",
-      "title": "Energy Fuels Inc. Stocks - Oninvest｜Energy Fuels Inc.股票 - Oninvest",
-      "summary": "【中文摘要】Energy Fuels Inc.股票 - Oninvest（来源：Oninvest，涉及 桥水基金 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUDRhUWdndG13a2U3VjNHZHVUX2tNUUdud2g5NE1BVXZMQ1JtT2lQcjh2d2VIZXktTENZQk5KWTktY0hiYTV6Q2NWLTFxVzdnS1U5XzFJVTE4TU8ySFNUVWlKNmZpX0Q3?oc=5",
-      "signal": "媒体聚焦 · 桥水基金",
-      "tags": [
-        "桥水基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "f61230249898",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 18:57",
-      "institution": "Capital Group",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "WealthBriefing",
-      "title": "Who's Moving Where: Nuveen, Capital Group, Carne, Fidelity - WealthBriefing｜谁在往哪里调动：Nuveen、Capital Group、Carne、Fidelity - WealthBriefing",
-      "summary": "【中文摘要】谁在往哪里调动：Nuveen、Capital Group、Carne、Fidelity - WealthBriefing（来源：WealthBriefing，涉及 Capital Group 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmxXNlFlQU5NdFl1U01RUDctU2ZfaDhxNndjU25nS2hVZkxJUWJWQ3NqVXJNYnJoWm5DNWNfdHZ1LVpLbTlGMk41b2VYSGtqWlA5T0RLVWJUR2VBQkRKcXZXbi1uSU1zM2ZtRU8zSTRLVWZHOUFXUkVtUzFtR1J0ckFrTDBtVkFBOXh6YTJBNTNwZjU0eHNOQm1kZ1JNdVN4em1zLVg1Y3hkNHEtSGx1NUd3?oc=5",
-      "signal": "媒体聚焦 · Capital Group",
-      "tags": [
-        "Capital Group",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "b60691ace0f0",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 18:18",
-      "institution": "喜马拉雅资本",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "手机新浪网",
-      "title": "#李一桐古乐风华录# 🍐#李一桐越央央希音# 2026.12.19 | 官🎶更新好朋友在一起就是要快乐耍起！ @李一桐Happy ​ - 手机新浪网",
-      "summary": "#李一桐古乐风华录# 🍐#李一桐越央央希音# 2026.12.19 | 官🎶更新好朋友在一起就是要快乐耍起！ @李一桐Happy ​ 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vYjBaX1ZEVWtjazdJUE5IcEFiVE9TOWd6djlQTFRNNzNTUjBVNmYzQ3dEYU5uempfczc3YkR3V2pHTUN3QmRxQzAyQ2h1c1RfTTFpbFlyNGVIZThDREV1TGhxZw?oc=5",
-      "signal": "媒体聚焦 · 喜马拉雅资本",
-      "tags": [
-        "喜马拉雅资本",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "20459762f800",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 18:17",
-      "institution": "高瓴资本",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "集微网",
-      "title": "燕芯微斩获IC风云榜“年度最具成长潜力奖”，北大系新锐布局新型存储 - 集微网",
-      "summary": "燕芯微斩获IC风云榜“年度最具成长潜力奖”，北大系新锐布局新型存储 集微网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyTHU2dFg1R0ljSUZBdVAzejVhektQMzJjR3pXTHFHZUIxQUdtUjB5ZGx6X1I5azNQZ2R4dlE0Wndmd1NWUUg1cEdGOUFLU2Z3WGZaZGlB?oc=5",
-      "signal": "媒体聚焦 · 高瓴资本",
-      "tags": [
-        "高瓴资本",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "10d861d8c779",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 17:28",
-      "institution": "中欧瑞博",
-      "group": "国内私募",
-      "action_type": "观点长文/专栏",
-      "source": "Jiemian.com",
-      "title": "百亿私募展望2027年，A股投资机会在哪里？ - Jiemian.com",
-      "summary": "百亿私募展望2027年，A股投资机会在哪里？ Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyWElZUnVDY0hOTlFlTmdTNjdGcy1MZHFudWhZQ1JYSTJuRHlLYzhIZTNPeEktSmhuUGtNQVItalpjNVdWZEJfRTlmVE9aZHNLRFV0UkNKYmU?oc=5",
-      "signal": "媒体聚焦 · 中欧瑞博",
-      "tags": [
-        "中欧瑞博",
-        "观点长文/专栏"
-      ]
-    },
-    {
-      "id": "3b425a9aa8c2",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 17:08",
-      "institution": "富国基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "中国基金报",
-      "title": "探讨各家基金公司KOS矩阵的布局逻辑、现实困境与可持续路径等 - 中国基金报",
-      "summary": "探讨各家基金公司KOS矩阵的布局逻辑、现实困境与可持续路径等 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tVEZnaURnR1k3NjFHemh2SFdmU3dRRE5tczdnSEpwdXNSZ01nRTNyTkZiX29SWHJIS3M3ZmRCR0NnSnZtZ0ZtTVZmOGFiSWk0NVQzUVp0Z0dSd29Nem9zMnRWVFNHN3lGMTJKSU5XWmhCaDN3QlBNSjFR?oc=5",
-      "signal": "媒体聚焦 · 富国基金",
-      "tags": [
-        "富国基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "59370a301cc3",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 14:07",
-      "institution": "高瓴资本",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "风闻",
-      "title": "估值超600亿，智元逆势融资数十亿元 - 风闻",
-      "summary": "估值超600亿，智元逆势融资数十亿元 风闻",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeVh1bmd0ZGRlLUhpN1lKWWk0UGNaUFBEbWdnaW1wYmVINndGakpxdjhCOXFDODd2bTg3ZERNLWNYZjNSRURaYzNQX2NfX1o0dzIxdXVvSzA2MnJGZU1JYkxZVXlfOGZ0bnZiSE5BWTM2NDBzTF93ME52M1o4MlhzZmhxMDlWeTczaWZfZUtEbGNpdE9jYWRBT0FSV1dkRFEzamxOcFdpMEstUXczd1RCV3F6V2lxeXJKV1JKT0x5b3RPWGVKb1g4?oc=5",
-      "signal": "媒体聚焦 · 高瓴资本",
-      "tags": [
-        "高瓴资本",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "ef175312e7c6",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 13:24",
-      "institution": "贝莱德",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "TradingView",
-      "title": "以太坊现货 ETF 昨日净流入 4299.98 万美元，贝莱德 ETHA 净流入3790.33 万美元居首 - TradingView",
-      "summary": "以太坊现货 ETF 昨日净流入 4299.98 万美元，贝莱德 ETHA 净流入3790.33 万美元居首 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSTRLZmR1ZDV5ZEp6OU9JSmJNNnktM2NwZERocUpscnVTbTFPeWZGbTZkZkR3cEpadnVmSlNIV0w2X1NOWkV5SV91OHR1ZmVTOFh0ZjdGNGRYSldTcWx0UlZreUp1dw?oc=5",
-      "signal": "媒体聚焦 · 贝莱德",
-      "tags": [
-        "贝莱德",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "dda3c36e4f71",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 13:24",
-      "institution": "Baillie Gifford",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "scanx.trade",
-      "title": "Dixon Technologies meets Baillie Gifford in one-on-one session - scanx.trade｜Dixon Technologies与Baillie Gifford举行一对一会谈 - scanx.trade",
-      "summary": "【中文摘要】Dixon Technologies与Baillie Gifford举行一对一会谈 - scanx.trade（来源：scanx.trade，涉及 Baillie Gifford 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ293OVBjNVNfeHJqSEZ3S2pmeTE2SEx3MG82bkxMRVFDZVBOd0dwNlNFdThJMDVoUmkwMGRoNldMcXM1X0h5ZUxqbWdYdnpCbldUeTRqZ2hsT3FyaVhhZXY4bmdobDU3T2x3NktraS01X0pjRlh1Qm5fV1lJM294dkRzQnUtWVhwWktlTXY2LXRwTDVJS3lkNDFRdW10OTl6bjVrUzY4dDk0RUs4d0hqOW1xUQ?oc=5",
-      "signal": "媒体聚焦 · Baillie Gifford",
-      "tags": [
-        "Baillie Gifford",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "1d299f7a60a1",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 11:57",
-      "institution": "桥水基金",
-      "group": "海外机构",
-      "action_type": "核心财经媒体报道",
-      "source": "CEOWORLD magazine",
-      "title": "Aman Sanger Net Worth: $2.6 billion (December 2026) - CEOWORLD magazine｜Aman Sanger净资产：26亿美元（2026年12月）-《CEOWORLD》杂志",
-      "summary": "【中文摘要】Aman Sanger净资产：26亿美元（2026年12月）-《CEOWORLD》杂志（来源：CEOWORLD magazine，涉及 桥水基金 最新动态）。",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aWWpNVTktMUt4azdUd1p0NF9FS0lmX1laR1hPVWhCSlBTYzZ4Y1pBeUZBb3B2V2tSZ2NRYnEzOWlVbFFyR2dieUJsT3RBbm5FZzhWb0I5cG0zVDk3aUE?oc=5",
-      "signal": "媒体聚焦 · 桥水基金",
-      "tags": [
-        "桥水基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "51172eb0c9bc",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 11:13",
-      "institution": "高毅资产",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "中国基金报",
-      "title": "38家机构调研新和成 - 中国基金报",
-      "summary": "38家机构调研新和成 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lYlMzN2x0UlZaUk1JYVJiV0lnblhGS3pPUmVBTTRvTW9hSWk4MHh5bnVkaXpQd0ZIVXhMUDFXZlh1djRaRmJPWnNERGJJUTM2OXh3eWcySDdQNW1iVVE4c2VtSEpnaE92ZXN1dy1qa19OSFp2aGVvd19R?oc=5",
-      "signal": "媒体聚焦 · 高毅资产",
-      "tags": [
-        "高毅资产",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "e7d983602d8b",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 11:13",
-      "institution": "重阳投资",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "中国基金报",
-      "title": "38家机构调研新和成 - 中国基金报",
-      "summary": "38家机构调研新和成 中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lYlMzN2x0UlZaUk1JYVJiV0lnblhGS3pPUmVBTTRvTW9hSWk4MHh5bnVkaXpQd0ZIVXhMUDFXZlh1djRaRmJPWnNERGJJUTM2OXh3eWcySDdQNW1iVVE4c2VtSEpnaE92ZXN1dy1qa19OSFp2aGVvd19R?oc=5",
-      "signal": "媒体聚焦 · 重阳投资",
-      "tags": [
-        "重阳投资",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "47063aadef94",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 11:11",
-      "institution": "博时基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "TradingView",
-      "title": "协鑫集成董秘：将采取一切合规手段维持资本市场稳定和行稳致远 - TradingView",
-      "summary": "协鑫集成董秘：将采取一切合规手段维持资本市场稳定和行稳致远 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEbzJSV2wyZFBuZFdKNUFhUnpleE1LR1BwNE9HREVaMUZ1ejRMTXU4X25ENXdkUkg4MU5SN042QkRYSFd0M1pVdElSZ1ducFhsWmprUm9iN3pzUmNUMS0yYmlVcjI0ZFRkZFE?oc=5",
-      "signal": "媒体聚焦 · 博时基金",
-      "tags": [
-        "博时基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "f6b616018b05",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 11:09",
-      "institution": "博时基金",
-      "group": "公募基金",
-      "action_type": "核心财经媒体报道",
-      "source": "大河财立方",
-      "title": "协鑫集成董秘：将采取一切合规手段维持资本市场稳定和行稳致远 - 大河财立方",
-      "summary": "协鑫集成董秘：将采取一切合规手段维持资本市场稳定和行稳致远 大河财立方",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xdjJoUFlieDJmLXN5SFh1TTJGUnhYd1VDZ2xBNlVRNHc3UU5QZW80MmFvT0oyZXRGTm1pdE9mZ3M4WFZUTmtXeEtBcnVrcXJQZlYw?oc=5",
-      "signal": "媒体聚焦 · 博时基金",
-      "tags": [
-        "博时基金",
-        "核心财经媒体报道"
-      ]
-    },
-    {
-      "id": "d6d6706e00c5",
-      "date": "2026-12-21",
-      "published_at": "2026-12-19 10:13",
-      "institution": "高瓴资本",
-      "group": "国内私募",
-      "action_type": "核心财经媒体报道",
-      "source": "新浪财经",
-      "title": "无锡300亿新质生产力母基金成立 | 融中投融资周报 - 新浪财经",
-      "summary": "无锡300亿新质生产力母基金成立 | 融中投融资周报 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kZ242ak5OMkF3cjNSZnNDLWRIaHRsQTNqNUJ0MFZEVS03MXB3NmF4WGRfSy02QV85Ti1BbUdXa1EzUkhiUkdUckh0QjBUQm1LZ3RpdFpCNktIbkZMdmFsWTlOZnIxcXZGMXRRd2pB?oc=5",
-      "signal": "媒体聚焦 · 高瓴资本",
-      "tags": [
-        "高瓴资本",
-        "核心财经媒体报道"
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "20261221-b132a203",
+    "date": "2026-12-21",
+    "timeSlot": "07:44",
+    "orgId": "bridgewater",
+    "actionType": "media",
+    "sourceName": "24/7 Wall St.",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbEhiR2JsZmJSX2tSbUJ6WmI5cnBqS3liRE14MWRpeDJSVFpNaHJMRW41M2FVVVk2Q18tUGdQc1ZpZDAwLU1oVWdOUlBiSG1sQmFNWi1VUTZvSXZuNXJfVGdVT1MtTUhlSURQT1AyM01mM01mZDlOa3ZEOV9OcHJhOUlmS21FSFhycEZYcURlbGl5X3B4SkhBTVFYR2xGMVAxNF83UUtCd2hRQlQ2a1Z3a3ZQYXZYYWFTV0VqY3lWRDZ5S082dEY4OUp1UVo1SjZDTFRYbXFjU012TEhlbG5POTI1V1FoN0lGRmpzTzM3dDB5SWM3YmM3SzRSU2ZjWEU5TXJlRDh1WWluSXBXdFlQWmhJMW5JQ3R3bmNXNURPTnNfRnJVWmxuR2F1S0t6SXZu?oc=5",
+    "title": "Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash - 24/7 Wall St.｜亿万富翁 Ray Dalio 称 2019 年黄金“降低风险、提高回报”。当时 10 万美元的黄金现在约为 252,000 美元，在 2020 年崩盘中几乎没有下滑 - 24/7 Wall St.",
+    "summary": "【中文译文】亿万富翁 Ray Dalio 称 2019 年黄金“降低风险、提高回报”。当时 10 万美元的黄金现在约为 252,000 美元，在 2020 年崩盘中几乎没有下滑 - 24/7 Wall St.（信源：24/7 Wall St.）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "桥水基金",
+      "Ray Dalio",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构桥水基金在「24/7 Wall St.」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：亿万富翁 Ray Dalio 称 2019 年黄金“降低风险、提高回报”。当时 10 万美元的黄金现在约为 252,000 美元，在 2020 年崩盘中几乎没有下滑 - 24/7 Wall St.（原文：Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash - 24/7 Wall St.）",
+      "传播路径：桥水基金经由「24/7 Wall St.」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】亿万富翁 Ray Dalio 称 2019 年黄金“降低风险、提高回报”。当时 10 万美元的黄金现在约为 252,000 美元，在 2020 年崩盘中几乎没有下滑 - 24/7 Wall St.（信源：24/7 Wall St.）"
+    ],
+    "quote": "“亿万富翁 Ray Dalio 称 2019 年黄金“降低风险、提高回报”。当时 10 万美元的黄金现在约为 252,000 美元，在 2020 年崩盘中几乎没有下滑 - 24/7 Wall St.” / “Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash - 24/7 Wall St.” —— 摘自 24/7 Wall St.",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-e711e7f4",
+    "date": "2026-12-21",
+    "timeSlot": "21:30",
+    "orgId": "blackrock",
+    "actionType": "media",
+    "sourceName": "Bloomberg.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
+    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg.com｜从太平洋投资管理公司 (Pimco) 到贝莱德 (BlackRock)，2027 年新兴市场的顶级交易 - Bloomberg.com",
+    "summary": "【中文译文】从太平洋投资管理公司 (Pimco) 到贝莱德 (BlackRock)，2027 年新兴市场的顶级交易 - Bloomberg.com（信源：Bloomberg.com）",
+    "signalTag": "媒体聚焦·贝莱德",
+    "entities": [
+      "贝莱德",
+      "BlackRock"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构贝莱德在「Bloomberg.com」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：从太平洋投资管理公司 (Pimco) 到贝莱德 (BlackRock)，2027 年新兴市场的顶级交易 - Bloomberg.com（原文：From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg.com）",
+      "传播路径：贝莱德经由「Bloomberg.com」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】从太平洋投资管理公司 (Pimco) 到贝莱德 (BlackRock)，2027 年新兴市场的顶级交易 - Bloomberg.com（信源：Bloomberg.com）"
+    ],
+    "quote": "“从太平洋投资管理公司 (Pimco) 到贝莱德 (BlackRock)，2027 年新兴市场的顶级交易 - Bloomberg.com” / “From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg.com” —— 摘自 Bloomberg.com",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-aa339f43",
+    "date": "2026-12-21",
+    "timeSlot": "21:04",
+    "orgId": "efund",
+    "actionType": "event",
+    "sourceName": "搜狐网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXpPNkJsVWF6N0xXM2RlSUhuY2JkLWlrNFo1ZXZFZjRhRDc5TmU5VkZyekR3V2UtQjhWRVp3UVhOYkdfYnAzNXRCT1dOYnFGdDBsX0xaX05wN0xNNC1WWVVWWm95aFVTZ21LMEY3TzhjbzRxTHV1dHpFRmJvQUZCSzZpRDloM2p4?oc=5",
+    "title": "集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网",
+    "summary": "围绕「集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网」，易方达基金通过搜狐网释放最新品牌与投研动向。",
+    "signalTag": "市场活动·易方达基金",
+    "entities": [
+      "易方达基金",
+      "易方达"
+    ],
+    "formatMeta": "活动 / 路演 / 峰会",
+    "context": "监测到易方达基金在「搜狐网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网",
+      "传播路径：易方达基金经由「搜狐网」发声，通过策略会、海外峰会、圆桌或品牌赞助活动增强机构影响力。",
+      "内容要点：围绕「集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网」，易方达基金通过搜狐网释放最新品牌与投研动向。"
+    ],
+    "quote": "“集体大动作！易方达、华夏、富国、嘉实、兴证全球、摩根、财通资管等出手，基金圈悄然流行“线下快闪”活动，新规倒逼营销回归实体场景 - 搜狐网” —— 摘自 搜狐网",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-254f3012",
+    "date": "2026-12-21",
+    "timeSlot": "19:06",
+    "orgId": "bosera",
+    "actionType": "media",
+    "sourceName": "中财网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwdHR1VEdaUHhRb3Eyd1d5MTFTZjBkaHNiUHRZUG9iOHZ2VDc4cWNGX3lYejVWZ2xQRDZGc0lqVWpDR3AxNWdBdXFzaV9FTm5Uc1FVSTRR?oc=5",
+    "title": "新能源车ETF博时 (159824): 关于博时基金管理有限公司旗下部分基金终止广发证券股份有限公司为流动性服务商 - 中财网",
+    "summary": "围绕「新能源车ETF博时 (159824): 关于博时基金管理有限公司旗下部分基金终止广发证券股份有限公司为流动性服务商 - 中财网」，博时基金通过中财网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "博时基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到博时基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：新能源车ETF博时 (159824): 关于博时基金管理有限公司旗下部分基金终止广发证券股份有限公司为流动性服务商 - 中财网",
+      "传播路径：博时基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「新能源车ETF博时 (159824): 关于博时基金管理有限公司旗下部分基金终止广发证券股份有限公司为流动性服务商 - 中财网」，博时基金通过中财网释放最新品牌与投研动向。"
+    ],
+    "quote": "“新能源车ETF博时 (159824): 关于博时基金管理有限公司旗下部分基金终止广发证券股份有限公司为流动性服务商 - 中财网” —— 摘自 中财网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-4d56f8c5",
+    "date": "2026-12-21",
+    "timeSlot": "19:06",
+    "orgId": "htffund",
+    "actionType": "media",
+    "sourceName": "中财网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1YlJlc2twZzkxaWFhNGtsQS1lMVotdGZ5VE03eXJYdWEwY0F5TGk1RVpoVlI5TVRKazZjcWlfRF8xeEhObG5CY2FSZndKYmFySVJRTlNn?oc=5",
+    "title": "汇添富MSCI美国50交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示公告- CFi.CN 中财网 - 中财网",
+    "summary": "围绕「汇添富MSCI美国50交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示公告- CFi.CN 中财网 - 中财网」，汇添富基金通过中财网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "汇添富基金",
+      "汇添富",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到汇添富基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：汇添富MSCI美国50交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示公告- CFi.CN 中财网 - 中财网",
+      "传播路径：汇添富基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「汇添富MSCI美国50交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示公告- CFi.CN 中财网 - 中财网」，汇添富基金通过中财网释放最新品牌与投研动向。"
+    ],
+    "quote": "“汇添富MSCI美国50交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示公告- CFi.CN 中财网 - 中财网” —— 摘自 中财网",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-e45a5c80",
+    "date": "2026-12-21",
+    "timeSlot": "19:06",
+    "orgId": "htffund",
+    "actionType": "media",
+    "sourceName": "中财网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoenE5cFMtSXh3QWNtZWY1SzI4b2xhb1poRE1XeWFrNDhpM2ZCb0JwV0E2LU0zbFdrRmltaC05SDhOX2dRMlJYQ1RZVFhvcGloV2N4d1h3?oc=5",
+    "title": "汇添富纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告- CFi.CN 中财网 - 中财网",
+    "summary": "围绕「汇添富纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告- CFi.CN 中财网 - 中财网」，汇添富基金通过中财网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "汇添富基金",
+      "汇添富",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到汇添富基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：汇添富纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告- CFi.CN 中财网 - 中财网",
+      "传播路径：汇添富基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「汇添富纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告- CFi.CN 中财网 - 中财网」，汇添富基金通过中财网释放最新品牌与投研动向。"
+    ],
+    "quote": "“汇添富纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告- CFi.CN 中财网 - 中财网” —— 摘自 中财网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-00c411d1",
+    "date": "2026-12-21",
+    "timeSlot": "18:45",
+    "orgId": "duquesne",
+    "actionType": "media",
+    "sourceName": "The Motley Fool",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzdiTHdVTmtWVkFiby1OOHpTR2hqMktSTFJVaDlyS2U1LWZuTDBweWh0ZlpLNk9BZ01uaDdZcEozQ3JucE5VLVRRdXQtM2pEd0JqelhfM19kOHFDV0hUT1ZYUUd4ZmVQTFZtclRoUHZldkFxV0xuZmk0MWxSLXVSbldJVmNrZmFzR3RXeWtDM0lpZTZmckpEaFQwa1pVMDBTcU9IWHM4QUhLdnVhWlp3WU9jVmFGUXBJaVAxbXd5T1F5ZWZaZ0dsTlN5Q3NuSG4xYTlBdFlrNkJMR1BTWWxGT09SbWlQNmhHdWdKRFlEU0g?oc=5",
+    "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - The Motley Fool｜斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 尚未返回 Nvidia。但他刚刚在这个高增长的人工智能大户中建了一个头寸。 - 杂七杂八的傻瓜",
+    "summary": "【中文译文】斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 尚未返回 Nvidia。但他刚刚在这个高增长的人工智能大户中建了一个头寸。 - 杂七杂八的傻瓜（信源：The Motley Fool）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Duquesne Family Office",
+      "Druckenmiller",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Duquesne Family Office在「The Motley Fool」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 尚未返回 Nvidia。但他刚刚在这个高增长的人工智能大户中建了一个头寸。 - 杂七杂八的傻瓜（原文：Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - The Motley Fool）",
+      "传播路径：Duquesne Family Office经由「The Motley Fool」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 尚未返回 Nvidia。但他刚刚在这个高增长的人工智能大户中建了一个头寸。 - 杂七杂八的傻瓜（信源：The Motley Fool）"
+    ],
+    "quote": "“斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 尚未返回 Nvidia。但他刚刚在这个高增长的人工智能大户中建了一个头寸。 - 杂七杂八的傻瓜” / “Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. - The Motley Fool” —— 摘自 The Motley Fool",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-5cf80f5f",
+    "date": "2026-12-21",
+    "timeSlot": "17:27",
+    "orgId": "chinaamc",
+    "actionType": "media",
+    "sourceName": "手机新浪网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56OEdLWmVMcmg2dXFqQ3luOUlTRWZZQ1dnZkNSZlpEQlZWei1Vbk5SY3JFTHljc3QtMUxXdVRPSmRUaGFLVGpfcXpZUQ?oc=5",
+    "title": "华夏基金旗下华夏恒生ETF暂停申购赎回业务 - 手机新浪网",
+    "summary": "围绕「华夏基金旗下华夏恒生ETF暂停申购赎回业务 - 手机新浪网」，华夏基金通过手机新浪网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "华夏基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到华夏基金在「手机新浪网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：华夏基金旗下华夏恒生ETF暂停申购赎回业务 - 手机新浪网",
+      "传播路径：华夏基金经由「手机新浪网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「华夏基金旗下华夏恒生ETF暂停申购赎回业务 - 手机新浪网」，华夏基金通过手机新浪网释放最新品牌与投研动向。"
+    ],
+    "quote": "“华夏基金旗下华夏恒生ETF暂停申购赎回业务 - 手机新浪网” —— 摘自 手机新浪网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-d7f5459a",
+    "date": "2026-12-21",
+    "timeSlot": "13:24",
+    "orgId": "bailliegifford",
+    "actionType": "media",
+    "sourceName": "scanx.trade",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ293OVBjNVNfeHJqSEZ3S2pmeTE2SEx3MG82bkxMRVFDZVBOd0dwNlNFdThJMDVoUmkwMGRoNldMcXM1X0h5ZUxqbWdYdnpCbldUeTRqZ2hsT3FyaVhhZXY4bmdobDU3T2x3NktraS01X0pjRlh1Qm5fV1lJM294dkRzQnUtWVhwWktlTXY2LXRwTDVJS3lkNDFRdW10OTl6bjVrUzY4dDk0RUs4d0hqOW1xUQ?oc=5",
+    "title": "Dixon Technologies meets Baillie Gifford in one-on-one session - scanx.trade｜Dixon Technologies 与 Baillie Gifford 进行一对一会议 - scanx.trade",
+    "summary": "【中文译文】Dixon Technologies 与 Baillie Gifford 进行一对一会议 - scanx.trade（信源：scanx.trade）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Baillie Gifford",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Baillie Gifford在「scanx.trade」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：Dixon Technologies 与 Baillie Gifford 进行一对一会议 - scanx.trade（原文：Dixon Technologies meets Baillie Gifford in one-on-one session - scanx.trade）",
+      "传播路径：Baillie Gifford经由「scanx.trade」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】Dixon Technologies 与 Baillie Gifford 进行一对一会议 - scanx.trade（信源：scanx.trade）"
+    ],
+    "quote": "“Dixon Technologies 与 Baillie Gifford 进行一对一会议 - scanx.trade” / “Dixon Technologies meets Baillie Gifford in one-on-one session - scanx.trade” —— 摘自 scanx.trade",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-085e8615",
+    "date": "2026-12-21",
+    "timeSlot": "12:19",
+    "orgId": "blackrock",
+    "actionType": "media",
+    "sourceName": "BlackRock",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWRZeHZyS0ljRkhtbl9McW9nV0l5N2pLOUpCTkpwcEYxWjAwMDRaUjJZOXR0UkVXUEZ0VjNONER2VF95WHd2bkR4RTZYc3UyTUR1LWNTUWxEM0hUZlE0cVZOa09JM2g0UzUyOUk4TEtiVGJkWjBtamlFOEhoMUNtZ0RHblNUQjB1RUQ3N0RpeEljR28wOVlYcGRGa0o0Vy1E?oc=5",
+    "title": "California Municipals: Attractive Income Potential - BlackRock｜加州市政：有吸引力的收入潜力 - BlackRock",
+    "summary": "【中文译文】加州市政：有吸引力的收入潜力 - BlackRock（信源：BlackRock）",
+    "signalTag": "媒体聚焦·贝莱德",
+    "entities": [
+      "贝莱德",
+      "BlackRock"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构贝莱德在「BlackRock」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：加州市政：有吸引力的收入潜力 - BlackRock（原文：California Municipals: Attractive Income Potential - BlackRock）",
+      "传播路径：贝莱德经由「BlackRock」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】加州市政：有吸引力的收入潜力 - BlackRock（信源：BlackRock）"
+    ],
+    "quote": "“加州市政：有吸引力的收入潜力 - BlackRock” / “California Municipals: Attractive Income Potential - BlackRock” —— 摘自 BlackRock",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-965e940b",
+    "date": "2026-12-21",
+    "timeSlot": "06:50",
+    "orgId": "chinaamc",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWDNrLXlSYm5lSWhnTnE4NHNKVExfQUlVVmc3eVhjZVMtaWU0YTdjQjNUclYxUlc2TENzbERSNnNsanIzbDRTSk41djhOWFZ6NjBWZ1g0R3d4ZFQyZnVBeG13?oc=5",
+    "title": "12月18日汽车零部件ETF华夏基金份额增加100万份，重仓股汇川技术、福耀玻璃、三花智控_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日汽车零部件ETF华夏基金份额增加100万份，重仓股汇川技术、福耀玻璃、三花智控_基金提醒_雷达 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "华夏基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到华夏基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日汽车零部件ETF华夏基金份额增加100万份，重仓股汇川技术、福耀玻璃、三花智控_基金提醒_雷达 - 证券之星",
+      "传播路径：华夏基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日汽车零部件ETF华夏基金份额增加100万份，重仓股汇川技术、福耀玻璃、三花智控_基金提醒_雷达 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日汽车零部件ETF华夏基金份额增加100万份，重仓股汇川技术、福耀玻璃、三花智控_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-d6b1a368",
+    "date": "2026-12-21",
+    "timeSlot": "06:50",
+    "orgId": "chinaamc",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wbXZRX2UtdnpzS28zSklRQlBlWXJJSU1ZejFpV29YMnJuMVpwdUtVaTNGOXNHeEYyNXlzcnRqeVVrWldDLVdFVUFzSjhQTlByMUluSFNIVnl4TDBUSzVXZVdR?oc=5",
+    "title": "12月18日半导体设备ETF华夏基金份额增加2700万份，重仓股中微公司、北方华创、拓荆科技 - 证券之星",
+    "summary": "围绕「12月18日半导体设备ETF华夏基金份额增加2700万份，重仓股中微公司、北方华创、拓荆科技 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "华夏基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到华夏基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日半导体设备ETF华夏基金份额增加2700万份，重仓股中微公司、北方华创、拓荆科技 - 证券之星",
+      "传播路径：华夏基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日半导体设备ETF华夏基金份额增加2700万份，重仓股中微公司、北方华创、拓荆科技 - 证券之星」，华夏基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日半导体设备ETF华夏基金份额增加2700万份，重仓股中微公司、北方华创、拓荆科技 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-af74253e",
+    "date": "2026-12-21",
+    "timeSlot": "06:40",
+    "orgId": "fullgoal",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGLTJxVmxER0lYSGotWFRnMTZDOXhyZmFPV3FkNU5qTkducUdQS0JSNEEyVGlENmNHOUc3dHlHeEtEa293OVItREhFNUpMbnZSWWd1MFdwMEFUUkYwRzRRWG1R?oc=5",
+    "title": "12月18日红利低波ETF富国基金份额增加200万份，重仓股南京银行、上海银行、平安银行_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日红利低波ETF富国基金份额增加200万份，重仓股南京银行、上海银行、平安银行_基金提醒_雷达 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·红利与现金流",
+    "entities": [
+      "富国基金",
+      "红利与现金流",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到富国基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日红利低波ETF富国基金份额增加200万份，重仓股南京银行、上海银行、平安银行_基金提醒_雷达 - 证券之星",
+      "传播路径：富国基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日红利低波ETF富国基金份额增加200万份，重仓股南京银行、上海银行、平安银行_基金提醒_雷达 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日红利低波ETF富国基金份额增加200万份，重仓股南京银行、上海银行、平安银行_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-5823b705",
+    "date": "2026-12-21",
+    "timeSlot": "06:40",
+    "orgId": "gffund",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CNU1lNlZ1WVFKUEZneE1qMVA4bjY4ZEpha1dQOU8zZWtkYldFd1I5S3czZGVWTjVBdWVPVzRweUVHdExvR2U5d1o0M2dmekZSOUJod19NS2J2OUtoaFpIcEF3?oc=5",
+    "title": "12月18日通信ETF广发基金份额增加1200万份，重仓股新易盛、中际旭创、天孚通信_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日通信ETF广发基金份额增加1200万份，重仓股新易盛、中际旭创、天孚通信_基金提醒_雷达 - 证券之星」，广发基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "广发基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到广发基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日通信ETF广发基金份额增加1200万份，重仓股新易盛、中际旭创、天孚通信_基金提醒_雷达 - 证券之星",
+      "传播路径：广发基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日通信ETF广发基金份额增加1200万份，重仓股新易盛、中际旭创、天孚通信_基金提醒_雷达 - 证券之星」，广发基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日通信ETF广发基金份额增加1200万份，重仓股新易盛、中际旭创、天孚通信_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-dae3b13d",
+    "date": "2026-12-21",
+    "timeSlot": "06:39",
+    "orgId": "jsfund",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iX2Z2ZTZNaHpHaU5tR0VtNFpFRDBkTHhvcUtUS1FDcXVCd2w5dEZjM1l3a0N5M2NGYzVNdFJKTDRNZDRRUXA4bEwzMlBQS0ZqNjNaNzVBdWJUc3hmYVF5Z1BB?oc=5",
+    "title": "12月18日创业板50ETF嘉实基金份额减少300万份，重仓股宁德时代、中际旭创、新易盛_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日创业板50ETF嘉实基金份额减少300万份，重仓股宁德时代、中际旭创、新易盛_基金提醒_雷达 - 证券之星」，嘉实基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "嘉实基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到嘉实基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日创业板50ETF嘉实基金份额减少300万份，重仓股宁德时代、中际旭创、新易盛_基金提醒_雷达 - 证券之星",
+      "传播路径：嘉实基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日创业板50ETF嘉实基金份额减少300万份，重仓股宁德时代、中际旭创、新易盛_基金提醒_雷达 - 证券之星」，嘉实基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日创业板50ETF嘉实基金份额减少300万份，重仓股宁德时代、中际旭创、新易盛_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-8cbc2d3b",
+    "date": "2026-12-21",
+    "timeSlot": "06:37",
+    "orgId": "fullgoal",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53c3BUYlJ6U3hLMXdVS1pKcnFTMUJRaFdBUWp3ODI0cllYZW1MWW1zT1hYQ3pGMXhWSTg1R1VjZzNVZVEySExzbjZYYWNsRkktaTVTQWxQRUFiZklMZ3ZFOG9R?oc=5",
+    "title": "12月18日机器人ETF富国基金份额增加800万份，重仓股双环传动、领益智造、机器人_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日机器人ETF富国基金份额增加800万份，重仓股双环传动、领益智造、机器人_基金提醒_雷达 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "富国基金",
+      "AI算力与应用",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到富国基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日机器人ETF富国基金份额增加800万份，重仓股双环传动、领益智造、机器人_基金提醒_雷达 - 证券之星",
+      "传播路径：富国基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日机器人ETF富国基金份额增加800万份，重仓股双环传动、领益智造、机器人_基金提醒_雷达 - 证券之星」，富国基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日机器人ETF富国基金份额增加800万份，重仓股双环传动、领益智造、机器人_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-8936777c",
+    "date": "2026-12-21",
+    "timeSlot": "06:35",
+    "orgId": "bosera",
+    "actionType": "media",
+    "sourceName": "证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1dnZwNzlnZDVDZ01fZEhsd2pnUmNIWndpTi11eXFGajNhQ0VGWnQxZXVxOEJpWHJiUUo2S0lXalR1UHRLUmdNMDRVWjA5ckZHT002OUFTYzFDaUJPUS0zXzRR?oc=5",
+    "title": "12月18日工业有色ETF博时基金份额减少300万份，重仓股洛阳钼业、北方稀土、中国铝业_基金提醒_雷达 - 证券之星",
+    "summary": "围绕「12月18日工业有色ETF博时基金份额减少300万份，重仓股洛阳钼业、北方稀土、中国铝业_基金提醒_雷达 - 证券之星」，博时基金通过证券之星释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "博时基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到博时基金在「证券之星」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日工业有色ETF博时基金份额减少300万份，重仓股洛阳钼业、北方稀土、中国铝业_基金提醒_雷达 - 证券之星",
+      "传播路径：博时基金经由「证券之星」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日工业有色ETF博时基金份额减少300万份，重仓股洛阳钼业、北方稀土、中国铝业_基金提醒_雷达 - 证券之星」，博时基金通过证券之星释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日工业有色ETF博时基金份额减少300万份，重仓股洛阳钼业、北方稀土、中国铝业_基金提醒_雷达 - 证券之星” —— 摘自 证券之星",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-09fc208c",
+    "date": "2026-12-21",
+    "timeSlot": "01:58",
+    "orgId": "duquesne",
+    "actionType": "media",
+    "sourceName": "24/7 Wall St.",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZTFpdHN4RDItQUhpWkhkQU9nYnhOaDNKWC04N1h2Wk9BdW5tWnBXcjlIVmZuWFVjbmxvNG5BaERsU0pUdUk1MGFyUm11bEFESkMyRjVXOUUyVzRiTE52UDMxLUFXRW14djRNZGxSUS1PR3M4OGJmWUl0aWRSdjU2V2s0OWtQWk1YMG5feTVMSFB4c285VkJUR2w2bWM2UE9qcW5UNEVtM19pM3RkUml6MmpwQVZWTWpuNFV1aE5Tc0VuRk9oa2s5ZFBoQ19hUHVBb1J6a1JEN1o1Q1BzSVl5cWo3M2FGS2t0ZDNSRHNDMG9rVjlMcU9VMlZnMA?oc=5",
+    "title": "Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It's Sliding 5% on Micron's Demand Warning - 24/7 Wall St.｜斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 在第三季度增持了西部数据 (Western Digital) 股份。今天美光发出需求警告，股价下跌 5% - 24/7 Wall St.",
+    "summary": "【中文译文】斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 在第三季度增持了西部数据 (Western Digital) 股份。今天美光发出需求警告，股价下跌 5% - 24/7 Wall St.（信源：24/7 Wall St.）",
+    "signalTag": "媒体聚焦·Duquesne Family Office",
+    "entities": [
+      "Duquesne Family Office",
+      "Druckenmiller"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Duquesne Family Office在「24/7 Wall St.」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 在第三季度增持了西部数据 (Western Digital) 股份。今天美光发出需求警告，股价下跌 5% - 24/7 Wall St.（原文：Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It's Sliding 5% on Micron's Demand Warning - 24/7 Wall St.）",
+      "传播路径：Duquesne Family Office经由「24/7 Wall St.」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 在第三季度增持了西部数据 (Western Digital) 股份。今天美光发出需求警告，股价下跌 5% - 24/7 Wall St.（信源：24/7 Wall St.）"
+    ],
+    "quote": "“斯坦利·德鲁肯米勒 (Stanley Druckenmiller) 在第三季度增持了西部数据 (Western Digital) 股份。今天美光发出需求警告，股价下跌 5% - 24/7 Wall St.” / “Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It's Sliding 5% on Micron's Demand Warning - 24/7 Wall St.” —— 摘自 24/7 Wall St.",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-d2a354ac",
+    "date": "2026-12-21",
+    "timeSlot": "00:02",
+    "orgId": "capitalgroup",
+    "actionType": "opinion",
+    "sourceName": "TradingView",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzhEVHhYTkVsSVpNbG5JR3hjT2Z4Y0twd252bllYYUwwWnlhczR0c29Qc3RKbkY3VW51eTM3bmVlZk1VY0ZZTzI5V3U5R2FCbTRHSnV0N1gxQ1lCcnJGZ0FqVUpYcFo2UlN4enhOT3JoZ2VXVHdYWVIwR0J4bTV0UUdFQlVneXphRjZCb0k5NzZpX1haS1JwQmtsQWZtcC1uNTBseElPMkxpZmpyVVE?oc=5",
+    "title": "DSV A/S (DSV) Reports Capital Group Stake Below 5% - TradingView｜DSV A/S (DSV) 报告 Capital Group 持股低于 5% - TradingView",
+    "summary": "【中文译文】DSV A/S (DSV) 报告 Capital Group 持股低于 5% - TradingView（信源：TradingView）",
+    "signalTag": "观点输出·Capital Group",
+    "entities": [
+      "Capital Group"
+    ],
+    "formatMeta": "观点专栏 / 研究简报",
+    "context": "监测到海外机构Capital Group在「TradingView」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：DSV A/S (DSV) 报告 Capital Group 持股低于 5% - TradingView（原文：DSV A/S (DSV) Reports Capital Group Stake Below 5% - TradingView）",
+      "传播路径：Capital Group经由「TradingView」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
+      "内容要点：【中文译文】DSV A/S (DSV) 报告 Capital Group 持股低于 5% - TradingView（信源：TradingView）"
+    ],
+    "quote": "“DSV A/S (DSV) 报告 Capital Group 持股低于 5% - TradingView” / “DSV A/S (DSV) Reports Capital Group Stake Below 5% - TradingView” —— 摘自 TradingView",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-f1343f40",
+    "date": "2026-12-21",
+    "timeSlot": "23:43",
+    "orgId": "wellington",
+    "actionType": "media",
+    "sourceName": "Citywire",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3lGWWFFOFppOFd0dm9uLVNRRDhVZExRV2NxZmo2cmI3Rmd1dE9BRkRtck11RU5qN3NMVW5aVXh4U3QyMGhMU2NDcEZ5TTRrZGtPTTgzX2xFWURYaEFfb3VlRFFlTmgwSkFqNkVWS21NN0ZUNTEtc3hEaDE2UWhxaU9TUTNHakkxRTRQclhpTVVCU2tGelFfR0J5VEpNenYwc1h2aHRVOGg1UVE?oc=5",
+    "title": "Schwab expands board, adding ex-Wellington prez as new director - Citywire｜施瓦布扩大董事会规模，任命前惠灵顿总统为新董事 - Citywire",
+    "summary": "【中文译文】施瓦布扩大董事会规模，任命前惠灵顿总统为新董事 - Citywire（信源：Citywire）",
+    "signalTag": "媒体聚焦·Wellington Management",
+    "entities": [
+      "Wellington Management",
+      "Wellington"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Wellington Management在「Citywire」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：施瓦布扩大董事会规模，任命前惠灵顿总统为新董事 - Citywire（原文：Schwab expands board, adding ex-Wellington prez as new director - Citywire）",
+      "传播路径：Wellington Management经由「Citywire」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】施瓦布扩大董事会规模，任命前惠灵顿总统为新董事 - Citywire（信源：Citywire）"
+    ],
+    "quote": "“施瓦布扩大董事会规模，任命前惠灵顿总统为新董事 - Citywire” / “Schwab expands board, adding ex-Wellington prez as new director - Citywire” —— 摘自 Citywire",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-eeeb8903",
+    "date": "2026-12-21",
+    "timeSlot": "22:59",
+    "orgId": "igwf",
+    "actionType": "opinion",
+    "sourceName": "观点网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkVkxwOHhzWG9lMFlUUXdFams2WUxpamFrd19GUTBhX3dHS3NNaDExNkVEUldiYnVsSDh5SjlQSDlvbTlyQmJfZ05idll4dVRtbVlQSnlhd0JnU0p3dmo5ODF3?oc=5",
+    "title": "景顺长城科技军团发布2027年度展望 看多AI并纳入红利内需配置 - 观点网",
+    "summary": "围绕「景顺长城科技军团发布2027年度展望 看多AI并纳入红利内需配置 - 观点网」，景顺长城基金通过观点网释放最新品牌与投研动向。",
+    "signalTag": "观点输出·AI算力与应用",
+    "entities": [
+      "景顺长城基金",
+      "景顺长城",
+      "AI算力与应用",
+      "红利与现金流"
+    ],
+    "formatMeta": "观点专栏 / 研究简报",
+    "context": "监测到景顺长城基金在「观点网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：景顺长城科技军团发布2027年度展望 看多AI并纳入红利内需配置 - 观点网",
+      "传播路径：景顺长城基金经由「观点网」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
+      "内容要点：围绕「景顺长城科技军团发布2027年度展望 看多AI并纳入红利内需配置 - 观点网」，景顺长城基金通过观点网释放最新品牌与投研动向。"
+    ],
+    "quote": "“景顺长城科技军团发布2027年度展望 看多AI并纳入红利内需配置 - 观点网” —— 摘自 观点网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-c1505e8a",
+    "date": "2026-12-21",
+    "timeSlot": "19:48",
+    "orgId": "fullgoal",
+    "actionType": "media",
+    "sourceName": "中财网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuMkhlenVZYnByWkhmcmNfZDkydnJjMDNhS0VFTHVXOTJidEVjMFB2aHFHSzRvZFlZajVPZWRXX1QtNkZONDlXU3VCMU40Q3phU0MtVG1B?oc=5",
+    "title": "医药增强LOF (161035): 富国基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网",
+    "summary": "围绕「医药增强LOF (161035): 富国基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网」，富国基金通过中财网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·富国基金",
+    "entities": [
+      "富国基金"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到富国基金在「中财网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：医药增强LOF (161035): 富国基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网",
+      "传播路径：富国基金经由「中财网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「医药增强LOF (161035): 富国基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网」，富国基金通过中财网释放最新品牌与投研动向。"
+    ],
+    "quote": "“医药增强LOF (161035): 富国基金管理有限公司关于旗下基金投资关联方承销期内承销证券 - 中财网” —— 摘自 中财网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-dc11df8e",
+    "date": "2026-12-21",
+    "timeSlot": "19:30",
+    "orgId": "wellington",
+    "actionType": "opinion",
+    "sourceName": "TradingView",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWpfNGN3T0lqWVdYR1EzUDFjMW44amZUSkNHbmpwMndqS2c3UEVOUnFDaXViRGdCSHZMYTJuc19WcDJWVmJTcTJJbFNrclZYbW5tWHlkN3ZKb0hPd3BRanZNMnlXVFJjTFBrMjBPYzdOUGd1VUlSUjlaR2pMRjQ1ZWdOM0lCa1o4YWdoTWdfMFJnYk5JMTNpcTlGVUdsbGtVN3BjMEllVGlMRnhyd2hDN2J3b1Bna2dXNU9OTk1MSy02UQ?oc=5",
+    "title": "ADMIRAL GROUP PLC (ADM) Wellington Management Reports 5.02% Stake - TradingView｜ADMIRAL GROUP PLC (ADM) Wellington 管理层报告持有 5.02% 股份 - TradingView",
+    "summary": "【中文译文】ADMIRAL GROUP PLC (ADM) Wellington 管理层报告持有 5.02% 股份 - TradingView（信源：TradingView）",
+    "signalTag": "观点输出·Wellington Management",
+    "entities": [
+      "Wellington Management",
+      "Wellington"
+    ],
+    "formatMeta": "观点专栏 / 研究简报",
+    "context": "监测到海外机构Wellington Management在「TradingView」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：ADMIRAL GROUP PLC (ADM) Wellington 管理层报告持有 5.02% 股份 - TradingView（原文：ADMIRAL GROUP PLC (ADM) Wellington Management Reports 5.02% Stake - TradingView）",
+      "传播路径：Wellington Management经由「TradingView」发声，通过公开专栏/展望报告/Thought Leadership 强化投研框架与品牌心智。",
+      "内容要点：【中文译文】ADMIRAL GROUP PLC (ADM) Wellington 管理层报告持有 5.02% 股份 - TradingView（信源：TradingView）"
+    ],
+    "quote": "“ADMIRAL GROUP PLC (ADM) Wellington 管理层报告持有 5.02% 股份 - TradingView” / “ADMIRAL GROUP PLC (ADM) Wellington Management Reports 5.02% Stake - TradingView” —— 摘自 TradingView",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-28e97db5",
+    "date": "2026-12-21",
+    "timeSlot": "18:19",
+    "orgId": "efund",
+    "actionType": "media",
+    "sourceName": "凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xZUxJTHVJWjBPSU9xUXNVSXBiblp5dnhIQWwyR1FCeTAyQU1VekZzcDJPRlZOWDFUSlZJRzJBakxPYkdYT3dVZWNoZEI?oc=5",
+    "title": "“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 凤凰网",
+    "summary": "围绕「“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 凤凰网」，易方达基金通过凤凰网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·红利与现金流",
+    "entities": [
+      "易方达基金",
+      "易方达",
+      "红利与现金流",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到易方达基金在「凤凰网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 凤凰网",
+      "传播路径：易方达基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 凤凰网」，易方达基金通过凤凰网释放最新品牌与投研动向。"
+    ],
+    "quote": "““红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 凤凰网” —— 摘自 凤凰网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-393fd860",
+    "date": "2026-12-21",
+    "timeSlot": "17:55",
+    "orgId": "efund",
+    "actionType": "media",
+    "sourceName": "财联社",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BRVlvUHRYVXlCTC1fZWpCaGN5NzU5VktsX2VTSlJxX3p0WHg1R0NxVDlzZ01QLUZRZHVPMEtpaTh5NGFiclowcw?oc=5",
+    "title": "“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 财联社",
+    "summary": "围绕「“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 财联社」，易方达基金通过财联社释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·红利与现金流",
+    "entities": [
+      "易方达基金",
+      "易方达",
+      "红利与现金流",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到易方达基金在「财联社」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 财联社",
+      "传播路径：易方达基金经由「财联社」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「“红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 财联社」，易方达基金通过财联社释放最新品牌与投研动向。"
+    ],
+    "quote": "““红利+”策略指数逆势收涨，红利低波ETF易方达（563020）连续3日获资金加码 - 财联社” —— 摘自 财联社",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-bca625ab",
+    "date": "2026-12-21",
+    "timeSlot": "16:41",
+    "orgId": "igwf",
+    "actionType": "media",
+    "sourceName": "凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13SFhhbW93V3d0MHp5VU42SFk2OGpCRlFIbUgtRWhkS2ZTQzZCTVFEQkh6TWV6ZS15ZjNiWmloaGxkZDVPYWV6Si1zOG0?oc=5",
+    "title": "12月18日上海贝岭涨5.93%，景顺长城中证500行业中性低波动指数A基金重仓该股 - 凤凰网",
+    "summary": "围绕「12月18日上海贝岭涨5.93%，景顺长城中证500行业中性低波动指数A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "景顺长城基金",
+      "景顺长城",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到景顺长城基金在「凤凰网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：12月18日上海贝岭涨5.93%，景顺长城中证500行业中性低波动指数A基金重仓该股 - 凤凰网",
+      "传播路径：景顺长城基金经由「凤凰网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「12月18日上海贝岭涨5.93%，景顺长城中证500行业中性低波动指数A基金重仓该股 - 凤凰网」，景顺长城基金通过凤凰网释放最新品牌与投研动向。"
+    ],
+    "quote": "“12月18日上海贝岭涨5.93%，景顺长城中证500行业中性低波动指数A基金重仓该股 - 凤凰网” —— 摘自 凤凰网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-acdd332b",
+    "date": "2026-12-21",
+    "timeSlot": "15:34",
+    "orgId": "gffund",
+    "actionType": "media",
+    "sourceName": "腾讯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LTVdLRldJdWtqVGJhUFFyZ3BJRlhzLXkxRGtlV1JHeHIyck5oaGEybnNmS1E3UHhmOGtMVkRvcnBEaXpGWkhYZkE0bmcxYnVfT05JZWxR?oc=5",
+    "title": "广发基金的中概互联ETF广发（159605）跌1.2% - 腾讯新闻",
+    "summary": "围绕「广发基金的中概互联ETF广发（159605）跌1.2% - 腾讯新闻」，广发基金通过腾讯新闻释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "广发基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到广发基金在「腾讯新闻」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：广发基金的中概互联ETF广发（159605）跌1.2% - 腾讯新闻",
+      "传播路径：广发基金经由「腾讯新闻」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「广发基金的中概互联ETF广发（159605）跌1.2% - 腾讯新闻」，广发基金通过腾讯新闻释放最新品牌与投研动向。"
+    ],
+    "quote": "“广发基金的中概互联ETF广发（159605）跌1.2% - 腾讯新闻” —— 摘自 腾讯新闻",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-4b0032fc",
+    "date": "2026-12-21",
+    "timeSlot": "15:34",
+    "orgId": "jsfund",
+    "actionType": "media",
+    "sourceName": "腾讯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45SjR2OHBSdDF0QldmTFJ3ejN1d1FNWGZoLUhOeE9IQUZpeW5RdzJ4X3dHRWQ2UkNBMUVVdkxpRVBnTi13djlOQWVURU0wamZoeEN2dFZ3?oc=5",
+    "title": "嘉实基金的软件ETF嘉实（159852）跌1.6% - 腾讯新闻",
+    "summary": "围绕「嘉实基金的软件ETF嘉实（159852）跌1.6% - 腾讯新闻」，嘉实基金通过腾讯新闻释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "嘉实基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到嘉实基金在「腾讯新闻」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：嘉实基金的软件ETF嘉实（159852）跌1.6% - 腾讯新闻",
+      "传播路径：嘉实基金经由「腾讯新闻」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「嘉实基金的软件ETF嘉实（159852）跌1.6% - 腾讯新闻」，嘉实基金通过腾讯新闻释放最新品牌与投研动向。"
+    ],
+    "quote": "“嘉实基金的软件ETF嘉实（159852）跌1.6% - 腾讯新闻” —— 摘自 腾讯新闻",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-00d1045b",
+    "date": "2026-12-21",
+    "timeSlot": "15:34",
+    "orgId": "jsfund",
+    "actionType": "media",
+    "sourceName": "腾讯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoMWY2cG9wbFVjSnF4RlJvTHdtSU1uajJTcUtLUHNzTU5aSUE2WFdPOTQ3ZnJMcF9PcWNYLXhIOGFsMDhPYWNrOElueVQySkhZakJsVFJ3?oc=5",
+    "title": "嘉实基金的标普油气ETF嘉实（159518）主力资金流出1380.5万元 - 腾讯新闻",
+    "summary": "围绕「嘉实基金的标普油气ETF嘉实（159518）主力资金流出1380.5万元 - 腾讯新闻」，嘉实基金通过腾讯新闻释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "嘉实基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到嘉实基金在「腾讯新闻」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：嘉实基金的标普油气ETF嘉实（159518）主力资金流出1380.5万元 - 腾讯新闻",
+      "传播路径：嘉实基金经由「腾讯新闻」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「嘉实基金的标普油气ETF嘉实（159518）主力资金流出1380.5万元 - 腾讯新闻」，嘉实基金通过腾讯新闻释放最新品牌与投研动向。"
+    ],
+    "quote": "“嘉实基金的标普油气ETF嘉实（159518）主力资金流出1380.5万元 - 腾讯新闻” —— 摘自 腾讯新闻",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-30a0553b",
+    "date": "2026-12-21",
+    "timeSlot": "15:24",
+    "orgId": "bosera",
+    "actionType": "media",
+    "sourceName": "中国经济网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWnZBc1ZDQjZ3SlprYktWblhNTjk1NHQ2ejFFY3JMbVBuOFBvU0U0SFJvV3R2a0lVUmp5X1hwNU13Q0NUNFdERE1EQ2Fyb0U2a1BqczZveXYzdHdPYlpOWko0YnpaR3FzQWNIUURMcFI?oc=5",
+    "title": "博时基金旗下1只联接基金延募 王萌管光伏ETF回报亏41% - 中国经济网",
+    "summary": "围绕「博时基金旗下1只联接基金延募 王萌管光伏ETF回报亏41% - 中国经济网」，博时基金通过中国经济网释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "博时基金",
+      "ETF与指数配置"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到博时基金在「中国经济网」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：博时基金旗下1只联接基金延募 王萌管光伏ETF回报亏41% - 中国经济网",
+      "传播路径：博时基金经由「中国经济网」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「博时基金旗下1只联接基金延募 王萌管光伏ETF回报亏41% - 中国经济网」，博时基金通过中国经济网释放最新品牌与投研动向。"
+    ],
+    "quote": "“博时基金旗下1只联接基金延募 王萌管光伏ETF回报亏41% - 中国经济网” —— 摘自 中国经济网",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-04d1ee3b",
+    "date": "2026-12-21",
+    "timeSlot": "15:03",
+    "orgId": "htffund",
+    "actionType": "media",
+    "sourceName": "腾讯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2Vzdtc2JZTUV4MXNOY2R4WjdFd2ZWVGF6akVCMUlvOEl3RW1jMWtkQ0phQlpvMHFCMzdZQUNxZHNwUXAwXzJhNWpuMHpYWGcwRlQtM2Z3?oc=5",
+    "title": "一次彻底的新消费提“纯” | 港股通消费ETF汇添富(159268 - 腾讯新闻",
+    "summary": "围绕「一次彻底的新消费提“纯” | 港股通消费ETF汇添富(159268 - 腾讯新闻」，汇添富基金通过腾讯新闻释放最新品牌与投研动向。",
+    "signalTag": "媒体聚焦·ETF与指数配置",
+    "entities": [
+      "汇添富基金",
+      "汇添富",
+      "ETF与指数配置",
+      "消费与内需复苏"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到汇添富基金在「腾讯新闻」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：一次彻底的新消费提“纯” | 港股通消费ETF汇添富(159268 - 腾讯新闻",
+      "传播路径：汇添富基金经由「腾讯新闻」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：围绕「一次彻底的新消费提“纯” | 港股通消费ETF汇添富(159268 - 腾讯新闻」，汇添富基金通过腾讯新闻释放最新品牌与投研动向。"
+    ],
+    "quote": "“一次彻底的新消费提“纯” | 港股通消费ETF汇添富(159268 - 腾讯新闻” —— 摘自 腾讯新闻",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-e4a35bfc",
+    "date": "2026-12-21",
+    "timeSlot": "14:40",
+    "orgId": "capitalgroup",
+    "actionType": "media",
+    "sourceName": "The Globe and Mail",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRlA4a0daejdKU2NiSjRNTkx6WS1YSFVHa2FFWXlvc0t1cVV3TGJQLXZTWVF3OS1jemRRaVVyUmVWS3dYVjM4NVJRR2FwLTB4TElGbW9uTXNOQ0JjcENNRHJKdUJRYVV1WnJ2Q2xPenhGS1pyT0ZaVnNSblMtcGVTRE9uX05MWVlqTEZLYS1Sb3lFUFY4djRHbWFrSGlhb194Q2x0Rk9TTW1pd3RnUkFVVWwtaFZWaFg1WElPN054RHVtQzNlMlV6QmNUTktDcHkxM01VVW9JaXVUeFg4R0dYTTc2NmNxRGN1aWJnZDVpeUhxc0dUVHVTNDkxQm1nOTBpLUJIQlFOeGRxd1pSTEYwSmpXbXBzRENDd2pxeHB4Zw?oc=5",
+    "title": "Analysts’ Opinions Are Mixed on These Financial Stocks: Kinsale Capital Group (KNSL) and Arthur J Gallagher & Co (AJG) - The Globe and Mail｜分析师对这些金融股的看法不一：Kinsale Capital Group (KNSL) 和 Arthur J Gallagher & Co (AJG) - 环球邮报",
+    "summary": "【中文译文】分析师对这些金融股的看法不一：Kinsale Capital Group (KNSL) 和 Arthur J Gallagher & Co (AJG) - 环球邮报（信源：The Globe and Mail）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Capital Group",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Capital Group在「The Globe and Mail」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：分析师对这些金融股的看法不一：Kinsale Capital Group (KNSL) 和 Arthur J Gallagher & Co (AJG) - 环球邮报（原文：Analysts’ Opinions Are Mixed on These Financial Stocks: Kinsale Capital Group (KNSL) and Arthur J Gallagher & Co (AJG) - The Globe and Mail）",
+      "传播路径：Capital Group经由「The Globe and Mail」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】分析师对这些金融股的看法不一：Kinsale Capital Group (KNSL) 和 Arthur J Gallagher & Co (AJG) - 环球邮报（信源：The Globe and Mail）"
+    ],
+    "quote": "“分析师对这些金融股的看法不一：Kinsale Capital Group (KNSL) 和 Arthur J Gallagher & Co (AJG) - 环球邮报” / “Analysts’ Opinions Are Mixed on These Financial Stocks: Kinsale Capital Group (KNSL) and Arthur J Gallagher & Co (AJG) - The Globe and Mail” —— 摘自 The Globe and Mail",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-72450d3d",
+    "date": "2026-12-21",
+    "timeSlot": "09:32",
+    "orgId": "bailliegifford",
+    "actionType": "media",
+    "sourceName": "Crypto Briefing",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1hFaFFZeWN0aHpzQk5YdTUwNHB2bktMSGoxWk1LZTd3WWp6N0JZel84cExUUkhuZ3U5eWJoVF9aVVZETGpNV1lFQ0VoZ2tkb0R3ZnJxcDAtWDdxalNEdTFWSVhQeEt1VGdLdVEwUDNONkpyZzV1MDdBRkV3MHB5M3ZWeWxBR25PTUlZWlBuVUVwRm8xVDBwZU5UUHU4Q1REc2RRU093?oc=5",
+    "title": "Baillie Gifford increases stake in Anthropic, citing confidence in AI growth - Crypto Briefing｜Baillie Gifford 增持 Anthropic 股份，理由是对人工智能增长充满信心 - Crypto Briefing",
+    "summary": "【中文译文】Baillie Gifford 增持 Anthropic 股份，理由是对人工智能增长充满信心 - Crypto Briefing（信源：Crypto Briefing）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Baillie Gifford",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Baillie Gifford在「Crypto Briefing」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：Baillie Gifford 增持 Anthropic 股份，理由是对人工智能增长充满信心 - Crypto Briefing（原文：Baillie Gifford increases stake in Anthropic, citing confidence in AI growth - Crypto Briefing）",
+      "传播路径：Baillie Gifford经由「Crypto Briefing」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】Baillie Gifford 增持 Anthropic 股份，理由是对人工智能增长充满信心 - Crypto Briefing（信源：Crypto Briefing）"
+    ],
+    "quote": "“Baillie Gifford 增持 Anthropic 股份，理由是对人工智能增长充满信心 - Crypto Briefing” / “Baillie Gifford increases stake in Anthropic, citing confidence in AI growth - Crypto Briefing” —— 摘自 Crypto Briefing",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-b354135f",
+    "date": "2026-12-21",
+    "timeSlot": "09:07",
+    "orgId": "wellington",
+    "actionType": "media",
+    "sourceName": "Fund Selector Asia",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZXFlUVVzTDBKZjdaNTV1eDlvZGlwYzFUaW40M0FVRnRiSFFYWG9fYWJQYkZMdUQtMzB2QmV2c2tKWmNTMU9LeVd3RzEwYXZfN092WElOVU5RLTc2eGVuV1BqM0taZlZiOUNTSTJFT3RPZXlic2YxcFM4Nlc1TjhRMHpnbXRxdV96ZkI2NmNlN213emxWVGhxS21UWWY5eDRocHVFVHptdUFTcVU?oc=5",
+    "title": "Wellington hires Michelle Mak as director, Apac product strategy - Fund Selector Asia｜惠灵顿聘请 Michelle Mak 担任亚太区产品策略总监 - Fund Selector Asia",
+    "summary": "【中文译文】惠灵顿聘请 Michelle Mak 担任亚太区产品策略总监 - Fund Selector Asia（信源：Fund Selector Asia）",
+    "signalTag": "媒体聚焦·Wellington Management",
+    "entities": [
+      "Wellington Management",
+      "Wellington"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Wellington Management在「Fund Selector Asia」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：惠灵顿聘请 Michelle Mak 担任亚太区产品策略总监 - Fund Selector Asia（原文：Wellington hires Michelle Mak as director, Apac product strategy - Fund Selector Asia）",
+      "传播路径：Wellington Management经由「Fund Selector Asia」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】惠灵顿聘请 Michelle Mak 担任亚太区产品策略总监 - Fund Selector Asia（信源：Fund Selector Asia）"
+    ],
+    "quote": "“惠灵顿聘请 Michelle Mak 担任亚太区产品策略总监 - Fund Selector Asia” / “Wellington hires Michelle Mak as director, Apac product strategy - Fund Selector Asia” —— 摘自 Fund Selector Asia",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-20f1a573",
+    "date": "2026-12-21",
+    "timeSlot": "08:45",
+    "orgId": "bailliegifford",
+    "actionType": "media",
+    "sourceName": "Bloomberg",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
+    "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia - Bloomberg｜Baillie Gifford 增持 Anthropic 股份，仍看好 Nvidia - 彭博社",
+    "summary": "【中文译文】Baillie Gifford 增持 Anthropic 股份，仍看好 Nvidia - 彭博社（信源：Bloomberg）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Baillie Gifford",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Baillie Gifford在「Bloomberg」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：Baillie Gifford 增持 Anthropic 股份，仍看好 Nvidia - 彭博社（原文：Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia - Bloomberg）",
+      "传播路径：Baillie Gifford经由「Bloomberg」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】Baillie Gifford 增持 Anthropic 股份，仍看好 Nvidia - 彭博社（信源：Bloomberg）"
+    ],
+    "quote": "“Baillie Gifford 增持 Anthropic 股份，仍看好 Nvidia - 彭博社” / “Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia - Bloomberg” —— 摘自 Bloomberg",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-a34e21dd",
+    "date": "2026-12-21",
+    "timeSlot": "07:38",
+    "orgId": "duquesne",
+    "actionType": "media",
+    "sourceName": "24/7 Wall St.",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdGxpV19RaFV0N09MZWhWckVTQjJDOXhITWcwSXpMeGEzN0h1d1B4VWNCdlRaOVo4bkdJT1ZIdzQ0OGZpOGVoVzlhNVNLVm96ZVRLR1N4T3ZWZHJvQWRmM3BCVjB5dnU3WGZpRTJwbWFhWXU4QUdOT1lKQ3AxUXBSQ0ZrQ2xOVHB2STVYTXBXdTR6U09LV0VHWThGRW1nXzByNHhJU2lhOXA3ZUxTakdBNnZrZGoyYlZpbHlvQnZuS0lDbTIyRkdyOWNOMkhRT3hpMVFEcHBiSDFNX3NJU3M2b24zOERabFB2YkRVMl9EdDZTcjluc3h1MGVEQ3RoTGd5RURORS1STElobTRSZngxRVI3Uy1zWmQ5UC1ScUh0ckZyelNrZjVCQlVkVkJkaWt0elE?oc=5",
+    "title": "In 2016, Billionaire Stanley Druckenmiller Said Gold Was His Largest Currency Bet. $100,000 in Gold Then Nearly Tripled and Held Up in the 2020 and 2022 Selloffs - 24/7 Wall St.｜2016年，亿万富翁斯坦利·德鲁肯米勒表示，黄金是他最大的货币赌注。 100,000 美元的黄金价格几乎翻了三倍，并在 2020 年和 2022 年的抛售中保持坚挺 - 24/7 Wall St.",
+    "summary": "【中文译文】2016年，亿万富翁斯坦利·德鲁肯米勒表示，黄金是他最大的货币赌注。 100,000 美元的黄金价格几乎翻了三倍，并在 2020 年和 2022 年的抛售中保持坚挺 - 24/7 Wall St.（信源：24/7 Wall St.）",
+    "signalTag": "媒体聚焦·AI算力与应用",
+    "entities": [
+      "Duquesne Family Office",
+      "Druckenmiller",
+      "AI算力与应用"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Duquesne Family Office在「24/7 Wall St.」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：2016年，亿万富翁斯坦利·德鲁肯米勒表示，黄金是他最大的货币赌注。 100,000 美元的黄金价格几乎翻了三倍，并在 2020 年和 2022 年的抛售中保持坚挺 - 24/7 Wall St.（原文：In 2016, Billionaire Stanley Druckenmiller Said Gold Was His Largest Currency Bet. $100,000 in Gold Then Nearly Tripled and Held Up in the 2020 and 2022 Selloffs - 24/7 Wall St.）",
+      "传播路径：Duquesne Family Office经由「24/7 Wall St.」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】2016年，亿万富翁斯坦利·德鲁肯米勒表示，黄金是他最大的货币赌注。 100,000 美元的黄金价格几乎翻了三倍，并在 2020 年和 2022 年的抛售中保持坚挺 - 24/7 Wall St.（信源：24/7 Wall St.）"
+    ],
+    "quote": "“2016年，亿万富翁斯坦利·德鲁肯米勒表示，黄金是他最大的货币赌注。 100,000 美元的黄金价格几乎翻了三倍，并在 2020 年和 2022 年的抛售中保持坚挺 - 24/7 Wall St.” / “In 2016, Billionaire Stanley Druckenmiller Said Gold Was His Largest Currency Bet. $100,000 in Gold Then Nearly Tripled and Held Up in the 2020 and 2022 Selloffs - 24/7 Wall St.” —— 摘自 24/7 Wall St.",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-34b1d4e1",
+    "date": "2026-12-21",
+    "timeSlot": "04:24",
+    "orgId": "blackrock",
+    "actionType": "av",
+    "sourceName": "CNBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUt5SEFNbWI3eG8ydE9XckNpNFhVNDNadEcxMEJXckRPZE5nVGJ5NEIwWm5NMHhZdUFjakZxUXV0OXBISjR1TkxISnFDd3ZVaS0xN1lKMF85b1JUWFdGY3hLOFRwVVV5THZiMHBLOUZjWGJuQkgwRkQ5WHV0OWNtYzBZYnc0NnJRdWF1NmVCU3k0czNyX0JxM1Ryb1ZPRmF4M2Q2c0lsVFEyYVRRa3JaVUc3OVcyeU9BRVk5dWZpbWZselk?oc=5",
+    "title": "BlackRock's Rick Rieder: Can't get any more pessimistic than it was earlier this week - CNBC｜贝莱德 (BlackRock) 的里克·里德 (Rick Rieder)：没有比本周早些时候更悲观的了 - CNBC",
+    "summary": "【中文译文】贝莱德 (BlackRock) 的里克·里德 (Rick Rieder)：没有比本周早些时候更悲观的了 - CNBC（信源：CNBC）",
+    "signalTag": "音视频发声·贝莱德",
+    "entities": [
+      "贝莱德",
+      "BlackRock"
+    ],
+    "formatMeta": "音视频 / 播客线索",
+    "context": "监测到海外机构贝莱德在「CNBC」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：贝莱德 (BlackRock) 的里克·里德 (Rick Rieder)：没有比本周早些时候更悲观的了 - CNBC（原文：BlackRock's Rick Rieder: Can't get any more pessimistic than it was earlier this week - CNBC）",
+      "传播路径：贝莱德经由「CNBC」发声，借助音视频/播客/财经电视访谈触达更广泛的全球投资受众。",
+      "内容要点：【中文译文】贝莱德 (BlackRock) 的里克·里德 (Rick Rieder)：没有比本周早些时候更悲观的了 - CNBC（信源：CNBC）"
+    ],
+    "quote": "“贝莱德 (BlackRock) 的里克·里德 (Rick Rieder)：没有比本周早些时候更悲观的了 - CNBC” / “BlackRock's Rick Rieder: Can't get any more pessimistic than it was earlier this week - CNBC” —— 摘自 CNBC",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-971c1dab",
+    "date": "2026-12-21",
+    "timeSlot": "22:08",
+    "orgId": "capitalgroup",
+    "actionType": "media",
+    "sourceName": "BigGo Finance",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aR041TC1iYkRDV1V0bk9FcHZwei1sVVBMYmlTcG04b3RRZ3VvSWFOWjNPNkJYRktOTDAxSVJYcU9uVWJkY0htNUdwRmZZZEdJNWdUQ0lGb09MR0U?oc=5",
+    "title": "Capital Group's Arthur Caye: A 12x Kazakh Bank and the Russia Bet That Cost Him - BigGo Finance｜Capital Group 的 Arthur Caye：12 倍的哈萨克斯坦银行和俄罗斯赌注让他付出了代价 - BigGo Finance",
+    "summary": "【中文译文】Capital Group 的 Arthur Caye：12 倍的哈萨克斯坦银行和俄罗斯赌注让他付出了代价 - BigGo Finance（信源：BigGo Finance）",
+    "signalTag": "媒体聚焦·Capital Group",
+    "entities": [
+      "Capital Group"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构Capital Group在「BigGo Finance」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：Capital Group 的 Arthur Caye：12 倍的哈萨克斯坦银行和俄罗斯赌注让他付出了代价 - BigGo Finance（原文：Capital Group's Arthur Caye: A 12x Kazakh Bank and the Russia Bet That Cost Him - BigGo Finance）",
+      "传播路径：Capital Group经由「BigGo Finance」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】Capital Group 的 Arthur Caye：12 倍的哈萨克斯坦银行和俄罗斯赌注让他付出了代价 - BigGo Finance（信源：BigGo Finance）"
+    ],
+    "quote": "“Capital Group 的 Arthur Caye：12 倍的哈萨克斯坦银行和俄罗斯赌注让他付出了代价 - BigGo Finance” / “Capital Group's Arthur Caye: A 12x Kazakh Bank and the Russia Bet That Cost Him - BigGo Finance” —— 摘自 BigGo Finance",
+    "isDispatchKey": true
+  },
+  {
+    "id": "20261221-7380a3ef",
+    "date": "2026-12-21",
+    "timeSlot": "21:45",
+    "orgId": "bridgewater",
+    "actionType": "media",
+    "sourceName": "24/7 Wall St.",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJqeHBhQ2FIb29QZGdBdWVmcDctTlpBYnYxa3JUZlZOZDJTTGQxWkJnN0RxaDJCMjBHWTN5YnRncmVfbHJoNFRUc1plQjdXa0lXeXloRW5XY3FzWU1GaTJ1UDBKMmFUVTY3dURvS21nWHRZd0FzSV9iWFFKQjdvNmxlZ2NZbXBrRnJRT0l0SDVMT2dUX1FBWmFqNHBpQkJ2S0VmY1JfS1ZuZ0xVRm5pcjZBVDNCLUpmMmpmM2hwV2hGQQ?oc=5",
+    "title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge - 24/7 Wall St.｜AppLovin 与 Microsoft：Ray Dalio 将大型科技业务削减 69%，以追逐 4.7 倍的广告科技激增 - 24/7 Wall St.",
+    "summary": "【中文译文】AppLovin 与 Microsoft：Ray Dalio 将大型科技业务削减 69%，以追逐 4.7 倍的广告科技激增 - 24/7 Wall St.（信源：24/7 Wall St.）",
+    "signalTag": "媒体聚焦·桥水基金",
+    "entities": [
+      "桥水基金",
+      "Ray Dalio"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构桥水基金在「24/7 Wall St.」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：AppLovin 与 Microsoft：Ray Dalio 将大型科技业务削减 69%，以追逐 4.7 倍的广告科技激增 - 24/7 Wall St.（原文：AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge - 24/7 Wall St.）",
+      "传播路径：桥水基金经由「24/7 Wall St.」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】AppLovin 与 Microsoft：Ray Dalio 将大型科技业务削减 69%，以追逐 4.7 倍的广告科技激增 - 24/7 Wall St.（信源：24/7 Wall St.）"
+    ],
+    "quote": "“AppLovin 与 Microsoft：Ray Dalio 将大型科技业务削减 69%，以追逐 4.7 倍的广告科技激增 - 24/7 Wall St.” / “AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge - 24/7 Wall St.” —— 摘自 24/7 Wall St.",
+    "isDispatchKey": false
+  },
+  {
+    "id": "20261221-f7bba99d",
+    "date": "2026-12-21",
+    "timeSlot": "19:47",
+    "orgId": "bridgewater",
+    "actionType": "media",
+    "sourceName": "Fortune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWh5NU82R1J4OTEwOFpnbXZGTURXN1VuQk5GSmRrSmg3Z25iNE9Pa25OYTEtWnp3ZEtRY0lMYndScW5CR2xPM0dzQklDOEVCMVRCSGpUSndtYVRaQUZUYlJyS1FMcGNKbmxROGZuaFZFLWpuV1JkZXhRWnExNEdCSlk5U2VaUlNzYVJuYWQyVGJGYmVaZC1MUmdOYm1uQ3otOWxmd3FwMEFxdTRjcWVQcWMwaGZ1ZU9jYnlVNFpmWm9BeVgtTUZ5NF9pSGtzRVFIS2J5WXp6cTZyM2ZxV2oxQ2NBYWFYVHM2RkxRbnl0RUZtNWlYMFE?oc=5",
+    "title": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant - Fortune｜雷·达里奥表示，像美国这样的重债国家不会违约，相反，随着通货膨胀猖獗，它们的货币会贬值 - 财富",
+    "summary": "【中文译文】雷·达里奥表示，像美国这样的重债国家不会违约，相反，随着通货膨胀猖獗，它们的货币会贬值 - 财富（信源：Fortune）",
+    "signalTag": "媒体聚焦·桥水基金",
+    "entities": [
+      "桥水基金",
+      "Ray Dalio"
+    ],
+    "formatMeta": "核心财经媒体报道",
+    "context": "监测到海外机构桥水基金在「Fortune」的最新公开品宣与发声动态，已自动归入今日资管品牌雷达批次。",
+    "keyPoints": [
+      "核心议题：雷·达里奥表示，像美国这样的重债国家不会违约，相反，随着通货膨胀猖獗，它们的货币会贬值 - 财富（原文：Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant - Fortune）",
+      "传播路径：桥水基金经由「Fortune」发声，借助主流财经媒体报道扩大品牌声量与专业观点传播。",
+      "内容要点：【中文译文】雷·达里奥表示，像美国这样的重债国家不会违约，相反，随着通货膨胀猖獗，它们的货币会贬值 - 财富（信源：Fortune）"
+    ],
+    "quote": "“雷·达里奥表示，像美国这样的重债国家不会违约，相反，随着通货膨胀猖獗，它们的货币会贬值 - 财富” / “Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant - Fortune” —— 摘自 Fortune",
+    "isDispatchKey": true
+  }
+]
